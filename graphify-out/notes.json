@@ -12336,6 +12336,22 @@
     "lines": 0
   },
   {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/0. Концепции и теория Observability/6. Корреляция метрик, логов и трассировок и Exemplars.md",
+    "title": "6. Корреляция метрик, логов и трассировок и Exemplars",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/0. Концепции и теория Observability/7. Бюджет телеметрии, стоимость и контроль объёма данных.md",
+    "title": "7. Бюджет телеметрии, стоимость и контроль объёма данных",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/1. Архитектура и принципы работы.md",
     "title": "1. Архитектура и принципы работы",
     "area": "DevOps",
@@ -12440,7 +12456,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/1. Архитектура и компоненты.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/1. Архитектура и компоненты.md",
     "title": "1. Архитектура и компоненты",
     "area": "DevOps",
     "has_content": false,
@@ -12448,7 +12464,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/2. Установка и базовая настройка.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/2. Установка и базовая настройка.md",
     "title": "2. Установка и базовая настройка",
     "area": "DevOps",
     "has_content": false,
@@ -12456,15 +12472,15 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/3. Single-Node и Cluster Architecture..md",
-    "title": "3. Single-Node и Cluster Architecture.",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/3. Single-Node и Cluster Architecture.md",
+    "title": "3. Single-Node и Cluster Architecture",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/4. vmagent и сбор метрик.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/4. vmagent и сбор метрик.md",
     "title": "4. vmagent и сбор метрик",
     "area": "DevOps",
     "has_content": false,
@@ -12472,7 +12488,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/5. vmstorage, vminsert и vmselect.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/5. vmstorage, vminsert и vmselect.md",
     "title": "5. vmstorage, vminsert и vmselect",
     "area": "DevOps",
     "has_content": false,
@@ -12480,7 +12496,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/6. Модель хранения, сжатие и Retention.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/6. Модель хранения, сжатие и Retention.md",
     "title": "6. Модель хранения, сжатие и Retention",
     "area": "DevOps",
     "has_content": false,
@@ -12488,7 +12504,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/7. MetricsQL и отличия от PromQL.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/7. MetricsQL и отличия от PromQL.md",
     "title": "7. MetricsQL и отличия от PromQL",
     "area": "DevOps",
     "has_content": false,
@@ -12496,15 +12512,15 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/8. vmrules и Alerting Rules.md",
-    "title": "8. vmrules и Alerting Rules",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/8. vmalert и Alerting Rules.md",
+    "title": "8. vmalert и Alerting Rules",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/9. Remote Write и интеграция с Prometheus.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/9. Remote Write и интеграция с Prometheus.md",
     "title": "9. Remote Write и интеграция с Prometheus",
     "area": "DevOps",
     "has_content": false,
@@ -12512,7 +12528,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/10. Репликация и отказоустойчивость.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/10. Репликация и отказоустойчивость.md",
     "title": "10. Репликация и отказоустойчивость",
     "area": "DevOps",
     "has_content": false,
@@ -12520,7 +12536,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/11. Безопасность и управление доступом.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/11. Безопасность и управление доступом.md",
     "title": "11. Безопасность и управление доступом",
     "area": "DevOps",
     "has_content": false,
@@ -12528,7 +12544,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/12. Производительность и оптимизация.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/12. Производительность и оптимизация.md",
     "title": "12. Производительность и оптимизация",
     "area": "DevOps",
     "has_content": false,
@@ -12536,7 +12552,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/13. Мониторинг и Troubleshooting.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/13. Мониторинг и Troubleshooting.md",
     "title": "13. Мониторинг и Troubleshooting",
     "area": "DevOps",
     "has_content": false,
@@ -12544,7 +12560,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/14. Production-архитектура VictoriaMetrics.md",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/14. Production-архитектура VictoriaMetrics.md",
     "title": "14. Production-архитектура VictoriaMetrics",
     "area": "DevOps",
     "has_content": false,
@@ -12656,6 +12672,22 @@
     "lines": 0
   },
   {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/14. High Availability Zabbix Server и сценарии отказа.md",
+    "title": "14. High Availability Zabbix Server и сценарии отказа",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/15. Диагностика, очереди сбора и Troubleshooting.md",
+    "title": "15. Диагностика, очереди сбора и Troubleshooting",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/16. Production-архитектура Zabbix.md",
     "title": "16. Production-архитектура Zabbix",
     "area": "DevOps",
@@ -12668,7 +12700,7 @@
     "title": "1. Node Exporter",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "288d35da1ebf6e18e3fbd920b48ffdef17b6305bcc70e9f0d507acabca5a4627",
+    "sha256": "fd19be5bc998a2a086d0d030dc34dc1d0da74e82dbbdc6d5240239ff84bd6ef0",
     "lines": 1
   },
   {
@@ -12698,6 +12730,22 @@
   {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/4. Сборщики метрик/5. Написание кастомных экспортеров (Python, Go).md",
     "title": "5. Написание кастомных экспортеров (Python, Go)",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/4. Сборщики метрик/6. windows_exporter — метрики Windows.md",
+    "title": "6. windows_exporter — метрики Windows",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/4. Сборщики метрик/7. kube-state-metrics — состояние объектов Kubernetes.md",
+    "title": "7. kube-state-metrics — состояние объектов Kubernetes",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -12760,32 +12808,48 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/2. Маршрутизация алертов (Routing).md",
-    "title": "2. Маршрутизация алертов (Routing)",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/3. Группировка, подавление и тишина.md",
-    "title": "3. Группировка, подавление и тишина",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/4. Интеграция с каналами уведомлений.md",
-    "title": "4. Интеграция с каналами уведомлений",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/2. Интеграция с каналами уведомлений.md",
+    "title": "2. Интеграция с каналами уведомлений",
     "area": "DevOps",
     "has_content": true,
     "sha256": "c33627608b7810144cfb3b0e1f6ceee809895b90f6cb890fe3c7886d151a09cc",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/5. Best practices алертинга.md",
-    "title": "5. Best practices алертинга",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/3. Best practices алертинга.md",
+    "title": "3. Best practices алертинга",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/4. Дежурства, Severity и эскалация инцидентов.md",
+    "title": "4. Дежурства, Severity и эскалация инцидентов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/5. Runbooks, Triage и координация реагирования.md",
+    "title": "5. Runbooks, Triage и координация реагирования",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/6. Postmortem, разбор причин и контроль улучшений.md",
+    "title": "6. Postmortem, разбор причин и контроль улучшений",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/7. SLO, Error Budget и Multi-Window Burn Rate Alerts.md",
+    "title": "7. SLO, Error Budget и Multi-Window Burn Rate Alerts",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -12872,6 +12936,46 @@
     "lines": 0
   },
   {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/1. Fluent Bit/4. Tail, Multiline, ротация и позиция чтения файлов.md",
+    "title": "4. Tail, Multiline, ротация и позиция чтения файлов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/1. Fluent Bit/5. Parsers, Filters и обогащение метаданными Kubernetes.md",
+    "title": "5. Parsers, Filters и обогащение метаданными Kubernetes",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/1. Fluent Bit/6. Filesystem Buffering, Backpressure и гарантии доставки.md",
+    "title": "6. Filesystem Buffering, Backpressure и гарантии доставки",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/1. Fluent Bit/7. Outputs, TLS и управление секретами.md",
+    "title": "7. Outputs, TLS и управление секретами",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/1. Fluent Bit/8. Метрики агента, ресурсы и обновления.md",
+    "title": "8. Метрики агента, ресурсы и обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/2. Fluentd/1. Архитектура и компоненты.md",
     "title": "1. Архитектура и компоненты",
     "area": "DevOps",
@@ -12890,6 +12994,38 @@
   {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/2. Fluentd/3. Обработка, доставка и Troubleshooting.md",
     "title": "3. Обработка, доставка и Troubleshooting",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/2. Fluentd/4. Buffer Chunks, Retry и восстановление доставки.md",
+    "title": "4. Buffer Chunks, Retry и восстановление доставки",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/2. Fluentd/5. Tags, Labels, маршрутизация и управление плагинами.md",
+    "title": "5. Tags, Labels, маршрутизация и управление плагинами",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/2. Fluentd/6. Безопасность соединений и управление секретами.md",
+    "title": "6. Безопасность соединений и управление секретами",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/2. Fluentd/7. Мониторинг, масштабирование и обновления.md",
+    "title": "7. Мониторинг, масштабирование и обновления",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -12928,6 +13064,38 @@
     "lines": 0
   },
   {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/3. Vector/5. Sources, файловые Checkpoints и ротация.md",
+    "title": "5. Sources, файловые Checkpoints и ротация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/3. Vector/6. Disk Buffers, Acknowledgements и End-to-End Delivery.md",
+    "title": "6. Disk Buffers, Acknowledgements и End-to-End Delivery",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/3. Vector/7. TLS, аутентификация и секреты Sinks.md",
+    "title": "7. TLS, аутентификация и секреты Sinks",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/3. Vector/8. Метрики, управление ресурсами и обновления.md",
+    "title": "8. Метрики, управление ресурсами и обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/1. Архитектура и компоненты.md",
     "title": "1. Архитектура и компоненты",
     "area": "DevOps",
@@ -12946,6 +13114,46 @@
   {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/3. Обработка, доставка и Troubleshooting.md",
     "title": "3. Обработка, доставка и Troubleshooting",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/4. Filestream, Registry, Multiline и ротация.md",
+    "title": "4. Filestream, Registry, Multiline и ротация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/5. Processors, Modules и Ingest Pipelines.md",
+    "title": "5. Processors, Modules и Ingest Pipelines",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/6. Queues, Backoff и поведение при отказе Outputs.md",
+    "title": "6. Queues, Backoff и поведение при отказе Outputs",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/7. TLS, аутентификация и управление секретами.md",
+    "title": "7. TLS, аутентификация и управление секретами",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/8. Мониторинг, ресурсы и обновления.md",
+    "title": "8. Мониторинг, ресурсы и обновления",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -12984,6 +13192,46 @@
     "lines": 0
   },
   {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/5. Grafana Alloy/5. Сбор метрик и Prometheus Pipelines.md",
+    "title": "5. Сбор метрик и Prometheus Pipelines",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/5. Grafana Alloy/6. Приём OTLP и конвейеры трассировок.md",
+    "title": "6. Приём OTLP и конвейеры трассировок",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/5. Grafana Alloy/7. Clustering, распределение нагрузки и отказоустойчивость.md",
+    "title": "7. Clustering, распределение нагрузки и отказоустойчивость",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/5. Grafana Alloy/8. Безопасность, секреты и доступ к компонентам.md",
+    "title": "8. Безопасность, секреты и доступ к компонентам",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/5. Grafana Alloy/9. Мониторинг, ресурсы и обновления.md",
+    "title": "9. Мониторинг, ресурсы и обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/6. Syslog и rsyslog/1. Протокол Syslog и сетевая передача.md",
     "title": "1. Протокол Syslog и сетевая передача",
     "area": "DevOps",
@@ -13010,6 +13258,22 @@
   {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/6. Syslog и rsyslog/4. Централизованный Syslog-сервер.md",
     "title": "4. Централизованный Syslog-сервер",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/6. Syslog и rsyslog/5. imfile, imjournal, парсинг и ротация источников.md",
+    "title": "5. imfile, imjournal, парсинг и ротация источников",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/6. Syslog и rsyslog/6. Диагностика, производительность и обновления rsyslog.md",
+    "title": "6. Диагностика, производительность и обновления rsyslog",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -13088,6 +13352,54 @@
     "lines": 0
   },
   {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/9. Elasticsearch — Shards, Replicas и распределение данных.md",
+    "title": "9. Elasticsearch — Shards, Replicas и распределение данных",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/10. Data Streams, Index Templates и схемы событий.md",
+    "title": "10. Data Streams, Index Templates и схемы событий",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/11. Query DSL, KQL и диагностика поисковых запросов.md",
+    "title": "11. Query DSL, KQL и диагностика поисковых запросов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/12. Snapshots, Restore и проверка восстановления.md",
+    "title": "12. Snapshots, Restore и проверка восстановления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/13. Обновление стека и совместимость компонентов.md",
+    "title": "13. Обновление стека и совместимость компонентов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/14. Logstash — Persistent Queues, Retry и Dead Letter Queue.md",
+    "title": "14. Logstash — Persistent Queues, Retry и Dead Letter Queue",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/1. Архитектура и компоненты Loki.md",
     "title": "1. Архитектура и компоненты Loki",
     "area": "DevOps",
@@ -13138,6 +13450,46 @@
   {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/7. Мониторинг и Troubleshooting.md",
     "title": "7. Мониторинг и Troubleshooting",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/8. Multi-Tenancy, аутентификация и защита API.md",
+    "title": "8. Multi-Tenancy, аутентификация и защита API",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/9. Ring, WAL, репликация и восстановление Ingester.md",
+    "title": "9. Ring, WAL, репликация и восстановление Ingester",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/10. Лимиты, Query Performance и управление ресурсами.md",
+    "title": "10. Лимиты, Query Performance и управление ресурсами",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/11. Compactor, удаление данных и контроль Retention.md",
+    "title": "11. Compactor, удаление данных и контроль Retention",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/12. Обновления, защита данных и проверка восстановления.md",
+    "title": "12. Обновления, защита данных и проверка восстановления",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -13200,8 +13552,8 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/3. Анализ и визуализация логов/3. Дашборды и визуализация лого.md",
-    "title": "3. Дашборды и визуализация лого",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/3. Анализ и визуализация логов/3. Дашборды и визуализация логов.md",
+    "title": "3. Дашборды и визуализация логов",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -13368,8 +13720,8 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/14. Безопасность и защита телеметри.md",
-    "title": "14. Безопасность и защита телеметри",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/14. Безопасность и защита телеметрии.md",
+    "title": "14. Безопасность и защита телеметрии",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -13480,6 +13832,14 @@
     "lines": 0
   },
   {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/12. Обновления, совместимость хранилища и восстановление сервиса.md",
+    "title": "12. Обновления, совместимость хранилища и восстановление сервиса",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/3. Коммерческие и облачные APM (Обзор концепций).md",
     "title": "3. Коммерческие и облачные APM (Обзор концепций)",
     "area": "DevOps",
@@ -13576,32 +13936,72 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/2. Переменные и шаблонизация в Grafana.md",
-    "title": "2. Переменные и шаблонизация в Grafana",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/12. Annotations и контекст событий на дашбордах.md",
+    "title": "12. Annotations и контекст событий на дашбордах",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/3. Annotations.md",
-    "title": "3. Annotations",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma/1. Назначение и архитектура Uptime Kuma.md",
+    "title": "1. Назначение и архитектура Uptime Kuma",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/4. Provisioning Grafana как код.md",
-    "title": "4. Provisioning Grafana как код",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma/2. Установка, хранение данных и базовая настройка.md",
+    "title": "2. Установка, хранение данных и базовая настройка",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma.md",
-    "title": "1. Uptime Kuma",
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma/3. HTTP, TCP, DNS и другие проверки доступности.md",
+    "title": "3. HTTP, TCP, DNS и другие проверки доступности",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma/4. Интервалы, таймауты и защита от ложных срабатываний.md",
+    "title": "4. Интервалы, таймауты и защита от ложных срабатываний",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma/5. Уведомления, обслуживание и Maintenance Windows.md",
+    "title": "5. Уведомления, обслуживание и Maintenance Windows",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma/6. Статус-страницы и доступ к ним.md",
+    "title": "6. Статус-страницы и доступ к ним",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma/7. Безопасность, обновления и резервное копирование.md",
+    "title": "7. Безопасность, обновления и резервное копирование",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma/8. Мониторинг самого сервиса и диагностика проверок.md",
+    "title": "8. Мониторинг самого сервиса и диагностика проверок",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -13610,6 +14010,14 @@
   {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/2. Концепция Synthetic Monitoring.md",
     "title": "2. Концепция Synthetic Monitoring",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/3. Сценарные проверки и мониторинг пользовательских маршрутов.md",
+    "title": "3. Сценарные проверки и мониторинг пользовательских маршрутов",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -16796,7 +17204,7 @@
     "title": "4. Основы проектирования отказоустойчивой инфраструктуры",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1ab075e066fa3dfd23f9eb0c3e5d5f6517a6f88d6ec3fb77f4a9ec41da1325e7",
+    "sha256": "009aaefde75da38b7ae66176e0b020b77591a5450cd383e508098a8ead8642c5",
     "lines": 845
   },
   {

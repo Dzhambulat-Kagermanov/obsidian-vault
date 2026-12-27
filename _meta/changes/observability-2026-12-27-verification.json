@@ -1,0 +1,16 @@
+{
+  "original_contents_preserved_except_documented_node_exporter_correction": true,
+  "new_topics": 55,
+  "empty_duplicates_merged": 4,
+  "section_files": 216,
+  "all_section_files_indexed": true,
+  "new_link_errors": 0,
+  "section_link_errors": 0,
+  "manual_navigation_pages_created": 0,
+  "protected_original_topics": {
+    "Prometheus": 13,
+    "Alertmanager": 7,
+    "OpenTelemetry": 16,
+    "Grafana": 11
+  }
+}

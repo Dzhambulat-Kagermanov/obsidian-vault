@@ -1,0 +1,912 @@
+{
+  "original_files": 165,
+  "final_files": 216,
+  "new_topics": 55,
+  "empty_duplicates_merged": 4,
+  "mapping": {
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/1. Архитектура и компоненты.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/1. Архитектура и компоненты.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/10. Репликация и отказоустойчивость.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/10. Репликация и отказоустойчивость.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/11. Безопасность и управление доступом.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/11. Безопасность и управление доступом.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/12. Производительность и оптимизация.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/12. Производительность и оптимизация.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/13. Мониторинг и Troubleshooting.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/13. Мониторинг и Troubleshooting.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/14. Production-архитектура VictoriaMetrics.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/14. Production-архитектура VictoriaMetrics.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/2. Установка и базовая настройка.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/2. Установка и базовая настройка.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/3. Single-Node и Cluster Architecture..md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/3. Single-Node и Cluster Architecture.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/4. vmagent и сбор метрик.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/4. vmagent и сбор метрик.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/5. vmstorage, vminsert и vmselect.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/5. vmstorage, vminsert и vmselect.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/6. Модель хранения, сжатие и Retention.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/6. Модель хранения, сжатие и Retention.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/7. MetricsQL и отличия от PromQL.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/7. MetricsQL и отличия от PromQL.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/8. vmrules и Alerting Rules.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/8. vmalert и Alerting Rules.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/9. Remote Write и интеграция с Prometheus.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. VictoriaMetrics/9. Remote Write и интеграция с Prometheus.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/2. Маршрутизация алертов (Routing).md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/1. Prometheus Alertmanager/3. Routing, Grouping и Receivers.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/3. Группировка, подавление и тишина.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/1. Prometheus Alertmanager/4. Silences, Inhibition и Deduplication.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/4. Интеграция с каналами уведомлений.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/2. Интеграция с каналами уведомлений.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/5. Best practices алертинга.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/3. Best practices алертинга.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/2. Переменные и шаблонизация в Grafana.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/5. Variables, Transformations и Expressions.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/4. Provisioning Grafana как код.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/6. Provisioning и управление конфигурацией.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/3. Annotations.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/12. Annotations и контекст событий на дашбордах.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma/1. Назначение и архитектура Uptime Kuma.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/14. Безопасность и защита телеметри.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/14. Безопасность и защита телеметрии.md",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/3. Анализ и визуализация логов/3. Дашборды и визуализация лого.md": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/3. Анализ и визуализация логов/3. Дашборды и визуализация логов.md"
+  },
+  "original_sha256": {
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/0. Концепции и теория Observability/1. Три столпа наблюдаемости.md": "7802d18b08039cc39adf9def31c4b1ea8136dba28eba7a44b24ac96695701aa9",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/0. Концепции и теория Observability/2. Метрики мониторинга.md": "7c33a76d8a563bce9f815e83309300cd1e505cfbd4a861ef2ec2ffa48be6ba3b",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/0. Концепции и теория Observability/3. SLI, SLO, SLA.md": "7177394097de865b1c3749501b34e0804bc8bebae136b981589bbba5ec75890d",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/0. Концепции и теория Observability/4. Push vs Pull модели сбора данных.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/0. Концепции и теория Observability/5. Cardinality (кардинальность) в метриках.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/2. Маршрутизация алертов (Routing).md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/3. Группировка, подавление и тишина.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/4. Интеграция с каналами уведомлений.md": "c33627608b7810144cfb3b0e1f6ceee809895b90f6cb890fe3c7886d151a09cc",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/5. Best practices алертинга.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/3. Коммерческие и облачные APM (Обзор концепций).md": "875975de7438991654f91511ecea6594c24c2a189e04ff91911ec4f69723f1fa",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/2. Переменные и шаблонизация в Grafana.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/3. Annotations.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/4. Provisioning Grafana как код.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/1. Uptime Kuma.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/6. Синтетический мониторинг и статус-страницы/2. Концепция Synthetic Monitoring.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/1. Архитектура и принципы работы.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/10. Безопасность и управление доступом.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/11. Federation, Remote Write и масштабирование.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/12. Мониторинг Prometheus и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/13. Production-архитектура Prometheus.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/2. Установка и базовая настройка.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/3. Конфигурация prometheus.yml и Service Discovery.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/4. Метрики, Labels и типы данных.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/5. Exporters и сбор метрик.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/6. PromQL — основы запросов.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/7. PromQL — агрегация и продвинутые запросы.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/8. Recording Rules и Alerting Rules.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/1. Prometheus/9. TSDB, хранение и Retention.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/1. Архитектура и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/10. Репликация и отказоустойчивость.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/11. Безопасность и управление доступом.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/12. Производительность и оптимизация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/13. Мониторинг и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/14. Production-архитектура VictoriaMetrics.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/2. Установка и базовая настройка.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/3. Single-Node и Cluster Architecture..md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/4. vmagent и сбор метрик.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/5. vmstorage, vminsert и vmselect.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/6. Модель хранения, сжатие и Retention.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/7. MetricsQL и отличия от PromQL.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/8. vmrules и Alerting Rules.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/2. Victoria Metric/9. Remote Write и интеграция с Prometheus.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/1. Архитектура и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/10. SNMP, IPMI и мониторинг сетевого оборудования.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/11. API и автоматизация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/12. Безопасность и разграничение доступа.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/13. Производительность и обслуживание базы данных.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/16. Production-архитектура Zabbix.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/2. Установка Zabbix Server и Frontend.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/3. Настройка Zabbix Agent и Agent 2.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/4. Hosts, Host Groups и Templates.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/5. Items, Keys и методы сбора данных.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/6. Triggers, Events и Problems.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/7. Actions, уведомления и эскалации.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/8. Low-Level Discovery и автоматическое обнаружение.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/3. Zabbix/9. Zabbix Proxy и распределенный мониторинг.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/4. Сборщики метрик/1. Node Exporter.md": "288d35da1ebf6e18e3fbd920b48ffdef17b6305bcc70e9f0d507acabca5a4627",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/4. Сборщики метрик/2. cAdvisor.md": "005b5f7c1683a9645cb65fafc6146f8f13ed625e287b16cecd81ef31f26cc626",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/4. Сборщики метрик/3. Blackbox Exporter.md": "a309bac793e881b11c56407b721c76d9a9bf3d346f386415c7ac309d7e1c7a83",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/4. Сборщики метрик/4. SNMP Exporter.md": "8e86ced71714eba3b362b6bf28ce7ccd3fc16b2f22d4d81a116f073e3ca311c8",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/4. Сборщики метрик/5. Написание кастомных экспортеров (Python, Go).md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/1. Prometheus Alertmanager/1. Архитектура и обработка уведомлений.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/1. Prometheus Alertmanager/2. Установка и конфигурация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/1. Prometheus Alertmanager/3. Routing, Grouping и Receivers.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/1. Prometheus Alertmanager/4. Silences, Inhibition и Deduplication.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/1. Prometheus Alertmanager/5. Шаблоны уведомлений и интеграции.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/1. Prometheus Alertmanager/6. Отказоустойчивость и безопасность.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/2. Управление инцидентами и алертинг/1. Prometheus Alertmanager/7. Диагностика и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/0. Основы и архитектура логирования/1. Концепции логирования.md": "fb6ca5e34a91939c34617219d321d92f2b154fa93d112b7f09342a609d0ea7c8",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/0. Основы и архитектура логирования/2. Архитектура централизованного логирования.md": "047d4630868d6c704eeb626295b7c17a70a99bc058ab661d0bf120a19aaf91f0",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/0. Основы и архитектура логирования/3. Форматы и структурирование логов.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/0. Основы и архитектура логирования/4. Нормализация, парсинг и обогащение событий.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/0. Основы и архитектура логирования/5. Жизненный цикл логов и Retention.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/0. Основы и архитектура логирования/6. Надежность доставки, очереди и буферизация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/0. Принципы работы агентов и сравнение решений.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/0. Сравнение хранилищ и методов поиска.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/3. Анализ и визуализация логов/1. Поиск и корреляция событий.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/3. Анализ и визуализация логов/2. Анализ логов и построение запросов.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/3. Анализ и визуализация логов/3. Дашборды и визуализация лого.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/3. Анализ и визуализация логов/4. Алертинг на основе логов.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/4. Эксплуатация и безопасность/1. Мониторинг конвейера логирования.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/4. Эксплуатация и безопасность/2. Диагностика и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/4. Эксплуатация и безопасность/3. Безопасность и контроль доступа.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/4. Эксплуатация и безопасность/4. Масштабирование и отказоустойчивость.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/4. Эксплуатация и безопасность/5. Планирование ресурсов и стоимости хранения.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/4. Эксплуатация и безопасность/6. Production-архитектура централизованного логирования.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/1. Fluent Bit/1. Архитектура и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/1. Fluent Bit/2. Установка и конфигурация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/1. Fluent Bit/3. Обработка, доставка и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/2. Fluentd/1. Архитектура и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/2. Fluentd/2. Установка и конфигурация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/2. Fluentd/3. Обработка, доставка и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/3. Vector/1. Архитектура и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/3. Vector/2. Установка и конфигурация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/3. Vector/3. VRL — преобразование и обработка событий.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/3. Vector/4. Доставка, буферизация и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/1. Архитектура и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/2. Установка и конфигурация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/4. Filebeat/3. Обработка, доставка и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/5. Grafana Alloy/1. Архитектура и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/5. Grafana Alloy/2. Установка и конфигурация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/5. Grafana Alloy/3. Flow-конфигурация и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/5. Grafana Alloy/4. Обработка, доставка и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/6. Syslog и rsyslog/1. Протокол Syslog и сетевая передача.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/6. Syslog и rsyslog/2. rsyslog — прием, фильтрация и маршрутизация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/6. Syslog и rsyslog/3. TLS, очереди и надежная доставка.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/1. Агенты сбора и доставки логов/6. Syslog и rsyslog/4. Централизованный Syslog-сервер.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/1. Архитектура Elastic Stack.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/2. Elasticsearch — архитектура и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/3. Elasticsearch — установка и настройка.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/4. Logstash — pipelines и обработка событий.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/5. Kibana — поиск и визуализация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/6. Индексы, Mapping и Lifecycle Management.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/7. Безопасность и разграничение доступа.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/1. Elastic Stack (ELK)/8. Мониторинг, производительность и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/1. Архитектура и компоненты Loki.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/2. Установка и базовая настройка.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/3. Сбор и прием логов.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/4. Labels, Streams и индексация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/5. LogQL — запросы и обработка логов.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/6. Хранение, Retention и масштабирование.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/2. Grafana Loki/7. Мониторинг и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/3. ClickHouse/1. Архитектура ClickHouse для логирования.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/3. ClickHouse/2. Установка и настройка.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/3. ClickHouse/3. Схемы таблиц, MergeTree и партиционирование.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/3. ClickHouse/4. Прием логов и выполнение запросов.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/2. Хранение, индексация и поиск логов/3. ClickHouse/5. Retention, оптимизация и эксплуатация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/1. Архитектура и компоненты OpenTelemetry.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/10. OTLP и протоколы передачи телеметрии.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/11. Sampling и управление объемом данных.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/12. Semantic Conventions и Resource Attributes.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/13. Интеграция с Prometheus, Jaeger и Grafana.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/14. Безопасность и защита телеметри.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/15. Производительность и масштабирование Collector.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/16. Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/2. Signals — Traces, Metrics и Logs.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/3. Context Propagation и Baggage.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/4. Spans, Traces и атрибуты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/5. OpenTelemetry SDK и Instrumentation.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/6. Auto-Instrumentation и ручная инструментализация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/7. OpenTelemetry Collector — архитектура.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/8. Collector — Receivers, Processors и Exporters.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/1. OpenTelemetry (OTel)/9. Collector — Pipelines и конфигурация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/1. Архитектура и компоненты Jaeger.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/10. Масштабирование и отказоустойчивость.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/11. Мониторинг и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/2. Установка и базовая настройка.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/3. Прием трассировок через OTLP.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/4. Хранение и индексация трассировок.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/5. Поиск и анализ трассировок.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/6. Jaeger UI и анализ задержек.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/7. Sampling и управление объемом трассировок.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/8. Интеграция с OpenTelemetry.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/4. Трассировка и APM/2. Jaeger/9. Безопасность и управление доступом.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/1. Архитектура и компоненты.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/10. Безопасность и аутентификация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/11. Мониторинг и Troubleshooting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/2. Установка и базовая настройка.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/3. Data Sources и подключение источников.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/4. Dashboards, Panels и визуализации.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/5. Variables, Transformations и Expressions.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/6. Provisioning и управление конфигурацией.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/7. Пользователи, организации и RBAC.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/8. Grafana Alerting.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/5. Визуализация и дашборды/1. Grafana/9. API, плагины и автоматизация.md": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "intentional_content_correction": {
+    "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/1. Сбор и хранение метрик/4. Сборщики метрик/1. Node Exporter.md",
+    "reason": "Node Exporter covers Linux host metrics; Windows has windows_exporter",
+    "sha256": "fd19be5bc998a2a086d0d030dc34dc1d0da74e82dbbdc6d5240239ff84bd6ef0"
+  },
+  "updated_link_sources": [
+    "DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md"
+  ],
+  "manual_navigation_pages_created": 0,
+  "previous_link_issues": [
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/2. Infisical/8. Аутентификация пользователей и SSO.md",
+      "line": 462,
+      "raw": "Synced/DevOps/Доменная инфраструктура/1. Keycloak|Keycloak",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/2. Infisical/8. Аутентификация пользователей и SSO.md",
+      "line": 463,
+      "raw": "Synced/DevOps/Доменная инфраструктура/2. Samba Active Directory DC|Samba Active Directory DC",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/3. HashiCorp Vault/1. Архитектура и принципы работы.md",
+      "line": 1437,
+      "raw": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей.md|Инфраструктура открытых ключей",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/3. HashiCorp Vault/2. Установка и настройка Vault на Linux.md",
+      "line": 1443,
+      "raw": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей.md|Инфраструктура открытых ключей",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/1. Основы криптографии.md",
+      "line": 30,
+      "raw": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей.md | Инфраструктура открытых ключей",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Глоссарий.md",
+      "line": 4,
+      "raw": "Глоссарий#термин| термин",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "термин",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 6,
+      "raw": "1. Управление процессами| 11. Процессы и ресурсы",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 6,
+      "raw": "1. Основы работы с дисками и файловыми системами| 9. Файловые системы и диски",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 6,
+      "raw": "1. Модули ядра | 13. Ядро и восстановление",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 51,
+      "raw": "1. Виртуализация (VM) vs Контейнеризация | Виртуализация (VM) vs Контейнеризация",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 106,
+      "raw": "1. Управление процессами| Процессы и ресурсы",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 205,
+      "raw": "1. Основы работы с дисками и файловыми системами|Файловые системы и диски",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 378,
+      "raw": "1. Модули ядра|Ядро и восстановление",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 446,
+      "raw": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура|Архитектура",
+      "target": "",
+      "anchor": "",
+      "status": "ambiguous_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 448,
+      "raw": "1. SELinux, AppArmor|Безопасность хоста",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 457,
+      "raw": "1. journald, rsyslog, logrotate|Логирование и аудит",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 189,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/11. Процессы и ресурсы/7. Отладка\\|Отладка",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 190,
+      "raw": "7. Проверка и восстановление\\|Проверка и восстановление",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 191,
+      "raw": "5. OOM Killer\\|OOM Killer",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 192,
+      "raw": "6. Диагностика и анализ трафика\\|Диагностика и анализ трафика",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 193,
+      "raw": "5. Мониторинг\\|Мониторинг",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/3. Документирование.md",
+      "line": 162,
+      "raw": "6. Best practices| Best practices Terraform",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/3. Документирование.md",
+      "line": 162,
+      "raw": "1. Роли и Коллекции| Роли и Коллекции Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 241,
+      "raw": "4. Resilience| Istio Resilience",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 389,
+      "raw": "1. MinIO| MinIO",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 389,
+      "raw": "4. Point-in-Time Recovery (PITR) с использованием WAL-архивов| PostgreSQL PITR",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 389,
+      "raw": "1. Redis| Redis",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 617,
+      "raw": "1. Pod| объекте Pod",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 617,
+      "raw": "3. Deployment| Deployment",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 123,
+      "raw": "1. kube-apiserver| компонентов Kubernetes",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 123,
+      "raw": "2. Ключевые команды| ключевых команд kubectl",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 161,
+      "raw": "4. Жизненный цикл| жизненный цикл TF",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 174,
+      "raw": "1. Определение облачных вычислений (NIST)\\| Определение облачных вычислений (NIST)",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 229,
+      "raw": "1. kube-apiserver| изучение компонентов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 233,
+      "raw": "1. Prometheus| Prometheus",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/1. Основы работы в терминале и навигация по ФС.md",
+      "line": 320,
+      "raw": "2. File capabilities вместо SUID| capabilities",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/1. Основы работы в терминале и навигация по ФС.md",
+      "line": 600,
+      "raw": "1. Стратегии| стратегиях бэкапа",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/1. Основы работы в терминале и навигация по ФС.md",
+      "line": 600,
+      "raw": "7. Проверка и восстановление| восстановлении ФС",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/1. Основы работы в терминале и навигация по ФС.md",
+      "line": 747,
+      "raw": "1. Роли и Коллекции| Роли и Коллекции Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/2. Stdin, Stdout, Stderr, пайплайны, перенаправления.md",
+      "line": 6,
+      "raw": "4. Bash скрипты| написания скриптов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/2. Stdin, Stdout, Stderr, пайплайны, перенаправления.md",
+      "line": 212,
+      "raw": "6. Шаблоны| Ansible шаблонах",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/2. Stdin, Stdout, Stderr, пайплайны, перенаправления.md",
+      "line": 323,
+      "raw": "1. Fluent Bit| агентов сбора логов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 4,
+      "raw": "4. Bash скрипты| скриптинг",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 106,
+      "raw": "2. Базовые образы| Базовые образы",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 204,
+      "raw": "1. Модули ядра| Ядро и восстановление",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 322,
+      "raw": "1. Multi-stage builds| Multi-stage builds",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 374,
+      "raw": "3. Playbooks| Playbooks",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/6. Редакторы и среда/1. VIM.md",
+      "line": 519,
+      "raw": "4. Bash скрипты| bash-скриптов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/6. Редакторы и среда/2. Nano, MC Edit, Neovim.md",
+      "line": 847,
+      "raw": "1. PR-Driven Infrastructure| PR-Driven Infrastructure",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/6. Редакторы и среда/3. Shell окружение.md",
+      "line": 6,
+      "raw": "4. Bash скрипты| bash-скриптов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/1. apt.md",
+      "line": 492,
+      "raw": "1. Роли и Коллекции| ролях Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/2. dpkg.md",
+      "line": 11,
+      "raw": "4. Bash скрипты| bash-скрипты",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/2. dpkg.md",
+      "line": 294,
+      "raw": "4. Bash скрипты| bash-скрипты",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/2. dpkg.md",
+      "line": 643,
+      "raw": "1. Роли и Коллекции| ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/3. Репозитории.md",
+      "line": 11,
+      "raw": "2. Инфраструктура открытых ключей| PKI",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/3. Репозитории.md",
+      "line": 302,
+      "raw": "2. Инфраструктура открытых ключей| Инфраструктуре открытых ключей",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/4. pinning.md",
+      "line": 224,
+      "raw": "1. Роли и Коллекции| создания ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/5. unattended-upgrades.md",
+      "line": 132,
+      "raw": "3. Deployment| Rolling Updates",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/5. unattended-upgrades.md",
+      "line": 211,
+      "raw": "1. Роли и Коллекции| создания ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/1. dnf.md",
+      "line": 10,
+      "raw": "4. Bash скрипты| bash-скриптами",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/1. dnf.md",
+      "line": 222,
+      "raw": "2. Инфраструктура открытых ключей| PKI",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/2. yum.md",
+      "line": 311,
+      "raw": "1. Роли и Коллекции| создания ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/3. rpm.md",
+      "line": 3,
+      "raw": "Глоссарий#rpm database| RPM Database",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "rpm database",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/3. rpm.md",
+      "line": 10,
+      "raw": "4. Bash скрипты| bash-скрипты",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/3. rpm.md",
+      "line": 11,
+      "raw": "Глоссарий#spec-файл| spec-файлов",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "spec-файл",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/3. rpm.md",
+      "line": 138,
+      "raw": "Глоссарий#rpm database| RPM Database",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "rpm database",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/4. Модули.md",
+      "line": 208,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | ролях Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/5. Patch management.md",
+      "line": 5,
+      "raw": "Synced/DevOps/Глоссарий.md#CVE | CVE",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "CVE",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/5. Patch management.md",
+      "line": 12,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | роли Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/5. Patch management.md",
+      "line": 163,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | продвинутых практиках Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/5. Patch management.md",
+      "line": 186,
+      "raw": "Synced/DevOps/Облачные сервисы и модели (XaaS)/6. Private cloud платформы/4. Proxmox VE/3. Эксплуатация и повседневное использование/2. Управление виртуальными машинами (KVM)/4. Snapshots.md | Proxmox VE",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/2. Управление учетными записями.md",
+      "line": 535,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/4. Sudo.md",
+      "line": 39,
+      "raw": "Synced/DevOps/Глоссарий.md#Effective UID (EUID) / Effective GID (EGID) | EUID",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "Effective UID (EUID) / Effective GID (EGID)",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/5. ACL.md",
+      "line": 212,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/6. PAM.md",
+      "line": 883,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/7. SSH на уровне ОС.md",
+      "line": 330,
+      "raw": "6. PAM\\| PAM",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/1. Архитектура и особенности ISC DHCP.md",
+      "line": 153,
+      "raw": "15. Логирование и Troubleshooting|Логировании и Troubleshooting",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/2. Установка и создание домена.md",
+      "line": 757,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/7. Пользователи, группы и организационные единицы.md|Пользователи и группы",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/3. Структура конфигурации и параметры Samba AD DC.md",
+      "line": 543,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP и Samba AD",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/3. Структура конфигурации и параметры Samba AD DC.md",
+      "line": 652,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|9. Интеграция DHCP и Samba AD через GSS-TSIG",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/4. DNS и интеграция с Samba AD.md",
+      "line": 483,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|интеграция DHCP с AD",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/4. DNS и интеграция с Samba AD.md",
+      "line": 580,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|Интеграция DHCP",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/5. BIND9 DLZ — архитектура, установка и настройка.md",
+      "line": 581,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP DDNS",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/5. BIND9 DLZ — архитектура, установка и настройка.md",
+      "line": 731,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP DDNS",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/6. Dynamic DNS и защищенные обновления GSS-TSIG.md",
+      "line": 1271,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|интеграции DHCP и Samba AD",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/6. Dynamic DNS и защищенные обновления GSS-TSIG.md",
+      "line": 1567,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP и GSS-TSIG",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/8. Сервисные учетные записи, SPN и делегирование полномочий.md",
+      "line": 1224,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|9. Интеграция DHCP и Samba AD через GSS-TSIG",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    }
+  ],
+  "official_references": [
+    "https://docs.victoriametrics.com/victoriametrics/vmalert/",
+    "https://prometheus.io/docs/guides/node-exporter/",
+    "https://docs.fluentbit.io/manual/data-pipeline/buffering",
+    "https://grafana.com/docs/loki/latest/operations/"
+  ]
+}
