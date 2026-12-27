@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-28",
+  "notes": {
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/1. Виртуализация VM и контейнеризация.md": {
+      "bytes": 27767,
+      "sha256": "83670944207b148905efa7471004ba34f4f0967c416d2ed86e4c1e8fb567730e",
+      "original_sha256": "fd567295652a0d8fd4c55a96fe5f35dbaff608e145cafe6e3f246591b865873f"
+    },
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/10. Контейнеризация и оркестрация — назначение и различия.md": {
+      "bytes": 19960,
+      "sha256": "b32fa8fef36e47f5cb346111050afdc299424a02181eecb38d037834838d24fa",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/2. Архитектура контейнеров Linux.md": {
+      "bytes": 20162,
+      "sha256": "0233e75232999118d6636304cdafbe707a298cd671798b5a607a854b9684da64",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/3. Namespaces и изоляция процессов.md": {
+      "bytes": 16876,
+      "sha256": "a5fc6bd1695100a4819277c8b4b871346cef4879b61e84ca5947a52bd1599957",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/4. Cgroups и управление ресурсами.md": {
+      "bytes": 17861,
+      "sha256": "cdd964b8ca9848d0deee4ca0f9737ebe5fd01b980c51e30b9acd8bd90c4f19ef",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/5. Union Filesystems и OverlayFS.md": {
+      "bytes": 16129,
+      "sha256": "90147e331ae6b31370eeab2c16b2157b0eebac8090a89ff1ca934d24e0a9ff66",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/6. Контейнерные образы и слои.md": {
+      "bytes": 17980,
+      "sha256": "a760a97ca9067dc8dd49f34f0280f275ea215dc8663b4a93c2246fc88d64f311",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/7. Стандарты OCI.md": {
+      "bytes": 13415,
+      "sha256": "9847d15ca2a008a67b4ea9302477605d51b89c3076e2f02ecdd5c617e8f0efa9",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/8. Container Runtime, CRI и эволюция рантаймов.md": {
+      "bytes": 16262,
+      "sha256": "a7dcc98226788e2fa8f0b9465e7297e7aa11f11ae32cf4dbe50ffcf9130745a7",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/9. Rootless Containers и модели безопасности.md": {
+      "bytes": 17785,
+      "sha256": "8c86181153004ae0984ad20fe1881338019908eba6590aec9ab7bc9f5cd88b05",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "original_first_note_preserved_and_extended": true,
+  "runtime_commands_executed": false,
+  "references": [
+    "https://man7.org/linux/man-pages/man7/namespaces.7.html",
+    "https://docs.kernel.org/admin-guide/cgroup-v2.html",
+    "https://docs.kernel.org/filesystems/overlayfs.html",
+    "https://specs.opencontainers.org/",
+    "https://kubernetes.io/docs/setup/production-environment/container-runtimes/",
+    "https://docs.docker.com/engine/security/rootless/",
+    "https://docs.docker.com/engine/security/",
+    "https://docs.docker.com/engine/containers/run/",
+    "https://docs.docker.com/engine/containers/resource_constraints/",
+    "https://docs.docker.com/build/building/multi-platform/",
+    "https://kubernetes.io/docs/concepts/architecture/"
+  ]
+}
