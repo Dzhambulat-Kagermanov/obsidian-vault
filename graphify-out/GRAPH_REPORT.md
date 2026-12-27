@@ -6,17 +6,17 @@
 
 | Показатель | Значение |
 |---|---:|
-| notes | 3257 |
-| with_content | 986 |
-| empty | 2271 |
-| headings | 3913 |
-| text_blocks | 16254 |
+| notes | 3290 |
+| with_content | 988 |
+| empty | 2302 |
+| headings | 3924 |
+| text_blocks | 16275 |
 | anchored_blocks | 2 |
-| folders | 525 |
-| nodes | 7697 |
-| edges | 11708 |
-| communities | 487 |
-| wikilinks | 1307 |
+| folders | 527 |
+| nodes | 7743 |
+| edges | 11839 |
+| communities | 498 |
+| wikilinks | 1361 |
 | link_issues | 87 |
 | duplicate_block_ids | 0 |
 | duplicate_numbers | 2 |

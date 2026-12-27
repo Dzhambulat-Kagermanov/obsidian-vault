@@ -8416,14 +8416,6 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/План раздела.md",
-    "title": "План раздела",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "4a0e6a12572d7d2af7eac2951ffaf258ffc749eb069bbbdaf0d6fd0ac55577a2",
-    "lines": 50
-  },
-  {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/0. Теория и фундаментальные концепции/1. Прямой (Forward) vs Обратный (Reverse) прокси.md",
     "title": "1. Прямой (Forward) vs Обратный (Reverse) прокси",
     "area": "DevOps",
@@ -9584,6 +9576,46 @@
     "lines": 1
   },
   {
+    "path": "Synced/DevOps/Брокеры сообщений/0. Фундаментальные концепции/6. Идемпотентность, дубликаты и повторная обработка.md",
+    "title": "6. Идемпотентность, дубликаты и повторная обработка",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/0. Фундаментальные концепции/7. Порядок сообщений, ключи и конкурентное потребление.md",
+    "title": "7. Порядок сообщений, ключи и конкурентное потребление",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/0. Фундаментальные концепции/8. Backpressure, перегрузка и ограничение потока.md",
+    "title": "8. Backpressure, перегрузка и ограничение потока",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/0. Фундаментальные концепции/9. Transactional Outbox, Inbox и границы транзакций.md",
+    "title": "9. Transactional Outbox, Inbox и границы транзакций",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/0. Фундаментальные концепции/10. Контракты сообщений, версии схем и совместимость.md",
+    "title": "10. Контракты сообщений, версии схем и совместимость",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Брокеры сообщений/1. Apache Kafka/1. Архитектура и принципы работы.md",
     "title": "1. Архитектура и принципы работы",
     "area": "DevOps",
@@ -9864,23 +9896,239 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Брокеры сообщений/3. Современные и легковесные альтернативы/1. NATS и NATS JetStream.md",
-    "title": "1. NATS и NATS JetStream",
+    "path": "Synced/DevOps/Брокеры сообщений/2. RabbitMQ/19. Обслуживание, Feature Flags и обновления RabbitMQ и Erlang.md",
+    "title": "19. Обслуживание, Feature Flags и обновления RabbitMQ и Erlang",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "d482cbabda7bf23d406e7b1b7536f87809aa3b62727e5ea735fd4cdd3808ec9b",
+    "lines": 22
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/1. Назначение, архитектура и различия Core NATS и JetStream.md",
+    "title": "1. Назначение, архитектура и различия Core NATS и JetStream",
     "area": "DevOps",
     "has_content": true,
     "sha256": "70f35aeda7cf222c4de7e3973eb133a24fc3dc187dbbc4a3a82cb9fd05a8dd8b",
     "lines": 3
   },
   {
-    "path": "Synced/DevOps/Брокеры сообщений/3. Современные и легковесные альтернативы/2. Apache Pulsar.md",
-    "title": "2. Apache Pulsar",
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/2. Установка, конфигурация и NATS CLI.md",
+    "title": "2. Установка, конфигурация и NATS CLI",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/3. Subjects, Queue Groups и Request-Reply.md",
+    "title": "3. Subjects, Queue Groups и Request-Reply",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/4. JetStream Streams, Storage и Retention.md",
+    "title": "4. JetStream Streams, Storage и Retention",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/5. Consumers, Acknowledgements и повторная доставка.md",
+    "title": "5. Consumers, Acknowledgements и повторная доставка",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/6. Дедупликация, порядок и границы гарантий доставки.md",
+    "title": "6. Дедупликация, порядок и границы гарантий доставки",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/7. Кластеризация, репликация и поведение при отказах.md",
+    "title": "7. Кластеризация, репликация и поведение при отказах",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/8. Accounts, Users, NKeys, JWT и TLS.md",
+    "title": "8. Accounts, Users, NKeys, JWT и TLS",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/9. Лимиты, Slow Consumers и управление нагрузкой.md",
+    "title": "9. Лимиты, Slow Consumers и управление нагрузкой",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/10. Мониторинг и диагностика.md",
+    "title": "10. Мониторинг и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/11. Обслуживание и обновления.md",
+    "title": "11. Обслуживание и обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/1. NATS и JetStream/12. Резервное копирование, восстановление и production-топологии.md",
+    "title": "12. Резервное копирование, восстановление и production-топологии",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "b60d62c4def378ccabe6890974956cc78ee6161516a80e4071de3e2f59d97f4a",
+    "lines": 24
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/1. Архитектура Brokers, BookKeeper и Metadata Store.md",
+    "title": "1. Архитектура Brokers, BookKeeper и Metadata Store",
     "area": "DevOps",
     "has_content": true,
     "sha256": "9054715d83acd635b2a3e7a3ef311d0c6900f68004e02af94e22f4d0deca77b9",
     "lines": 3
   },
   {
-    "path": "Synced/DevOps/Брокеры сообщений/3. Современные и легковесные альтернативы/3. Использование БД как брокеров.md",
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/2. Развёртывание и базовая конфигурация.md",
+    "title": "2. Развёртывание и базовая конфигурация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/3. Tenants, Namespaces, Topics и партиции.md",
+    "title": "3. Tenants, Namespaces, Topics и партиции",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/4. Producers, Subscriptions и типы подписок.md",
+    "title": "4. Producers, Subscriptions и типы подписок",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/5. Acknowledgements, Redelivery, Retry и Dead Letter Topics.md",
+    "title": "5. Acknowledgements, Redelivery, Retry и Dead Letter Topics",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/6. Порядок, дедупликация и транзакции.md",
+    "title": "6. Порядок, дедупликация и транзакции",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/7. Retention, Backlog, Compaction и Tiered Storage.md",
+    "title": "7. Retention, Backlog, Compaction и Tiered Storage",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/8. Репликация данных и восстановление BookKeeper.md",
+    "title": "8. Репликация данных и восстановление BookKeeper",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/9. Geo-Replication и переключение между кластерами.md",
+    "title": "9. Geo-Replication и переключение между кластерами",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/10. Schemas, Pulsar IO и Pulsar Functions — обзор интеграций.md",
+    "title": "10. Schemas, Pulsar IO и Pulsar Functions — обзор интеграций",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/11. Аутентификация, авторизация, TLS и изоляция арендаторов.md",
+    "title": "11. Аутентификация, авторизация, TLS и изоляция арендаторов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/12. Мониторинг, диагностика и настройка производительности.md",
+    "title": "12. Мониторинг, диагностика и настройка производительности",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/13. Обслуживание, обновления и совместимость клиентов.md",
+    "title": "13. Обслуживание, обновления и совместимость клиентов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/2. Apache Pulsar/14. Защита данных, восстановление и production-топологии.md",
+    "title": "14. Защита данных, восстановление и production-топологии",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/3. Другие брокеры и альтернативы/3. Использование БД как брокеров.md",
     "title": "3. Использование БД как брокеров",
     "area": "DevOps",
     "has_content": true,
@@ -9920,12 +10168,28 @@
     "lines": 2
   },
   {
+    "path": "Synced/DevOps/Брокеры сообщений/5. Интеграция в DevOps-процессы/4. Защита данных и проверка восстановления брокеров.md",
+    "title": "4. Защита данных и проверка восстановления брокеров",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Брокеры сообщений/6. Troubleshooting и оптимизация производительности.md",
     "title": "6. Troubleshooting и оптимизация производительности",
     "area": "DevOps",
     "has_content": true,
     "sha256": "58e3a2af996591240f479ae1cfcfdaaa20a9ae138124ca2f0ef888533c82074c",
     "lines": 5
+  },
+  {
+    "path": "Synced/DevOps/Брокеры сообщений/План раздела.md",
+    "title": "План раздела",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "ee3b395990193e9520013ac2d815a98516fc4a8e7b5036b72974235a55942f79",
+    "lines": 93
   },
   {
     "path": "Synced/DevOps/Глоссарий.md",
