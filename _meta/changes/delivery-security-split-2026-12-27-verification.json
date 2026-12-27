@@ -1,0 +1,27 @@
+{
+  "new_root_sections": 8,
+  "original_notes_accounted_for": 350,
+  "attachment_preserved": true,
+  "headings_preserved": 926,
+  "block_ids_preserved": 0,
+  "new_shared_topics": 14,
+  "shared_merge_targets": 7,
+  "other_notes_with_updated_links": 10,
+  "new_link_errors": 0,
+  "old_pki_links_fixed": 3,
+  "remaining_preexisting_link_issues": 84,
+  "all_new_roots_indexed": true,
+  "old_root_removed": true,
+  "old_paths_in_active_notes": 0,
+  "manual_navigation_pages_created": 0,
+  "files_by_root": {
+    "CI-CD": 71,
+    "Тестирование и обеспечение качества": 63,
+    "Управление артефактами": 70,
+    "DevSecOps и безопасность цепочки поставок": 34,
+    "Управление идентификацией и доступом (IAM)": 19,
+    "Управление секретами": 48,
+    "PKI и криптография в инфраструктуре": 23,
+    "Безопасность инфраструктуры": 22
+  }
+}

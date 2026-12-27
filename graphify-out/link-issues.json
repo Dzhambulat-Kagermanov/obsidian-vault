@@ -1,46 +1,6 @@
 {
   "links": [
     {
-      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/2. Infisical/8. Аутентификация пользователей и SSO.md",
-      "line": 462,
-      "raw": "Synced/DevOps/Доменная инфраструктура/1. Keycloak|Keycloak",
-      "target": "",
-      "anchor": "",
-      "status": "missing_file"
-    },
-    {
-      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/2. Infisical/8. Аутентификация пользователей и SSO.md",
-      "line": 463,
-      "raw": "Synced/DevOps/Доменная инфраструктура/2. Samba Active Directory DC|Samba Active Directory DC",
-      "target": "",
-      "anchor": "",
-      "status": "missing_file"
-    },
-    {
-      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/3. HashiCorp Vault/1. Архитектура и принципы работы.md",
-      "line": 1437,
-      "raw": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей.md|Инфраструктура открытых ключей",
-      "target": "",
-      "anchor": "",
-      "status": "missing_file"
-    },
-    {
-      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/3. HashiCorp Vault/2. Установка и настройка Vault на Linux.md",
-      "line": 1443,
-      "raw": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей.md|Инфраструктура открытых ключей",
-      "target": "",
-      "anchor": "",
-      "status": "missing_file"
-    },
-    {
-      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/1. Основы криптографии.md",
-      "line": 30,
-      "raw": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей.md | Инфраструктура открытых ключей",
-      "target": "",
-      "anchor": "",
-      "status": "missing_file"
-    },
-    {
       "source": "Synced/DevOps/Глоссарий.md",
       "line": 4,
       "raw": "Глоссарий#термин| термин",
@@ -692,6 +652,22 @@
       "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/8. Сервисные учетные записи, SPN и делегирование полномочий.md",
       "line": 1224,
       "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|9. Интеграция DHCP и Samba AD через GSS-TSIG",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Управление секретами/1. Infisical/8. Аутентификация пользователей и SSO.md",
+      "line": 462,
+      "raw": "Synced/DevOps/Доменная инфраструктура/1. Keycloak|Keycloak",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Управление секретами/1. Infisical/8. Аутентификация пользователей и SSO.md",
+      "line": 463,
+      "raw": "Synced/DevOps/Доменная инфраструктура/2. Samba Active Directory DC|Samba Active Directory DC",
       "target": "",
       "anchor": "",
       "status": "missing_file"

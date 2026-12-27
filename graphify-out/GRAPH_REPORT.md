@@ -6,18 +6,18 @@
 
 | Показатель | Значение |
 |---|---:|
-| notes | 3378 |
-| with_content | 987 |
-| empty | 2391 |
+| notes | 3571 |
+| with_content | 981 |
+| empty | 2590 |
 | headings | 3914 |
-| text_blocks | 16254 |
+| text_blocks | 16252 |
 | anchored_blocks | 2 |
-| folders | 528 |
-| nodes | 7822 |
-| edges | 11950 |
-| communities | 534 |
+| folders | 549 |
+| nodes | 8036 |
+| edges | 12343 |
+| communities | 526 |
 | wikilinks | 1304 |
-| link_issues | 87 |
+| link_issues | 84 |
 | duplicate_block_ids | 0 |
 | duplicate_numbers | 2 |
 
@@ -40,9 +40,9 @@ graph.html содержит все заметки и папки, без тыся
 
 ## Существующие проблемы
 
-Неподтверждённых/неоднозначных wikilinks: 87. Полный список с исходными строками: link-issues.json. Исходные заметки автоматически не исправлялись.
+Неподтверждённых/неоднозначных wikilinks: 84. Полный список с исходными строками: link-issues.json. Исходные заметки автоматически не исправлялись.
 
-- `missing_file`: 80
+- `missing_file`: 77
 - `missing_anchor`: 6
 - `ambiguous_file`: 1
 

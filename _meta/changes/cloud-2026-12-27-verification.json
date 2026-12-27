@@ -1,0 +1,17 @@
+{
+  "all_original_material_accounted_for": true,
+  "documented_small_content_corrections": 5,
+  "identical_duplicates_merged": 4,
+  "original_files": 272,
+  "final_files": 459,
+  "new_topics": 191,
+  "all_files_indexed": true,
+  "duplicate_numbers": 0,
+  "new_link_errors": 0,
+  "section_link_errors": 0,
+  "protected_original_topics": {
+    "Proxmox VE": 64,
+    "OpenStack operations": 52
+  },
+  "navigation_pages_created": 0
+}
