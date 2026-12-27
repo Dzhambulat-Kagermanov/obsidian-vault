@@ -1,0 +1,719 @@
+{
+  "links": [
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/2. Infisical/8. Аутентификация пользователей и SSO.md",
+      "line": 462,
+      "raw": "Synced/DevOps/Доменная инфраструктура/1. Keycloak|Keycloak",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/2. Infisical/8. Аутентификация пользователей и SSO.md",
+      "line": 463,
+      "raw": "Synced/DevOps/Доменная инфраструктура/2. Samba Active Directory DC|Samba Active Directory DC",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/3. HashiCorp Vault/1. Архитектура и принципы работы.md",
+      "line": 1437,
+      "raw": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей.md|Инфраструктура открытых ключей",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/1. Управление идентификацией и доступом (IAM)/3. HashiCorp Vault/2. Установка и настройка Vault на Linux.md",
+      "line": 1443,
+      "raw": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей.md|Инфраструктура открытых ключей",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/1. Основы криптографии.md",
+      "line": 30,
+      "raw": "Synced/DevOps/CI-CD, артефакты, тестирование и DevSecOps/5. DevSecOps и безопасность цепочки поставок/9. PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей.md | Инфраструктура открытых ключей",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Глоссарий.md",
+      "line": 4,
+      "raw": "Глоссарий#термин| термин",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "термин",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 6,
+      "raw": "1. Управление процессами| 11. Процессы и ресурсы",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 6,
+      "raw": "1. Основы работы с дисками и файловыми системами| 9. Файловые системы и диски",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 6,
+      "raw": "1. Модули ядра | 13. Ядро и восстановление",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 51,
+      "raw": "1. Виртуализация (VM) vs Контейнеризация | Виртуализация (VM) vs Контейнеризация",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 106,
+      "raw": "1. Управление процессами| Процессы и ресурсы",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 205,
+      "raw": "1. Основы работы с дисками и файловыми системами|Файловые системы и диски",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 378,
+      "raw": "1. Модули ядра|Ядро и восстановление",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 446,
+      "raw": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура|Архитектура",
+      "target": "",
+      "anchor": "",
+      "status": "ambiguous_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 448,
+      "raw": "1. SELinux, AppArmor|Безопасность хоста",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/1. Принцип работы ОС.md",
+      "line": 457,
+      "raw": "1. journald, rsyslog, logrotate|Логирование и аудит",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 189,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/11. Процессы и ресурсы/7. Отладка\\|Отладка",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 190,
+      "raw": "7. Проверка и восстановление\\|Проверка и восстановление",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 191,
+      "raw": "5. OOM Killer\\|OOM Killer",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 192,
+      "raw": "6. Диагностика и анализ трафика\\|Диагностика и анализ трафика",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
+      "line": 193,
+      "raw": "5. Мониторинг\\|Мониторинг",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/3. Документирование.md",
+      "line": 162,
+      "raw": "6. Best practices| Best practices Terraform",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/3. Документирование.md",
+      "line": 162,
+      "raw": "1. Роли и Коллекции| Роли и Коллекции Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 241,
+      "raw": "4. Resilience| Istio Resilience",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 389,
+      "raw": "1. MinIO| MinIO",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 389,
+      "raw": "4. Point-in-Time Recovery (PITR) с использованием WAL-архивов| PostgreSQL PITR",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 389,
+      "raw": "1. Redis| Redis",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 617,
+      "raw": "1. Pod| объекте Pod",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
+      "line": 617,
+      "raw": "3. Deployment| Deployment",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 123,
+      "raw": "1. kube-apiserver| компонентов Kubernetes",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 123,
+      "raw": "2. Ключевые команды| ключевых команд kubectl",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 161,
+      "raw": "4. Жизненный цикл| жизненный цикл TF",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 174,
+      "raw": "1. Определение облачных вычислений (NIST)\\| Определение облачных вычислений (NIST)",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 229,
+      "raw": "1. kube-apiserver| изучение компонентов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
+      "line": 233,
+      "raw": "1. Prometheus| Prometheus",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/1. Основы работы в терминале и навигация по ФС.md",
+      "line": 320,
+      "raw": "2. File capabilities вместо SUID| capabilities",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/1. Основы работы в терминале и навигация по ФС.md",
+      "line": 600,
+      "raw": "1. Стратегии| стратегиях бэкапа",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/1. Основы работы в терминале и навигация по ФС.md",
+      "line": 600,
+      "raw": "7. Проверка и восстановление| восстановлении ФС",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/1. Основы работы в терминале и навигация по ФС.md",
+      "line": 747,
+      "raw": "1. Роли и Коллекции| Роли и Коллекции Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/2. Stdin, Stdout, Stderr, пайплайны, перенаправления.md",
+      "line": 6,
+      "raw": "4. Bash скрипты| написания скриптов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/2. Stdin, Stdout, Stderr, пайплайны, перенаправления.md",
+      "line": 212,
+      "raw": "6. Шаблоны| Ansible шаблонах",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/2. Stdin, Stdout, Stderr, пайплайны, перенаправления.md",
+      "line": 323,
+      "raw": "1. Fluent Bit| агентов сбора логов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 4,
+      "raw": "4. Bash скрипты| скриптинг",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 106,
+      "raw": "2. Базовые образы| Базовые образы",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 204,
+      "raw": "1. Модули ядра| Ядро и восстановление",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 322,
+      "raw": "1. Multi-stage builds| Multi-stage builds",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/5. Разница между дистрибутивами Linux.md",
+      "line": 374,
+      "raw": "3. Playbooks| Playbooks",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/6. Редакторы и среда/1. VIM.md",
+      "line": 519,
+      "raw": "4. Bash скрипты| bash-скриптов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/6. Редакторы и среда/2. Nano, MC Edit, Neovim.md",
+      "line": 847,
+      "raw": "1. PR-Driven Infrastructure| PR-Driven Infrastructure",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/6. Редакторы и среда/3. Shell окружение.md",
+      "line": 6,
+      "raw": "4. Bash скрипты| bash-скриптов",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/1. apt.md",
+      "line": 492,
+      "raw": "1. Роли и Коллекции| ролях Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/2. dpkg.md",
+      "line": 11,
+      "raw": "4. Bash скрипты| bash-скрипты",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/2. dpkg.md",
+      "line": 294,
+      "raw": "4. Bash скрипты| bash-скрипты",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/2. dpkg.md",
+      "line": 643,
+      "raw": "1. Роли и Коллекции| ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/3. Репозитории.md",
+      "line": 11,
+      "raw": "2. Инфраструктура открытых ключей| PKI",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/3. Репозитории.md",
+      "line": 302,
+      "raw": "2. Инфраструктура открытых ключей| Инфраструктуре открытых ключей",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/4. pinning.md",
+      "line": 224,
+      "raw": "1. Роли и Коллекции| создания ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/5. unattended-upgrades.md",
+      "line": 132,
+      "raw": "3. Deployment| Rolling Updates",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/5. unattended-upgrades.md",
+      "line": 211,
+      "raw": "1. Роли и Коллекции| создания ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/1. dnf.md",
+      "line": 10,
+      "raw": "4. Bash скрипты| bash-скриптами",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/1. dnf.md",
+      "line": 222,
+      "raw": "2. Инфраструктура открытых ключей| PKI",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/2. yum.md",
+      "line": 311,
+      "raw": "1. Роли и Коллекции| создания ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/3. rpm.md",
+      "line": 3,
+      "raw": "Глоссарий#rpm database| RPM Database",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "rpm database",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/3. rpm.md",
+      "line": 10,
+      "raw": "4. Bash скрипты| bash-скрипты",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/3. rpm.md",
+      "line": 11,
+      "raw": "Глоссарий#spec-файл| spec-файлов",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "spec-файл",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/3. rpm.md",
+      "line": 138,
+      "raw": "Глоссарий#rpm database| RPM Database",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "rpm database",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/4. Модули.md",
+      "line": 208,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | ролях Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/5. Patch management.md",
+      "line": 5,
+      "raw": "Synced/DevOps/Глоссарий.md#CVE | CVE",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "CVE",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/5. Patch management.md",
+      "line": 12,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | роли Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/5. Patch management.md",
+      "line": 163,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | продвинутых практиках Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/5. Patch management.md",
+      "line": 186,
+      "raw": "Synced/DevOps/Облачные сервисы и модели (XaaS)/6. Private cloud платформы/4. Proxmox VE/3. Эксплуатация и повседневное использование/2. Управление виртуальными машинами (KVM)/4. Snapshots.md | Proxmox VE",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/2. Управление учетными записями.md",
+      "line": 535,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/4. Sudo.md",
+      "line": 39,
+      "raw": "Synced/DevOps/Глоссарий.md#Effective UID (EUID) / Effective GID (EGID) | EUID",
+      "target": "Synced/DevOps/Глоссарий.md",
+      "anchor": "Effective UID (EUID) / Effective GID (EGID)",
+      "status": "missing_anchor"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/5. ACL.md",
+      "line": 212,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/6. PAM.md",
+      "line": 883,
+      "raw": "Synced/DevOps/IaC/6. Ansible (Продвинутые практики)/1. Роли и Коллекции.md | ролей Ansible",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/7. SSH на уровне ОС.md",
+      "line": 330,
+      "raw": "6. PAM\\| PAM",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/1. Архитектура и особенности ISC DHCP.md",
+      "line": 153,
+      "raw": "15. Логирование и Troubleshooting|Логировании и Troubleshooting",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/2. Установка и создание домена.md",
+      "line": 757,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/7. Пользователи, группы и организационные единицы.md|Пользователи и группы",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/3. Структура конфигурации и параметры Samba AD DC.md",
+      "line": 543,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP и Samba AD",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/3. Структура конфигурации и параметры Samba AD DC.md",
+      "line": 652,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|9. Интеграция DHCP и Samba AD через GSS-TSIG",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/4. DNS и интеграция с Samba AD.md",
+      "line": 483,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|интеграция DHCP с AD",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/4. DNS и интеграция с Samba AD.md",
+      "line": 580,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|Интеграция DHCP",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/5. BIND9 DLZ — архитектура, установка и настройка.md",
+      "line": 581,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP DDNS",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/5. BIND9 DLZ — архитектура, установка и настройка.md",
+      "line": 731,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP DDNS",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/6. Dynamic DNS и защищенные обновления GSS-TSIG.md",
+      "line": 1271,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|интеграции DHCP и Samba AD",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/6. Dynamic DNS и защищенные обновления GSS-TSIG.md",
+      "line": 1567,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP и GSS-TSIG",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    },
+    {
+      "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/8. Сервисные учетные записи, SPN и делегирование полномочий.md",
+      "line": 1224,
+      "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|9. Интеграция DHCP и Samba AD через GSS-TSIG",
+      "target": "",
+      "anchor": "",
+      "status": "missing_file"
+    }
+  ],
+  "duplicate_block_ids": [],
+  "duplicate_numbers": [
+    {
+      "folder": "Backend/Nest.js",
+      "number": 3,
+      "files": [
+        "Synced/Backend/Nest.js/3. DTO, Валидация (class-validator) и Сериализация.md",
+        "Synced/Backend/Nest.js/3. Работа с данными (ORM, Отношения и Транзакции).md"
+      ]
+    },
+    {
+      "folder": "DevOps/Сетевое и системное администрирование/2. Сети/11. VoIP/4. Asterisk",
+      "number": 14,
+      "files": [
+        "Synced/DevOps/Сетевое и системное администрирование/2. Сети/11. VoIP/4. Asterisk/14. Asterisk Realtime.md",
+        "Synced/DevOps/Сетевое и системное администрирование/2. Сети/11. VoIP/4. Asterisk/14. FreePBX, Elastix.md"
+      ]
+    }
+  ]
+}

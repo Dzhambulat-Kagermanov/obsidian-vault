@@ -1,0 +1,3 @@
+graphifyy==0.9.134
+networkx==3.7
+numpy==2.5.5

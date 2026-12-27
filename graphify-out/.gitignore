@@ -1,0 +1,3 @@
+navigation*.sqlite*
+cache/
+__pycache__/
