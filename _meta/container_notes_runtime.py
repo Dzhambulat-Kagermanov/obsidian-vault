@@ -304,3 +304,292 @@ crun реализует OCI runtime с другой реализацией; gVis
 Shim::Промежуточный управляющий процесс между containerd и runtime/task.
 Runtime handler::Именованная конфигурация исполнения, выбираемая через CRI.
 RuntimeClass::Kubernetes-ресурс выбора настроенного runtime handler.''','F7 F8 R1 R3 R6 R7')
+
+    add('R5', r'''
+## 1. Выбор клиента по интерфейсу и владельцу
+
+| Клиент | Интерфейс | Основная роль | Ограничение |
+|---|---|---|---|
+| ctr | Native containerd API | Диагностика и низкоуровневые операции | Не является полноценным CRI-клиентом |
+| nerdctl | Native API и дополнительные интеграции | Docker-подобный standalone workflow | Нужны отдельные CNI/BuildKit и другие компоненты по функции |
+| crictl | CRI RuntimeService/ImageService | Диагностика Kubernetes runtime | Не управляет Kubernetes desired state |
+| docker | Engine API | Workload Docker Engine | Другой API и часто другой instance/socket |
+
+Наличие похожих команд `images`, `run`, `ps` не означает взаимозаменяемость. `ctr --namespace k8s.io` даёт native view CRI-managed metadata, но не превращает ctr в kubelet. Metadata namespace не является Linux netns или Kubernetes namespace.
+
+## 2. Безопасная native диагностика
+
+На Linux host с containerd, без изменения workload:
+
+```bash
+sudo ctr version
+sudo ctr namespaces list
+sudo ctr plugins ls
+sudo ctr --namespace k8s.io containers list
+sudo ctr --namespace k8s.io tasks list
+sudo ctr --namespace k8s.io images list
+```
+
+Если Kubernetes здесь отсутствует, пустой список ожидаем. Для другого socket задают `--address` по действительной unit/config. Не подставляют Docker-managed socket наугад. `ctr plugins ls` различает доступность конкретного plugin и доступность daemon в целом.
+
+Для отдельного standalone примера, не в `k8s.io`:
+
+```bash
+sudo ctr --namespace kb-native images pull docker.io/library/alpine:3.21
+sudo ctr --namespace kb-native run --rm docker.io/library/alpine:3.21 kb-native-test /bin/echo native-ok
+sudo ctr --namespace kb-native images remove docker.io/library/alpine:3.21
+```
+
+Ожидается `native-ok`. Здесь не требуется внешний networking процесса, CNI и published port. Этот пример не описывает production service manager, restart policy или Compose; для них выбирают подходящий верхний слой.
+
+## 3. Nerdctl и состав установки
+
+nerdctl предоставляет знакомые `run`, `logs`, `build`, Compose-подобные workflows, но Docker Engine не устанавливает. Minimal archive и full distribution различаются; наличие команды build требует доступного BuildKit, а обычная bridge-сеть — CNI plugins/config. Rootless использует дополнительные компоненты и delegation. Версии и поддержка Compose-полей проверяются именно у nerdctl.
+
+После отдельной установки утверждённого nerdctl bundle на standalone host:
+
+```bash
+nerdctl --version
+sudo nerdctl --namespace kb-standalone info
+sudo nerdctl --namespace kb-standalone run --rm --net none \
+  docker.io/library/alpine:3.21 echo nerdctl-ok
+```
+
+`--net none` намеренно исключает требование подключённой CNI сети для этого процесса, но pull выполняется daemon/client по своему пути и требует registry access. Ожидается `nerdctl-ok`. Переход к обычному bridge требует законченной установки CNI; не пишут nerdctl network defaults поверх CNI Kubernetes-node. Флаг namespace не обеспечивает security isolation от администратора socket.
+
+## 4. Crictl и явный endpoint
+
+crictl устанавливают совместимой с целевым Kubernetes ветки, проверяя официальный release и целостность. На node администратор создаёт `/etc/crictl.yaml` с фактическим socket:
+
+```yaml
+runtime-endpoint: unix:///run/containerd/containerd.sock
+image-endpoint: unix:///run/containerd/containerd.sock
+timeout: 10
+debug: false
+```
+
+```bash
+sudo crictl version
+sudo crictl info
+sudo crictl pods
+sudo crictl ps -a
+sudo crictl images
+```
+
+Это не создаёт Pod и не применяет Kubernetes manifest. `crictl logs <container-id>`, `inspect <container-id>`, `inspectp <sandbox-id>` читают конкретные объекты после выбора ID из списка. Нельзя путать Pod UID с sandbox ID и container ID. Некоторые CRI команды поддерживают дополнительные flags в зависимости от версии; для automation используют machine-readable output и проверяют help.
+
+## 5. Почему не управляют desired state через debug-клиент
+
+`crictl stop/rm` напрямую меняет runtime, но kubelet может немедленно создать замену. `ctr delete` ещё сильнее обходит CRI bookkeeping. Для deployment/scale/drain используют Kubernetes API, а crictl — для диагностики node, в том числе когда API server недоступен. Исключительные аварийные действия требуют понимания владельца и последующего reconciliation.
+
+Разовая проверка `crictl pull` может отличаться от kubelet pull, поскольку kubelet передаёт imagePullSecrets и credential-provider данные. Успешный ctr pull не доказывает работоспособность CRI resolver, а неуспешный crictl без credentials не доказывает неверный Pod secret.
+
+## 6. Критерий правильной команды
+
+До mutation отвечают: какой daemon/socket, какой metadata namespace, какой владелец и какой ожидаемый lifecycle? Read-only списки безопаснее для первого шага. Если задача относится к приложению Kubernetes, начинают с Pod events/status и переходят к CRI ID. Если к standalone — используют отдельное пространство и сохранённый manifest, не смешивая независимые managers одного контейнера.
+''', '''Почему ctr в k8s.io всё ещё не CRI client?
+Какие зависимости nerdctl нужны для build и сети?
+Почему run --net none не отменяет registry access для pull?
+Как imagePullSecrets объясняют различие crictl и kubelet pull?
+Почему crictl stop не меняет desired state Kubernetes?''',
+    'Клиента выбирают по API, а не похожему названию команды.|Socket, namespace и владелец workload проверяют до mutation.|Crictl помогает runtime-диагностике, Kubernetes API управляет desired state.',
+    '''Native API::Собственный интерфейс containerd, отличный от CRI.
+CRI endpoint::Адрес сервера RuntimeService/ImageService.
+Bookkeeping::Согласованные метаданные владельца о созданных ресурсах.
+Credential provider::Механизм предоставления credentials для получения images.''','R1 R2 R3 R6 R8')
+
+    add('R6', r'''
+## 1. Что требуется Kubernetes-node
+
+Рабочая node объединяет совместимые kubelet/containerd/CRI версии, согласованный cgroup driver, доступ к registry и sandbox image, CNI networking и host prerequisites. Установка одного containerd не делает node Ready. Версии выбирают по официальной compatibility/support политике выбранной платформы и дистрибутива; не предполагают бесконечную поддержку старой minor.
+
+Для управляемого кластера runtime обычно обслуживает provider; ручная замена binary/config может быть неподдерживаемой. В self-managed среде изменения node сначала испытывают на staging и проводят через maintenance/drain с учётом disruption budget. Этот конспект объясняет интеграцию runtime, а не заменяет полный bootstrap control plane.
+
+## 2. Endpoint и CRI plugin
+
+Kubelet должен обращаться к фактическому Unix socket containerd, часто `unix:///run/containerd/containerd.sock`. Его задаёт bootstrap tool/конфигурация kubelet; путь нельзя угадывать по наличию каталога. Несколько установленных runtimes требуют явного выбора. В containerd нужный CRI plugin не должен быть disabled и должен иметь healthy status.
+
+```bash
+sudo systemctl status containerd kubelet --no-pager
+sudo ctr plugins ls
+sudo crictl --runtime-endpoint unix:///run/containerd/containerd.sock version
+sudo crictl --runtime-endpoint unix:///run/containerd/containerd.sock info
+sudo systemctl cat kubelet
+```
+
+На уже настроенной node ожидается поддерживаемый CRI API и runtime ready. Unit/drop-ins kubelet показывают источники flags, но секреты и kubeconfig не выводят в общий diagnostic report. Системный socket containerd может отличаться от Docker-managed instance.
+
+## 3. Cgroup driver и ресурсы
+
+На systemd host с cgroup v2 предпочтительно согласовать systemd driver runtime и kubelet, соблюдая single-writer управление cgroup деревом. В containerd runc options это `SystemdCgroup = true` по [[R3#3. Config v2 и v3 без смешивания plugin IDs|соответствующей версии config]]. Старые и новые plugin IDs различаются.
+
+В kubelet ручная настройка выглядит как поле `cgroupDriver: systemd` его KubeletConfiguration. Современные версии могут получать driver через CRI RuntimeConfig, но это зависит от Kubernetes feature/version и runtime поддержки. Поэтому сначала проверяют способ управления конкретного bootstrap tool и фактические logs, а не добавляют противоречивые flags в несколько файлов.
+
+Смена driver на действующей node — миграция: уже созданные cgroups и sandbox могут остаться в прежней схеме. Нередко безопаснее подготовить новую node и перенести workload штатно. CPU/memory requests/limits из Kubernetes переводятся по стеку kubelet → CRI → OCI/cgroup; enforcement проверяют на node, а планирование — в scheduler.
+
+## 4. CNI и sandbox
+
+CNI add-on устанавливает binaries/config и формирует сетевой dataplane согласно своей архитектуре. Containerd вызывает нужный сетевой путь при создании sandbox, но сам не заменяет полноценный cluster network. `NetworkPluginNotReady` часто указывает на отсутствие config/binaries или неготовность CNI, а не ошибку приложения.
+
+Не создают случайный standalone bridge config в `/etc/cni/net.d` рядом с cluster add-on: выбор конфигурации может измениться и разрушить Pod networking. Проверяют инструкции своего CNI, его DaemonSet/events и node journal. Host routing, forwarding, firewall и sysctls готовят под этот CNI; blanket flush rules не является допустимой установкой сети.
+
+Sandbox image должен быть доступен node с правильной платформой и trust chain. В закрытой среде заранее зеркалируют все необходимые artifacts и согласуют image reference в version-specific config. Ошибка pull pause image возникает ещё до app container и не исправляется сменой readiness probe.
+
+## 5. Registry и credentials
+
+CRI registry hosts/CA конфигурация принадлежит node runtime; Pod imagePullSecrets предоставляет kubelet для нужного workload. Native ctr pull может использовать другой resolver config. Проверяют DNS/CA/time/proxy, repository path, digest и scopes. Не отключают TLS verification, чтобы скрыть неверный CA bundle.
+
+`ImagePullBackOff` — режим повторов после ошибки, а не первопричина. В Pod events обычно есть исходное сообщение: denied, manifest unknown, timeout или certificate failure. Выбирают исправление по нему и проверяют новый pull через тот же реальный путь.
+
+## 6. Подтверждение интеграции
+
+С административной машины с разрешённым kubeconfig читают `kubectl get nodes -o wide`, `kubectl describe node <node>` и events Pod. На node сопоставляют `crictl pods`, `ps -a`, inspectp/inspect и journal containerd/kubelet. Node Ready не доказывает готовность каждого приложения; внешний запрос и probes дополняют проверку.
+
+Для изменения runtime сначала оценивают impact и capacity остальных nodes, затем штатно drain по принятой процедуре. Не копируют универсальный drain с `--delete-emptydir-data` без понимания потери локальных данных. После maintenance возвращают node в scheduling только после проверки runtime, CNI, storage и реального workload.
+''', '''Почему containerd active не означает node Ready?
+Как kubelet находит CRI endpoint?
+Почему driver cgroups должен быть согласован?
+Почему нельзя писать произвольный bridge CNI config на cluster node?
+Что отличает ImagePullBackOff от его исходной ошибки?''',
+    'Интеграция требует согласованного runtime, kubelet, CNI и registry.|Версии определяют config и способ выбора cgroup driver.|Готовность проверяют на границах node, sandbox, контейнера и приложения.',
+    '''Node Ready::Состояние node по условиям Kubernetes, не гарантия готовности всех приложений.
+RuntimeConfig::CRI-возможность передачи runtime configuration клиенту.
+Drain::Штатное выведение workload с node перед обслуживанием.
+ImagePullBackOff::Состояние увеличивающихся пауз между неудачными pull попытками.''','R2 R3 R5 R7 R8')
+
+    add('R7', r'''
+## 1. Модель привилегий runtime
+
+Доступ к containerd socket позволяет управлять процессами, rootfs и mounts с полномочиями daemon. Metadata namespace `k8s.io` или `default` не является самостоятельной границей между недоверенными пользователями. Socket не публикуют без защиты, не делают world-writable и не передают обычному приложению.
+
+Rootless containerd — отдельная конфигурация с user namespaces, subordinate IDs, RootlessKit/networking и cgroup delegation. Непривилегированный `USER` внутри контейнера не означает rootless daemon. Общие механизмы — [[F9|rootless и модели безопасности]], а Docker-specific setup не копируют буквально в containerd.
+
+## 2. Ограничения процесса
+
+SecurityContext Kubernetes или standalone OCI spec задаёт UID/GID, capabilities, seccomp, LSM, read-only rootfs и mounts. Runtime применяет их через ядро. `privileged` существенно расширяет доступ и часто снимает важные ограничения; его не используют как автоматический ответ на permission error.
+
+Контейнер с hostPath, host PID/network, devices или runtime socket может пересечь ожидаемые границы. Образ без shell не защищает от уязвимого приложения и опасного mount. Проверяют фактический OCI spec/cgroup и node security policy, а не только намерение автора YAML.
+
+## 3. CPU, память и PIDs
+
+Kubernetes requests влияют на scheduling и веса/резервирование согласно политике; limits задают runtime enforcement в поддерживаемой модели. Memory limit — общий бюджет, включающий не только managed heap. CPU quota может вызывать throttling и latency; PIDs/controller ограничивает tasks. Теория cgroup — [[F4|управление ресурсами]].
+
+`crictl stats` показывает runtime measurements, но долгосрочная оценка требует monitoring. OOM подтверждают state, kubelet/events и kernel journal; exit 137 не доказывает причину. Обновление quota в metadata без изменения декларативного source не является устойчивой настройкой.
+
+На systemd/cgroup v2 управление деревом согласуют через systemd driver. В rootless лимиты требуют реального delegation нужных controllers. Отсутствие host root не гарантирует автоматического наличия CPU/memory enforcement.
+
+## 4. Registry trust и supply chain
+
+TLS trust проверяет transport к registry, digest фиксирует содержимое, подпись/attestation и policy подтверждают ожидаемое происхождение по принятой модели. Эти свойства различаются. Зеркало registry становится частью цепочки доверия: право resolve тега позволяет влиять на выбранное содержимое, а не только отдавать blob.
+
+Независимый `hosts.toml` пример для **условного внутреннего registry** `registry.example.internal`, при реально установленном CA по указанному path:
+
+```toml
+server = "https://registry.example.internal"
+[host."https://registry.example.internal"]
+  capabilities = ["pull", "resolve"]
+  ca = "/etc/containerd/certs.d/registry.example.internal/ca.crt"
+```
+
+Файл располагают в соответствующем registry host directory; CRI `config_path` включают в правильной images/CRI секции версии containerd. Имя `.internal` здесь только пример и не описывает сеть пользователя. Разрешённая CA должна соответствовать реальному имени/chain, время хоста корректно. Credentials через workload mechanisms не записывают в Git или открытый hosts file. `skip_verify` не является правильной заменой настройке CA.
+
+## 5. Диск, garbage collection и данные
+
+Content, snapshots, logs и application volumes расходуют разные области. GC runtime удаляет недостижимое content, kubelet имеет свои image/container GC policies, а persistent data управляется storage-слоем приложения. Ручной `rm` в `/var/lib/containerd` нарушает references и способен вывести node из строя.
+
+Leases и активные snapshots объясняют, почему удаление tag не освобождает всё немедленно. Проверяют df/inode, image usage, snapshots и retention. При дефиците диска освобождают только подтверждённо ненужные ресурсы штатным владельцем; единственный rollback image или backup нельзя считать мусором по возрасту.
+
+## 6. Обновления и изоляция
+
+Обновляют containerd, runc, kernel и CNI по согласованной политике, проверяя совместимость на staging. Для недоверенных workloads рассматривают отдельные VM/nodes или sandbox runtimes с подходящей моделью угроз. RuntimeClass выбирает заранее установленный handler и требует тестов сети/storage/syscalls, см. [[R4#5. Другие runtimes|другие runtimes]].
+
+Аудит фиксирует субъект доступа, выбранный artifact, конфигурацию ограничений и изменения node. Диагностические specs могут содержать env/secrets, поэтому перед экспортом их очищают. Доступ администратора к host остаётся сильнее контейнерной изоляции: этот уровень доверия учитывают отдельно.
+''', '''Почему namespace containerd не даёт multi-tenant security?
+Какие свойства различают TLS, digest и подпись image?
+Что требует enforcement ресурсов в rootless?
+Почему GC и backup приложения относятся к разным данным?
+Почему skip_verify не исправляет доверие к CA?''',
+    'Права socket и host определяют верхнюю границу доверия.|Изоляция процесса и resource limits проверяются фактически.|Supply chain, GC и обновления имеют отдельные согласованные политики.',
+    '''Enforcement::Фактическое применение ограничения механизмом runtime/ядра.
+Attestation::Проверяемое утверждение о свойствах или происхождении артефакта.
+Resolve capability::Право registry endpoint разрешать tag в digest.
+Garbage collection::Удаление недостижимых объектов по графу ссылок.''','F4 F9 R1 R3 R4 R6')
+
+    add('R8', r'''
+## 1. От симптома к этапу lifecycle
+
+Определяют node, Pod UID, sandbox/container ID и время ошибки. Разделяют связь с daemon, CRI API, image pull, sandbox/CNI, OCI create/start и завершение приложения. Сообщение `ContainerCreating` — состояние Kubernetes, внутри которого могут скрываться разные этапы. Перезапуск containerd до сбора journal не объясняет причину и затрагивает несколько workloads.
+
+```mermaid
+flowchart LR
+    A["Endpoint и CRI"] --> B["Image pull/unpack"]
+    B --> C["Sandbox и CNI"]
+    C --> D["OCI create/start"]
+    D --> E["Приложение и probes"]
+```
+
+Ищут первый неуспешный переход, подтверждая предыдущие. Успех позднего шага в другом Pod не доказывает исправность конкретного runtime handler или image платформы.
+
+## 2. Read-only baseline node
+
+На Linux-node с разрешённым административным доступом и настроенным [[R5#4. Crictl и явный endpoint|crictl endpoint]]:
+
+```bash
+containerd --version
+runc --version
+sudo systemctl status containerd kubelet --no-pager
+sudo ctr version
+sudo ctr plugins ls
+sudo crictl version
+sudo crictl info
+sudo crictl pods
+sudo crictl ps -a
+sudo journalctl -u containerd -u kubelet --since '-15 min' --no-pager
+df -h
+df -i
+```
+
+Сравнивают socket/unit/config, plugin status, RuntimeReady/NetworkReady и фактическую ошибку. На standalone host kubelet может отсутствовать — это не само по себе сбой containerd. Вывод содержит внутреннюю топологию и иногда конфигурацию, поэтому публикуют только очищенные фрагменты.
+
+## 3. Диагностическая матрица
+
+| Симптом | Вероятный уровень | Что проверить |
+|---|---|---|
+| Socket unavailable/refused | Daemon/path/permissions | Unit, endpoint, journal |
+| Unknown CRI v1 service | CRI plugin/API | Disabled plugins, version, правильный socket |
+| ImagePullBackOff | Registry/image | Исходную ошибку, CA/DNS/auth/platform |
+| FailedCreatePodSandBox | Sandbox/CNI | Sandbox image, CNI config/binaries, IPAM |
+| OCI runtime create failed | Spec/kernel/runtime | Mount path, cgroups, seccomp/LSM, executable |
+| Exec format error | Платформа/файл | Архитектуру manifest, shebang, executable |
+| OOMKilled/restarts | Ресурсы/приложение | Limit, usage, kernel и app logs |
+| No space left | Storage | Bytes, inode, snapshotter и log paths |
+
+Не все skipped plugins являются ошибкой: filesystem-specific snapshotter может быть не нужен. При failure нужного plugin ищут точное сообщение init, а не требуют активировать все подсистемы.
+
+## 4. Связь Kubernetes с runtime
+
+С административной машины читают `kubectl describe pod <pod> -n <namespace>` и events. На node выбирают соответствующий sandbox по `crictl pods`, затем контейнер по `crictl ps -a` и inspect/inspectp. `crictl logs <container-id>` читает logs конкретной попытки, если они ещё доступны. Упавший предыдущий экземпляр может иметь другой ID.
+
+При working ctr pull и failing kubelet pull сравнивают resolver config и credentials, а не объявляют registry исправным. При sandbox error проверяют CNI и pause image до app logs. При OCI create error приложение могло вообще не стартовать, поэтому отсутствие stdout ожидаемо.
+
+## 5. Storage, cgroups и сеть
+
+Для storage различают content download и unpack/snapshot. Проверяют поддержку OverlayFS backing filesystem, mount permissions, свободные inode и linked references. Не стирают snapshots вручную и не удаляют runtime database. Для cgroups сверяют driver kubelet/runtime и доступные controllers; новый config с неверным plugin ID может формально быть TOML, но не настроить нужный путь.
+
+Для CNI проверяют точный используемый config, plugin binaries, IPAM allocation и node network. Старые allocation files нельзя массово удалять без процедуры выбранного CNI: можно выдать дублирующиеся адреса живым Pods. Не смешивают Docker bridge recipes с Kubernetes dataplane.
+
+## 6. Исправление и проверка восстановления
+
+Выбирают минимальное изменение с понятным impact. Node-level restart/config upgrade выполняют через согласованное maintenance; workload-level fix применяют через Kubernetes desired state. Аварийные прямые stop/delete оставляют исключением с понятным владельцем и последующим resync.
+
+После исправления проверяют CRI readiness, создание sandbox, запуск нового контейнера, probes и реальный пользовательский запрос. Сохраняют причину, version/config diff и результат. Перезапуск, после которого симптом исчез, — восстановление обслуживания; подтверждённая первопричина требует отдельного доказательства и постоянного исправления.
+''', '''Как найти первый неуспешный этап lifecycle?
+Почему skipped snapshotter не всегда ошибка?
+Как связать Pod UID с sandbox и container ID?
+Почему отсутствие stdout нормально при OCI create failure?
+Почему нельзя массово стирать CNI IPAM allocations?''',
+    'Runtime troubleshooting следует этапам создания workload.|CRI, native API и Kubernetes events дают разные части картины.|Исправление проверяют новым lifecycle и пользовательским запросом.',
+    '''RuntimeReady::Состояние готовности runtime по CRI.
+NetworkReady::Состояние готовности сетевого пути runtime по CRI.
+Unpack::Подготовка скачанных image layers для snapshotter.
+IPAM allocation::Запись о выделенном сетевому endpoint адресе.''','R1 R2 R3 R5 R6 R7 D13')

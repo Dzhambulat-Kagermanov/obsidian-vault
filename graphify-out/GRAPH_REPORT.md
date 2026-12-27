@@ -7,16 +7,16 @@
 | Показатель | Значение |
 |---|---:|
 | notes | 3571 |
-| with_content | 990 |
-| empty | 2581 |
-| headings | 4081 |
-| text_blocks | 16734 |
+| with_content | 1027 |
+| empty | 2544 |
+| headings | 4622 |
+| text_blocks | 18167 |
 | anchored_blocks | 2 |
 | folders | 549 |
-| nodes | 8203 |
-| edges | 12594 |
-| communities | 526 |
-| wikilinks | 1388 |
+| nodes | 8744 |
+| edges | 13406 |
+| communities | 551 |
+| wikilinks | 1659 |
 | link_issues | 84 |
 | duplicate_block_ids | 0 |
 | duplicate_numbers | 2 |
