@@ -7,9 +7,9 @@
   "python_blocks": 1,
   "dockerfile_blocks": 3,
   "mermaid_structural_checks": 12,
-  "wikilinks": 271,
-  "heading_links": 10,
-  "words": 30695,
+  "wikilinks": 286,
+  "heading_links": 67,
+  "words": 30874,
   "compose_offline_config_checks": [
     {
       "files": [
@@ -45,6 +45,6 @@
   "containers_started": false,
   "linux_commands_executed": false,
   "mermaid_rendered": false,
-  "bytes": 383760,
+  "bytes": 386658,
   "section_link_errors": 0
 }
