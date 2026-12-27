@@ -8488,6 +8488,38 @@
     "lines": 0
   },
   {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/0. Теория и фундаментальные концепции/10. Forwarded, X-Forwarded-For и границы доверия к заголовкам.md",
+    "title": "10. Forwarded, X-Forwarded-For и границы доверия к заголовкам",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/0. Теория и фундаментальные концепции/11. Бюджет таймаутов, повторные запросы и идемпотентность.md",
+    "title": "11. Бюджет таймаутов, повторные запросы и идемпотентность",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/0. Теория и фундаментальные концепции/12. DNS, Service Discovery и обновление адресов backend.md",
+    "title": "12. DNS, Service Discovery и обновление адресов backend",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/0. Теория и фундаментальные концепции/13. PROXY Protocol и передача адреса клиента на L4.md",
+    "title": "13. PROXY Protocol и передача адреса клиента на L4",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/1. Назначение и архитектура Nginx.md",
     "title": "1. Назначение и архитектура Nginx",
     "area": "DevOps",
@@ -9000,28 +9032,28 @@
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/2. Конфигурация.md",
-    "title": "2. Конфигурация",
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/2. Установка и базовая настройка.md",
+    "title": "2. Установка и базовая настройка",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/3. Конфигурация.md",
+    "title": "3. Конфигурация",
     "area": "DevOps",
     "has_content": true,
     "sha256": "eac3a6b000a17edbfa7006ab3f176a4417ccd35b6909c46e76439df34d99a7db",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/3. ACL.md",
-    "title": "3. ACL",
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/4. Frontends, Backends, Listeners и обработка соединений.md",
+    "title": "4. Frontends, Backends, Listeners и обработка соединений",
     "area": "DevOps",
-    "has_content": true,
-    "sha256": "eaa504aeede13d93e5ee5ac8960d570acf872c7e4a75f9a3ee7e0f701c89ddbf",
-    "lines": 1
-  },
-  {
-    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/4. Продвинутая балансировка.md",
-    "title": "4. Продвинутая балансировка",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "aa7266544a94d6eed349dcceae8b459c4d872e34b73c32a368d37f70d4fb886c",
-    "lines": 1
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/5. Режимы работы.md",
@@ -9032,20 +9064,116 @@
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/6. HAProxy Stats.md",
-    "title": "6. HAProxy Stats",
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/6. ACL.md",
+    "title": "6. ACL",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "eaa504aeede13d93e5ee5ac8960d570acf872c7e4a75f9a3ee7e0f701c89ddbf",
+    "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/7. Алгоритмы балансировки, веса и выбор backend.md",
+    "title": "7. Алгоритмы балансировки, веса и выбор backend",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/8. Health Checks и обнаружение недоступных серверов.md",
+    "title": "8. Health Checks и обнаружение недоступных серверов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/9. TLS Termination, Passthrough и шифрование до backend.md",
+    "title": "9. TLS Termination, Passthrough и шифрование до backend",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/10. Stick Tables, Persistence и отслеживание клиентов.md",
+    "title": "10. Stick Tables, Persistence и отслеживание клиентов",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "aa7266544a94d6eed349dcceae8b459c4d872e34b73c32a368d37f70d4fb886c",
+    "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/11. Timeouts, Retries, Redispatch и очереди соединений.md",
+    "title": "11. Timeouts, Retries, Redispatch и очереди соединений",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/12. Лимиты соединений, Rate Limiting и защита сервиса.md",
+    "title": "12. Лимиты соединений, Rate Limiting и защита сервиса",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/13. HAProxy Stats.md",
+    "title": "13. HAProxy Stats",
     "area": "DevOps",
     "has_content": true,
     "sha256": "d26c0a609fbbc313b3cfa6e62e10a96ea66971eb3644d45bbc763a9b612d8947",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/7. Отказоустойчивость самого HAProxy.md",
-    "title": "7. Отказоустойчивость самого HAProxy",
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/14. Runtime API и динамическое администрирование.md",
+    "title": "14. Runtime API и динамическое администрирование",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/15. Проверка конфигурации, Reload и Drain серверов.md",
+    "title": "15. Проверка конфигурации, Reload и Drain серверов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/16. Отказоустойчивость самого HAProxy.md",
+    "title": "16. Отказоустойчивость самого HAProxy",
     "area": "DevOps",
     "has_content": true,
     "sha256": "fe98df8680e8c5f57bd5d0acc32e2b0abdd9422d566981f5277911b300fc406f",
     "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/17. Производительность и управление ресурсами.md",
+    "title": "17. Производительность и управление ресурсами",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/18. Логирование, метрики и Troubleshooting.md",
+    "title": "18. Логирование, метрики и Troubleshooting",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/2. Специализированные балансировщики нагрузки L4, L7/1. HAProxy/19. Обновления и production-архитектуры.md",
+    "title": "19. Обновления и production-архитектуры",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/1. Traefik/1. Архитектура и компоненты.md",
@@ -9176,24 +9304,136 @@
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/2. xDS API.md",
-    "title": "2. xDS API",
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/2. Установка и минимальная рабочая конфигурация.md",
+    "title": "2. Установка и минимальная рабочая конфигурация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/3. Bootstrap, Static Resources и Dynamic Resources.md",
+    "title": "3. Bootstrap, Static Resources и Dynamic Resources",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/4. Listeners, Filter Chains и Network Filters.md",
+    "title": "4. Listeners, Filter Chains и Network Filters",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/5. Clusters, Endpoints и Service Discovery.md",
+    "title": "5. Clusters, Endpoints и Service Discovery",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/6. xDS API.md",
+    "title": "6. xDS API",
     "area": "DevOps",
     "has_content": true,
     "sha256": "375ff2e8f18025de491456eb52d87041d7872d2a43b2b37d6d70d01ca4f374a2",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/3. Продвинутые функции.md",
-    "title": "3. Продвинутые функции",
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/7. HTTP Connection Manager, Routes и HTTP Filters.md",
+    "title": "7. HTTP Connection Manager, Routes и HTTP Filters",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/8. Балансировка, Health Checking и Outlier Detection.md",
+    "title": "8. Балансировка, Health Checking и Outlier Detection",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/9. Timeouts, Retries, Circuit Breaking и gRPC.md",
+    "title": "9. Timeouts, Retries, Circuit Breaking и gRPC",
     "area": "DevOps",
     "has_content": true,
     "sha256": "3973605f18970cdf7a340bef2e3880b2fb1fa8b12be3d016b2e05764fd973e85",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/4. Почему стандард де-факто для L7 проксирования в K8s.md",
-    "title": "4. Почему стандард де-факто для L7 проксирования в K8s",
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/10. TLS, mTLS, сертификаты и SDS.md",
+    "title": "10. TLS, mTLS, сертификаты и SDS",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/11. RBAC, JWT и External Authorization.md",
+    "title": "11. RBAC, JWT и External Authorization",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/12. Rate Limiting, Overload Manager и защита ресурсов.md",
+    "title": "12. Rate Limiting, Overload Manager и защита ресурсов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/13. Admin Interface и диагностика конфигурации.md",
+    "title": "13. Admin Interface и диагностика конфигурации",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/14. Access Logs, метрики и Tracing.md",
+    "title": "14. Access Logs, метрики и Tracing",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/15. Connection Pools, HTTP-протоколы и производительность.md",
+    "title": "15. Connection Pools, HTTP-протоколы и производительность",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/16. Интеграция с Kubernetes и Service Mesh.md",
+    "title": "16. Интеграция с Kubernetes и Service Mesh",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/17. Drain, Hot Restart и обновления.md",
+    "title": "17. Drain, Hot Restart и обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/3. Облачно-нативные и динамические прокси/2. Envoy Proxy/18. Production-развёртывание и границы Control Plane.md",
+    "title": "18. Production-развёртывание и границы Control Plane",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -9250,6 +9490,46 @@
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/4. Прямые прокси-серверы (Forward Proxy)/1. Squid/7. Логирование, мониторинг и Troubleshooting.md",
     "title": "7. Логирование, мониторинг и Troubleshooting",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/4. Прямые прокси-серверы (Forward Proxy)/1. Squid/8. Родительские прокси, cache_peer и иерархии.md",
+    "title": "8. Родительские прокси, cache_peer и иерархии",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/4. Прямые прокси-серверы (Forward Proxy)/1. Squid/9. CONNECT, явный прокси и автоматическая настройка клиентов.md",
+    "title": "9. CONNECT, явный прокси и автоматическая настройка клиентов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/4. Прямые прокси-серверы (Forward Proxy)/1. Squid/10. Лимиты, Delay Pools и управление ресурсами.md",
+    "title": "10. Лимиты, Delay Pools и управление ресурсами",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/4. Прямые прокси-серверы (Forward Proxy)/1. Squid/11. Обслуживание, обновления и совместимость версий.md",
+    "title": "11. Обслуживание, обновления и совместимость версий",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/4. Прямые прокси-серверы (Forward Proxy)/1. Squid/12. Production-конфигурация и защита от Open Proxy.md",
+    "title": "12. Production-конфигурация и защита от Open Proxy",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -9534,6 +9814,30 @@
     "has_content": true,
     "sha256": "a469326a248881496677dae3444606e0b7a4cbb24df88a22def41483d9038237",
     "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/6. Эксплуатация и Troubleshooting/6. Проверка конфигурации, тестирование маршрутов и безопасный rollout.md",
+    "title": "6. Проверка конфигурации, тестирование маршрутов и безопасный rollout",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/6. Эксплуатация и Troubleshooting/7. Контроль сертификатов, обновление TLS и проверка цепочек.md",
+    "title": "7. Контроль сертификатов, обновление TLS и проверка цепочек",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/6. Эксплуатация и Troubleshooting/8. Graceful Reload, Connection Draining и проверка переключения.md",
+    "title": "8. Graceful Reload, Connection Draining и проверка переключения",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
   },
   {
     "path": "Synced/DevOps/Брокеры сообщений/0. Фундаментальные концепции/1. Зачем нужны брокеры сообщений.md",
@@ -10182,14 +10486,6 @@
     "has_content": true,
     "sha256": "58e3a2af996591240f479ae1cfcfdaaa20a9ae138124ca2f0ef888533c82074c",
     "lines": 5
-  },
-  {
-    "path": "Synced/DevOps/Брокеры сообщений/План раздела.md",
-    "title": "План раздела",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "ee3b395990193e9520013ac2d815a98516fc4a8e7b5036b72974235a55942f79",
-    "lines": 93
   },
   {
     "path": "Synced/DevOps/Глоссарий.md",
