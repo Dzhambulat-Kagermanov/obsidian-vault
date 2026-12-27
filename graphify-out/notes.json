@@ -5992,471 +5992,375 @@
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/0. Фундаментальные концепции работы с данными/1. Теорема CAP и компромиссы в распределенных системах.md",
-    "title": "1. Теорема CAP и компромиссы в распределенных системах",
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "ab31a4772656dd79fef76e09558a73c66ec5203708056e6f69ec0d77ce492081",
+    "lines": 22
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/1. Модели данных и выбор СУБД.md",
+    "title": "1. Модели данных и выбор СУБД",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/0. Фундаментальные концепции работы с данными/2. ACID (реляционные) vs BASE (NoSQL) транзакционные модели.md",
-    "title": "2. ACID (реляционные) vs BASE (NoSQL) транзакционные модели",
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/2. OLTP и OLAP — нагрузки и критерии выбора.md",
+    "title": "2. OLTP и OLAP — нагрузки и критерии выбора",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/0. Фундаментальные концепции работы с данными/3. OLTP (онлайн-обработка транзакций) vs OLAP (аналитическая обработка).md",
-    "title": "3. OLTP (онлайн-обработка транзакций) vs OLAP (аналитическая обработка)",
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/3. ACID, BASE и гарантии транзакций.md",
+    "title": "3. ACID, BASE и гарантии транзакций",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/0. Фундаментальные концепции работы с данными/4. Архитектуры хранения.md",
-    "title": "4. Архитектуры хранения",
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/4. Изоляция транзакций и аномалии конкурентного доступа.md",
+    "title": "4. Изоляция транзакций и аномалии конкурентного доступа",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/5. Согласованность данных и модели consistency.md",
+    "title": "5. Согласованность данных и модели consistency",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/6. CAP, сетевые разделения и компромиссы.md",
+    "title": "6. CAP, сетевые разделения и компромиссы",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/7. Строчное и колоночное хранение.md",
+    "title": "7. Строчное и колоночное хранение",
     "area": "DevOps",
     "has_content": true,
     "sha256": "254bd1e2ba5d2a73839b7c0f4027e6d20b7f10d403b8fcab686a61f4b29eb3c8",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/0. Фундаментальные концепции работы с данными/5. Репликация.md",
-    "title": "5. Репликация",
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/8. Индексы и способы доступа к данным.md",
+    "title": "8. Индексы и способы доступа к данным",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/9. Журналы изменений, WAL и crash recovery.md",
+    "title": "9. Журналы изменений, WAL и crash recovery",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/10. Репликация — модели и гарантии.md",
+    "title": "10. Репликация — модели и гарантии",
     "area": "DevOps",
     "has_content": true,
     "sha256": "66a9cc30469dce7e7abe242a88d213c95659fbf8d56173c2355a92b974166c99",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/0. Фундаментальные концепции работы с данными/6. Масштабирование.md",
-    "title": "6. Масштабирование",
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/11. Вертикальное и горизонтальное масштабирование.md",
+    "title": "11. Вертикальное и горизонтальное масштабирование",
     "area": "DevOps",
     "has_content": true,
     "sha256": "1386b1c390490024d7a02a7b0f5e6c22eb38ca62026cb887432a0a566d2b8771",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/0. Фундаментальные концепции работы с данными/7. Шардирование (Sharding) и Партиционирование (Partitioning).md",
-    "title": "7. Шардирование (Sharding) и Партиционирование (Partitioning)",
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/12. Партиционирование и шардирование.md",
+    "title": "12. Партиционирование и шардирование",
     "area": "DevOps",
     "has_content": true,
     "sha256": "79e57227c2f3761e8d46dedb531ab85f77449a9471aa1b34251b23929a7b1cd5",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/0. Фундаментальные концепции работы с данными/8. Язык SQL.md",
-    "title": "8. Язык SQL",
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/13. SQL — основные конструкции и работа с данными.md",
+    "title": "13. SQL — основные конструкции и работа с данными",
     "area": "DevOps",
     "has_content": true,
     "sha256": "82fd4688f7d717de070f71012f9ecee02afc67231e651c2047f2655c0813e663",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД (OLTP)/1. PostgreSQL/1. Архитектура.md",
-    "title": "1. Архитектура",
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/14. Схемы, ограничения и целостность данных.md",
+    "title": "14. Схемы, ограничения и целостность данных",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/15. Кэширование — стратегии и согласованность с источником.md",
+    "title": "15. Кэширование — стратегии и согласованность с источником",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/0. Основы работы с данными/16. Моделирование нагрузки и выбор архитектуры данных.md",
+    "title": "16. Моделирование нагрузки и выбор архитектуры данных",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "4d1c4e5254a7a5ea1977b865b69a9a5b4179e0a25ad2601ca5af1cf685f139e3",
+    "lines": 41
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/1. Назначение и архитектура PostgreSQL.md",
+    "title": "1. Назначение и архитектура PostgreSQL",
     "area": "DevOps",
     "has_content": true,
     "sha256": "b5c07fec468fcd961f2b35578f651346355821336e11f4d8aa715d5c0d87f681",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД (OLTP)/1. PostgreSQL/2. Установка, базовая конфигурация.md",
-    "title": "2. Установка, базовая конфигурация",
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/2. Установка, инициализация и управление кластером.md",
+    "title": "2. Установка, инициализация и управление кластером",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/3. Конфигурация и применение параметров.md",
+    "title": "3. Конфигурация и применение параметров",
     "area": "DevOps",
     "has_content": true,
     "sha256": "0bf36ffa596324001f5fb22e8d57d896acfea2fb7072c92570dc220b4e547c7f",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД (OLTP)/1. PostgreSQL/3. Управление пользователями, ролями и правами доступа.md",
-    "title": "3. Управление пользователями, ролями и правами доступа",
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/4. Подключения, pg_hba.conf и TLS.md",
+    "title": "4. Подключения, pg_hba.conf и TLS",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД (OLTP)/1. PostgreSQL/4. Расширения.md",
-    "title": "4. Расширения",
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/5. Базы данных, схемы и search_path.md",
+    "title": "5. Базы данных, схемы и search_path",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/6. Пользователи, роли и права доступа.md",
+    "title": "6. Пользователи, роли и права доступа",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/7. Таблицы, типы данных и ограничения.md",
+    "title": "7. Таблицы, типы данных и ограничения",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/8. MVCC, транзакции и уровни изоляции.md",
+    "title": "8. MVCC, транзакции и уровни изоляции",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/9. Блокировки, deadlocks и долгие транзакции.md",
+    "title": "9. Блокировки, deadlocks и долгие транзакции",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/10. Индексы и выбор методов доступа.md",
+    "title": "10. Индексы и выбор методов доступа",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/11. EXPLAIN, статистика и оптимизация запросов.md",
+    "title": "11. EXPLAIN, статистика и оптимизация запросов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/12. VACUUM, autovacuum, ANALYZE и bloat.md",
+    "title": "12. VACUUM, autovacuum, ANALYZE и bloat",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/13. Настройка памяти, WAL и дисковой нагрузки.md",
+    "title": "13. Настройка памяти, WAL и дисковой нагрузки",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/14. Партиционирование таблиц.md",
+    "title": "14. Партиционирование таблиц",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/15. Физическая потоковая репликация.md",
+    "title": "15. Физическая потоковая репликация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/16. Replication Slots, lag и контроль WAL.md",
+    "title": "16. Replication Slots, lag и контроль WAL",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/17. Логическая репликация и ограничения.md",
+    "title": "17. Логическая репликация и ограничения",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/18. Switchover, failover и возвращение реплики.md",
+    "title": "18. Switchover, failover и возвращение реплики",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/19. Подключение приложений и пулинг соединений.md",
+    "title": "19. Подключение приложений и пулинг соединений",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/20. Расширения и управление их жизненным циклом.md",
+    "title": "20. Расширения и управление их жизненным циклом",
     "area": "DevOps",
     "has_content": true,
     "sha256": "e884eee0328be6fae450ef460570cd72f0c144c059476f989f8ea7119bd4f8bc",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД (OLTP)/1. PostgreSQL/5. Мониторинг.md",
-    "title": "5. Мониторинг",
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/21. Мониторинг, pg_stat_statements и метрики.md",
+    "title": "21. Мониторинг, pg_stat_statements и метрики",
     "area": "DevOps",
     "has_content": true,
     "sha256": "1c62d8f6c5a1e91f2739c53f4b6ab9567eadc67651358637c9abbe66e4b02f64",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД (OLTP)/2. MySQL, MariaDB (Обзорно)/1. Архитектура движков хранения.md",
-    "title": "1. Архитектура движков хранения",
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/22. Логирование и диагностика неисправностей.md",
+    "title": "22. Логирование и диагностика неисправностей",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/23. Обновление minor и major версий.md",
+    "title": "23. Обновление minor и major версий",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/24. Защита данных и маршруты восстановления.md",
+    "title": "24. Защита данных и маршруты восстановления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/25. Планирование ресурсов и production-архитектуры.md",
+    "title": "25. Планирование ресурсов и production-архитектуры",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "20c6a3103d1a977164981190d5013c8358b735c911456f0b36a11603e66ab76c",
+    "lines": 31
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/1. Архитектура и движки хранения.md",
+    "title": "1. Архитектура и движки хранения",
     "area": "DevOps",
     "has_content": true,
     "sha256": "3b88e9d0c464a2580a926d46e6cf970ce632099da0e585db7961687d2ecbda67",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД (OLTP)/2. MySQL, MariaDB (Обзорно)/2. Репликация (binlog), базовое администрирование и отличия от PostgreSQL.md",
-    "title": "2. Репликация (binlog), базовое администрирование и отличия от PostgreSQL",
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/2. Установка и базовая конфигурация.md",
+    "title": "2. Установка и базовая конфигурация",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/1. Архитектура и принципы работы.md",
-    "title": "1. Архитектура и принципы работы",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/2. Установка и конфигурация.md",
-    "title": "2. Установка и конфигурация",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/3. Типы данных и основные команды.md",
-    "title": "3. Типы данных и основные команды",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/4. Ключи, TTL и политики вытеснения.md",
-    "title": "4. Ключи, TTL и политики вытеснения",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/5. Persistence — RDB и AOF.md",
-    "title": "5. Persistence — RDB и AOF",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/6. Репликация и отказоустойчивость.md",
-    "title": "6. Репликация и отказоустойчивость",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/7. Redis Sentinel.md",
-    "title": "7. Redis Sentinel",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/8. Redis Cluster и шардирование.md",
-    "title": "8. Redis Cluster и шардирование",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/9. Pub-Sub, Streams и очереди.md",
-    "title": "9. Pub-Sub, Streams и очереди",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/10. Безопасность, ACL и TLS.md",
-    "title": "10. Безопасность, ACL и TLS",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/11. Производительность и управление памятью.md",
-    "title": "11. Производительность и управление памятью",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/12. Мониторинг и Troubleshooting.md",
-    "title": "12. Мониторинг и Troubleshooting",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/1. Key-Value и кэширование/1. Redis/13. Production-конфигурация Redis.md",
-    "title": "13. Production-конфигурация Redis",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/1. Архитектура и редакции InfluxDB.md",
-    "title": "1. Архитектура и редакции InfluxDB",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/2. Установка и базовая настройка.md",
-    "title": "2. Установка и базовая настройка",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/3. Модель временных рядов и организация данных.md",
-    "title": "3. Модель временных рядов и организация данных",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/4. Сбор и запись метрик.md",
-    "title": "4. Сбор и запись метрик",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/5. Line Protocol и API.md",
-    "title": "5. Line Protocol и API",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/6. Запросы и языки запросов.md",
-    "title": "6. Запросы и языки запросов",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/7. Индексация, хранение и сжатие данных.md",
-    "title": "7. Индексация, хранение и сжатие данных",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/8. Retention и управление жизненным циклом.md",
-    "title": "8. Retention и управление жизненным циклом",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/9. Telegraf и интеграция с источниками.md",
-    "title": "9. Telegraf и интеграция с источниками",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/10. Пользователи, токены и безопасность.md",
-    "title": "10. Пользователи, токены и безопасность",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/11. Интеграция с Grafana.md",
-    "title": "11. Интеграция с Grafana",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/12. Резервное копирование и восстановление.md",
-    "title": "12. Резервное копирование и восстановление",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/13. Производительность и масштабирование.md",
-    "title": "13. Производительность и масштабирование",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/1. InfluxDB/14. Мониторинг и Troubleshooting.md",
-    "title": "14. Мониторинг и Troubleshooting",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. NoSQL и специализированные СУБД/2. Time-Series Databases/2. Сценарии.md",
-    "title": "2. Сценарии",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "ec5098be12dd54ec5ca1a28b928d1e622d1a2e2c41db2d7e71c7fd237b1ebd51",
-    "lines": 1
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/1. Архитектура и компоненты.md",
-    "title": "1. Архитектура и компоненты",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/2. Установка и конфигурация.md",
-    "title": "2. Установка и конфигурация",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/3. Документы, коллекции и BSON.md",
-    "title": "3. Документы, коллекции и BSON",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/4. CRUD и операторы запросов.md",
-    "title": "4. CRUD и операторы запросов",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/5. Индексы и оптимизация запросов.md",
-    "title": "5. Индексы и оптимизация запросов",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/6. Aggregation Pipeline.md",
-    "title": "6. Aggregation Pipeline",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/7. Транзакции и согласованность данных.md",
-    "title": "7. Транзакции и согласованность данных",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/8. Репликация и Replica Sets.md",
-    "title": "8. Репликация и Replica Sets",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/9. Шардирование и масштабирование.md",
-    "title": "9. Шардирование и масштабирование",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/10. Пользователи, роли и безопасность.md",
-    "title": "10. Пользователи, роли и безопасность",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/11. Мониторинг и Troubleshooting.md",
-    "title": "11. Мониторинг и Troubleshooting",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/1. MongoDB/12. Production-архитектура MongoDB.md",
-    "title": "12. Production-архитектура MongoDB",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документоориентированные СУБД/2. Сценарии использования, управление индексами, агрегации.md",
-    "title": "2. Сценарии использования, управление индексами, агрегации",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/1. Архитектура и принципы работы.md",
-    "title": "1. Архитектура и принципы работы",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/2. Установка и конфигурация.md",
-    "title": "2. Установка и конфигурация",
-    "area": "DevOps",
-    "has_content": false,
-    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/3. Базы данных, таблицы и типы данных.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/3. Базы данных, таблицы и типы данных.md",
     "title": "3. Базы данных, таблицы и типы данных",
     "area": "DevOps",
     "has_content": false,
@@ -6464,7 +6368,711 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/4. MergeTree и семейство движков.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/4. Пользователи, привилегии и TLS.md",
+    "title": "4. Пользователи, привилегии и TLS",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/5. InnoDB, транзакции и уровни изоляции.md",
+    "title": "5. InnoDB, транзакции и уровни изоляции",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/6. Блокировки и deadlocks.md",
+    "title": "6. Блокировки и deadlocks",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/7. Индексы, EXPLAIN и оптимизация запросов.md",
+    "title": "7. Индексы, EXPLAIN и оптимизация запросов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/8. Buffer Pool, redo, undo и настройка ресурсов.md",
+    "title": "8. Buffer Pool, redo, undo и настройка ресурсов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/9. Binary Log, GTID и репликация.md",
+    "title": "9. Binary Log, GTID и репликация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/10. Отставание реплик, переключение и восстановление топологии.md",
+    "title": "10. Отставание реплик, переключение и восстановление топологии",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/11. MySQL Group Replication и InnoDB Cluster.md",
+    "title": "11. MySQL Group Replication и InnoDB Cluster",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/12. MariaDB Galera Cluster и отличия от MySQL.md",
+    "title": "12. MariaDB Galera Cluster и отличия от MySQL",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/13. Совместимость MySQL и MariaDB и миграция между ними.md",
+    "title": "13. Совместимость MySQL и MariaDB и миграция между ними",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/14. Мониторинг, Slow Query Log и диагностика.md",
+    "title": "14. Мониторинг, Slow Query Log и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/15. Обслуживание и обновление версий.md",
+    "title": "15. Обслуживание и обновление версий",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/16. Защита данных и маршруты восстановления.md",
+    "title": "16. Защита данных и маршруты восстановления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "5a1314df2d17b7944aa1b23faa56b2ea3d601ba5aff8a165960c50206a816946",
+    "lines": 34
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/1. Архитектура, сценарии и границы применения.md",
+    "title": "1. Архитектура, сценарии и границы применения",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/2. Установка и конфигурация.md",
+    "title": "2. Установка и конфигурация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/3. Типы данных и основные команды.md",
+    "title": "3. Типы данных и основные команды",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/4. Ключи, TTL и политики вытеснения.md",
+    "title": "4. Ключи, TTL и политики вытеснения",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/5. RDB, AOF и восстановление после сбоя.md",
+    "title": "5. RDB, AOF и восстановление после сбоя",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/6. Репликация и гарантии сохранности записей.md",
+    "title": "6. Репликация и гарантии сохранности записей",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/7. Sentinel — обнаружение отказа и failover.md",
+    "title": "7. Sentinel — обнаружение отказа и failover",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/8. Redis Cluster — hash slots и маршрутизация.md",
+    "title": "8. Redis Cluster — hash slots и маршрутизация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/9. Изменение состава кластера и resharding.md",
+    "title": "9. Изменение состава кластера и resharding",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/10. Паттерны кэширования и cache stampede.md",
+    "title": "10. Паттерны кэширования и cache stampede",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/11. Транзакции, Lua и атомарные операции.md",
+    "title": "11. Транзакции, Lua и атомарные операции",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/12. Pub-Sub и ограничения доставки.md",
+    "title": "12. Pub-Sub и ограничения доставки",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/13. Streams, Consumer Groups и обработка очередей.md",
+    "title": "13. Streams, Consumer Groups и обработка очередей",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/14. Пользователи, ACL и TLS.md",
+    "title": "14. Пользователи, ACL и TLS",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/15. Память, latency и производительность.md",
+    "title": "15. Память, latency и производительность",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/16. Подключения, таймауты и поведение клиентов при отказах.md",
+    "title": "16. Подключения, таймауты и поведение клиентов при отказах",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/17. Мониторинг и диагностика.md",
+    "title": "17. Мониторинг и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/18. Обслуживание и обновления.md",
+    "title": "18. Обслуживание и обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/19. Защита данных и восстановление из копий.md",
+    "title": "19. Защита данных и восстановление из копий",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/20. Production-конфигурация и выбор топологии.md",
+    "title": "20. Production-конфигурация и выбор топологии",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/0. Сценарии документной модели и выбор СУБД.md",
+    "title": "0. Сценарии документной модели и выбор СУБД",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "2f3ec37e60b4e15feb3aedc0c6b7bb7f6ff4f66c6cdeab50ece80fe85c367122",
+    "lines": 33
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/1. Архитектура и компоненты.md",
+    "title": "1. Архитектура и компоненты",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/2. Установка и конфигурация.md",
+    "title": "2. Установка и конфигурация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/3. Документы, коллекции и BSON.md",
+    "title": "3. Документы, коллекции и BSON",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/4. Моделирование документов — embedding и references.md",
+    "title": "4. Моделирование документов — embedding и references",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/5. Schema Validation и эволюция документов.md",
+    "title": "5. Schema Validation и эволюция документов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/6. CRUD и операторы запросов.md",
+    "title": "6. CRUD и операторы запросов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/7. Индексы, explain и оптимизация запросов.md",
+    "title": "7. Индексы, explain и оптимизация запросов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/8. Aggregation Pipeline.md",
+    "title": "8. Aggregation Pipeline",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/9. Транзакции и ограничения.md",
+    "title": "9. Транзакции и ограничения",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/10. Read Concern, Write Concern и Read Preference.md",
+    "title": "10. Read Concern, Write Concern и Read Preference",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/11. Replica Sets, выбор primary и failover.md",
+    "title": "11. Replica Sets, выбор primary и failover",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/12. Шардирование и выбор Shard Key.md",
+    "title": "12. Шардирование и выбор Shard Key",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/13. Balancer, chunks и resharding.md",
+    "title": "13. Balancer, chunks и resharding",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/14. Пользователи, роли, аутентификация и TLS.md",
+    "title": "14. Пользователи, роли, аутентификация и TLS",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/15. Мониторинг, profiler и диагностика.md",
+    "title": "15. Мониторинг, profiler и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/16. Обслуживание и обновление Replica Sets и кластеров.md",
+    "title": "16. Обслуживание и обновление Replica Sets и кластеров",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/17. Миграция данных и Change Streams.md",
+    "title": "17. Миграция данных и Change Streams",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/18. Защита данных и согласованное восстановление.md",
+    "title": "18. Защита данных и согласованное восстановление",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/19. Планирование ресурсов и production-архитектуры.md",
+    "title": "19. Планирование ресурсов и production-архитектуры",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/0. Сценарии временных рядов и выбор СУБД.md",
+    "title": "0. Сценарии временных рядов и выбор СУБД",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "ec5098be12dd54ec5ca1a28b928d1e622d1a2e2c41db2d7e71c7fd237b1ebd51",
+    "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "bcc8728b6cf6dc0d9ed87b09b30b93b2963c7a747e1d54ec9c4cb96ed769c34a",
+    "lines": 32
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/1. Архитектура, поколения и редакции InfluxDB.md",
+    "title": "1. Архитектура, поколения и редакции InfluxDB",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/2. Установка и базовая настройка выбранной версии.md",
+    "title": "2. Установка и базовая настройка выбранной версии",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/3. Модель временных рядов и организация данных.md",
+    "title": "3. Модель временных рядов и организация данных",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/4. Schema Design и cardinality.md",
+    "title": "4. Schema Design и cardinality",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/5. Сбор, пакетная запись и обработка ошибок.md",
+    "title": "5. Сбор, пакетная запись и обработка ошибок",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/6. Line Protocol и API.md",
+    "title": "6. Line Protocol и API",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/7. Языки запросов и совместимость версий.md",
+    "title": "7. Языки запросов и совместимость версий",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/8. Индексация, хранение и сжатие.md",
+    "title": "8. Индексация, хранение и сжатие",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/9. Retention и жизненный цикл данных.md",
+    "title": "9. Retention и жизненный цикл данных",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/10. Downsampling и агрегирование.md",
+    "title": "10. Downsampling и агрегирование",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/11. Поздние данные, временные метки и часовые пояса.md",
+    "title": "11. Поздние данные, временные метки и часовые пояса",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/12. Telegraf и интеграция с источниками.md",
+    "title": "12. Telegraf и интеграция с источниками",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/13. Пользователи, токены и безопасность.md",
+    "title": "13. Пользователи, токены и безопасность",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/14. Интеграция с Grafana.md",
+    "title": "14. Интеграция с Grafana",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/15. Защита данных и маршруты восстановления.md",
+    "title": "15. Защита данных и маршруты восстановления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/16. Производительность и масштабирование.md",
+    "title": "16. Производительность и масштабирование",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/17. Мониторинг и диагностика.md",
+    "title": "17. Мониторинг и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/18. Обновление и миграция между поколениями.md",
+    "title": "18. Обновление и миграция между поколениями",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "8a37e3185fa73eae42d4e71425eeda983bf21f816f9251b4372177b8ce5726b1",
+    "lines": 20
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/1. Назначение и архитектура расширения.md",
+    "title": "1. Назначение и архитектура расширения",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/2. Установка и совместимость с PostgreSQL.md",
+    "title": "2. Установка и совместимость с PostgreSQL",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/3. Hypertables, chunks и проектирование данных.md",
+    "title": "3. Hypertables, chunks и проектирование данных",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/4. Continuous Aggregates и политики обновления.md",
+    "title": "4. Continuous Aggregates и политики обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/5. Хранение, сжатие и retention с учётом версии.md",
+    "title": "5. Хранение, сжатие и retention с учётом версии",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/6. Запросы и оптимизация.md",
+    "title": "6. Запросы и оптимизация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/7. Мониторинг, обслуживание и обновления.md",
+    "title": "7. Мониторинг, обслуживание и обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/0. Сценарии аналитических нагрузок и выбор СУБД.md",
+    "title": "0. Сценарии аналитических нагрузок и выбор СУБД",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "4de0dddbcaf5487fae94e61731b0101781bbf5c735c7e3bc695c5eb315edd986",
+    "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "46c1c3a88db322f79ef70142ef4cd9bd2b31fff5bcff1513d6fa7894223dbbb0",
+    "lines": 36
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/1. Назначение, архитектура и сценарии OLAP.md",
+    "title": "1. Назначение, архитектура и сценарии OLAP",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/2. Установка и конфигурация.md",
+    "title": "2. Установка и конфигурация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/3. Базы данных, таблицы и типы данных.md",
+    "title": "3. Базы данных, таблицы и типы данных",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/4. MergeTree и семейство движков.md",
     "title": "4. MergeTree и семейство движков",
     "area": "DevOps",
     "has_content": false,
@@ -6472,7 +7080,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/5. Партиционирование, Primary Key и ORDER BY.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/5. Партиционирование, Primary Key и ORDER BY.md",
     "title": "5. Партиционирование, Primary Key и ORDER BY",
     "area": "DevOps",
     "has_content": false,
@@ -6480,111 +7088,223 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/6. SQL-запросы и аналитические функции.md",
-    "title": "6. SQL-запросы и аналитические функции",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/6. Parts, merges и контроль мелких вставок.md",
+    "title": "6. Parts, merges и контроль мелких вставок",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/7. Materialized Views и обработка данных.md",
-    "title": "7. Materialized Views и обработка данных",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/7. SQL и аналитические функции.md",
+    "title": "7. SQL и аналитические функции",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/8. Импорт, экспорт и интеграции.md",
-    "title": "8. Импорт, экспорт и интеграции",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/8. Materialized Views и обработка данных.md",
+    "title": "8. Materialized Views и обработка данных",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/9. Репликация и Distributed Tables.md",
-    "title": "9. Репликация и Distributed Tables",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/9. Импорт, экспорт и интеграции.md",
+    "title": "9. Импорт, экспорт и интеграции",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/10. Кластеризация и масштабирование.md",
-    "title": "10. Кластеризация и масштабирование",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/10. TTL и жизненный цикл данных.md",
+    "title": "10. TTL и жизненный цикл данных",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/11. Безопасность и управление доступом.md",
-    "title": "11. Безопасность и управление доступом",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/11. Mutations, удаления и изменение схем.md",
+    "title": "11. Mutations, удаления и изменение схем",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/12. Производительность и оптимизация запросов.md",
-    "title": "12. Производительность и оптимизация запросов",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/12. Репликация и ReplicatedMergeTree.md",
+    "title": "12. Репликация и ReplicatedMergeTree",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/13. Backup, Restore и обслуживание.md",
-    "title": "13. Backup, Restore и обслуживание",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/13. Distributed Tables и маршрутизация запросов.md",
+    "title": "13. Distributed Tables и маршрутизация запросов",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/1. ClickHouse/14. Мониторинг и Troubleshooting.md",
-    "title": "14. Мониторинг и Troubleshooting",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/14. ClickHouse Keeper и координация.md",
+    "title": "14. ClickHouse Keeper и координация",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. Аналитические СУБД (OLAP)/2. Сценарии.md",
-    "title": "2. Сценарии",
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/15. Кластеризация, Distributed DDL и масштабирование.md",
+    "title": "15. Кластеризация, Distributed DDL и масштабирование",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/16. Пользователи, роли, квоты и безопасность.md",
+    "title": "16. Пользователи, роли, квоты и безопасность",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/17. Оптимизация запросов и управление ресурсами.md",
+    "title": "17. Оптимизация запросов и управление ресурсами",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/18. Storage Policies и объектное хранение.md",
+    "title": "18. Storage Policies и объектное хранение",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/19. Защита данных и восстановление кластеров.md",
+    "title": "19. Защита данных и восстановление кластеров",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/20. Мониторинг и диагностика.md",
+    "title": "20. Мониторинг и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/21. Обслуживание и обновление кластера.md",
+    "title": "21. Обслуживание и обновление кластера",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/22. Production-архитектуры и планирование ёмкости.md",
+    "title": "22. Production-архитектуры и планирование ёмкости",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/0. План изучения.md",
+    "title": "0. План изучения",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4de0dddbcaf5487fae94e61731b0101781bbf5c735c7e3bc695c5eb315edd986",
-    "lines": 1
+    "sha256": "de49595f7c4a72485006f9adc1ae0e0406ab947712d89a8973f19105583781a7",
+    "lines": 13
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/1. Концепции объектного хранилища/1. Отличия от блочного (Block) и файлового (File) хранения..md",
-    "title": "1. Отличия от блочного (Block) и файлового (File) хранения.",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/1. Блочное, файловое и объектное хранение.md",
+    "title": "1. Блочное, файловое и объектное хранение",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/1. Концепции объектного хранилища/2. Протокол S3.md",
-    "title": "2. Протокол S3",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/2. Software-Defined Storage и границы ответственности.md",
+    "title": "2. Software-Defined Storage и границы ответственности",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/3. S3 — модель объектов, API и совместимость.md",
+    "title": "3. S3 — модель объектов, API и совместимость",
     "area": "DevOps",
     "has_content": true,
     "sha256": "6a72361a5169ec7d55d8dafd157f36d3e28b0d8977810bfb82434070d126acf5",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/1. Архитектура и принципы работы.md",
-    "title": "1. Архитектура и принципы работы",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/4. Надёжность, доступность и durability.md",
+    "title": "4. Надёжность, доступность и durability",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/2. Установка и базовая настройка.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/5. Replication, Erasure Coding и failure domains.md",
+    "title": "5. Replication, Erasure Coding и failure domains",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/6. Планирование ёмкости, IOPS, latency и пропускной способности.md",
+    "title": "6. Планирование ёмкости, IOPS, latency и пропускной способности",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/7. Интеграции с NFS, SMB, iSCSI и Kubernetes CSI.md",
+    "title": "7. Интеграции с NFS, SMB, iSCSI и Kubernetes CSI",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "40e75db6c85895489f65c3bda7e31e6322121b7a3d2da58c3410fba110176132",
+    "lines": 32
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/1. Архитектура, редакции и совместимость.md",
+    "title": "1. Архитектура, редакции и совместимость",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/2. Установка и базовая настройка.md",
     "title": "2. Установка и базовая настройка",
     "area": "DevOps",
     "has_content": false,
@@ -6592,15 +7312,15 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/3. Buckets, Objects и Namespaces.md",
-    "title": "3. Buckets, Objects и Namespaces",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/3. Buckets, Objects и организация пространства.md",
+    "title": "3. Buckets, Objects и организация пространства",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/4. Пользователи, Groups и Policies.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/4. Пользователи, Groups и Policies.md",
     "title": "4. Пользователи, Groups и Policies",
     "area": "DevOps",
     "has_content": false,
@@ -6608,7 +7328,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/5. MinIO Client и администрирование.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/5. MinIO Client и администрирование.md",
     "title": "5. MinIO Client и администрирование",
     "area": "DevOps",
     "has_content": false,
@@ -6616,7 +7336,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/6. S3 API и интеграция с приложениями.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/6. S3 API и интеграция с приложениями.md",
     "title": "6. S3 API и интеграция с приложениями",
     "area": "DevOps",
     "has_content": false,
@@ -6624,183 +7344,319 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/7. Versioning, Object Lock и Lifecycle.md",
-    "title": "7. Versioning, Object Lock и Lifecycle",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/7. Versioning и работа с версиями объектов.md",
+    "title": "7. Versioning и работа с версиями объектов",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/8. Erasure Coding и защита данных.md",
-    "title": "8. Erasure Coding и защита данных",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/8. Object Lock, retention и Lifecycle.md",
+    "title": "8. Object Lock, retention и Lifecycle",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/9. Репликация и распределенное развертывание.md",
-    "title": "9. Репликация и распределенное развертывание",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/9. Erasure Coding, quorum и защита данных.md",
+    "title": "9. Erasure Coding, quorum и защита данных",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/10. TLS, шифрование и безопасность.md",
-    "title": "10. TLS, шифрование и безопасность",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/10. Распределённое развёртывание и server pools.md",
+    "title": "10. Распределённое развёртывание и server pools",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/11. Backup и восстановление.md",
-    "title": "11. Backup и восстановление",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/11. Репликация бакетов и сайтов.md",
+    "title": "11. Репликация бакетов и сайтов",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/12. Мониторинг и Troubleshooting.md",
-    "title": "12. Мониторинг и Troubleshooting",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/12. TLS, шифрование и управление ключами.md",
+    "title": "12. TLS, шифрование и управление ключами",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/13. Интеграция MinIO с Kubernetes.md",
-    "title": "13. Интеграция MinIO с Kubernetes",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/13. Планирование ёмкости, сети и failure domains.md",
+    "title": "13. Планирование ёмкости, сети и failure domains",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/14. Healing, замена дисков и восстановление узлов.md",
+    "title": "14. Healing, замена дисков и восстановление узлов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/15. Расширение и обслуживание развёртывания.md",
+    "title": "15. Расширение и обслуживание развёртывания",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/16. Производительность и диагностика.md",
+    "title": "16. Производительность и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/17. Мониторинг, аудит и алерты.md",
+    "title": "17. Мониторинг, аудит и алерты",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/18. Обновления и совместимость клиентов.md",
+    "title": "18. Обновления и совместимость клиентов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/19. Защита данных и независимые резервные копии.md",
+    "title": "19. Защита данных и независимые резервные копии",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/20. Интеграция с Kubernetes и production-архитектуры.md",
+    "title": "20. Интеграция с Kubernetes и production-архитектуры",
     "area": "DevOps",
     "has_content": true,
     "sha256": "e96fd47ad6de6dfa2fdfef8f7f976f9ba268064b8c859bfae2cfe9d2d1359af9",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/2. MinIO/14. Production-архитектура MinIO.md",
-    "title": "14. Production-архитектура MinIO",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "ba33ef714a802034ca548147450914c410b6613f7d8e33d853ad397d42ec9878",
+    "lines": 34
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/1. Архитектура RADOS и интерфейсы хранения.md",
+    "title": "1. Архитектура RADOS и интерфейсы хранения",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/1. Архитектура и компоненты.md",
-    "title": "1. Архитектура и компоненты",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/2. Требования к дискам, сети и планирование кластера.md",
+    "title": "2. Требования к дискам, сети и планирование кластера",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/2. Установка и развертывание кластера.md",
-    "title": "2. Установка и развертывание кластера",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/3. Развёртывание и управление кластером.md",
+    "title": "3. Развёртывание и управление кластером",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/3. MON, MGR и OSD.md",
-    "title": "3. MON, MGR и OSD",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/4. MON, MGR, OSD и кворум.md",
+    "title": "4. MON, MGR, OSD и кворум",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/4. CRUSH и размещение данных.md",
-    "title": "4. CRUSH и размещение данных",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/5. CRUSH и failure domains.md",
+    "title": "5. CRUSH и failure domains",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/5. Pools, PG и репликация.md",
-    "title": "5. Pools, PG и репликация",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/6. Pools, PG и репликация.md",
+    "title": "6. Pools, PG и репликация",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/6. RBD — блочное хранилище.md",
-    "title": "6. RBD — блочное хранилище",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/7. Erasure Coding и выбор профилей.md",
+    "title": "7. Erasure Coding и выбор профилей",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/7. CephFS — файловое хранилище.md",
-    "title": "7. CephFS — файловое хранилище",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/8. RBD — блочное хранилище.md",
+    "title": "8. RBD — блочное хранилище",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/8. RGW — объектное хранилище S3.md",
-    "title": "8. RGW — объектное хранилище S3",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/9. RBD Snapshots, Clones и Mirroring.md",
+    "title": "9. RBD Snapshots, Clones и Mirroring",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/9. Безопасность и CephX.md",
-    "title": "9. Безопасность и CephX",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/10. CephFS, MDS и файловое хранение.md",
+    "title": "10. CephFS, MDS и файловое хранение",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/10. Отказоустойчивость и восстановление.md",
-    "title": "10. Отказоустойчивость и восстановление",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/11. RGW и S3-совместимое хранение.md",
+    "title": "11. RGW и S3-совместимое хранение",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/11. Производительность и оптимизация.md",
-    "title": "11. Производительность и оптимизация",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/12. CephX, пользователи и безопасность интерфейсов.md",
+    "title": "12. CephX, пользователи и безопасность интерфейсов",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/12. Мониторинг и Troubleshooting.md",
-    "title": "12. Мониторинг и Troubleshooting",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/13. Состояния PG, peering и диагностика health.md",
+    "title": "13. Состояния PG, peering и диагностика health",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/1. Ceph/13. Production-архитектура Ceph.md",
-    "title": "13. Production-архитектура Ceph",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/14. Scrubbing, deep-scrub и целостность данных.md",
+    "title": "14. Scrubbing, deep-scrub и целостность данных",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/2. GlusterFS/1. Архитектура и компоненты.md",
-    "title": "1. Архитектура и компоненты",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/15. Recovery, Backfill и Rebalance.md",
+    "title": "15. Recovery, Backfill и Rebalance",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/2. GlusterFS/2. Установка и создание кластера.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/16. Замена OSD и обслуживание узлов.md",
+    "title": "16. Замена OSD и обслуживание узлов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/17. Расширение и сокращение кластера.md",
+    "title": "17. Расширение и сокращение кластера",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/18. Производительность и настройка ресурсов.md",
+    "title": "18. Производительность и настройка ресурсов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/19. Мониторинг и алерты.md",
+    "title": "19. Мониторинг и алерты",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/20. Обновления и совместимость компонентов.md",
+    "title": "20. Обновления и совместимость компонентов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/21. Защита данных и маршруты восстановления.md",
+    "title": "21. Защита данных и маршруты восстановления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/22. Интеграции с Proxmox, Kubernetes и production-архитектуры.md",
+    "title": "22. Интеграции с Proxmox, Kubernetes и production-архитектуры",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "ddce1cd62e5103d24afad7201d5e0560e43afdff4ee0c54cdc113ab196e38b0c",
+    "lines": 19
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/1. Архитектура, сценарии и ограничения.md",
+    "title": "1. Архитектура, сценарии и ограничения",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/2. Установка и создание кластера.md",
     "title": "2. Установка и создание кластера",
     "area": "DevOps",
     "has_content": false,
@@ -6808,7 +7664,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/2. GlusterFS/3. Bricks, Volumes и Translators.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/3. Bricks, Volumes и Translators.md",
     "title": "3. Bricks, Volumes и Translators",
     "area": "DevOps",
     "has_content": false,
@@ -6816,7 +7672,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/2. GlusterFS/4. Distributed, Replicated и Dispersed Volumes.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/4. Distributed, Replicated и Dispersed Volumes.md",
     "title": "4. Distributed, Replicated и Dispersed Volumes",
     "area": "DevOps",
     "has_content": false,
@@ -6824,159 +7680,599 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/2. GlusterFS/5. Клиенты и монтирование.md",
-    "title": "5. Клиенты и монтирование",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/5. Quorum, Arbiter и поведение при сетевом разделении.md",
+    "title": "5. Quorum, Arbiter и поведение при сетевом разделении",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/2. GlusterFS/6. Безопасность и права доступа.md",
-    "title": "6. Безопасность и права доступа",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/6. Клиенты и монтирование.md",
+    "title": "6. Клиенты и монтирование",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/2. GlusterFS/7. Self-Heal, Rebalance и восстановление.md",
-    "title": "7. Self-Heal, Rebalance и восстановление",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/7. Безопасность и права доступа.md",
+    "title": "7. Безопасность и права доступа",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/2. GlusterFS/8. Производительность и оптимизация.md",
-    "title": "8. Производительность и оптимизация",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/8. Self-Heal и диагностика Split-Brain.md",
+    "title": "8. Self-Heal и диагностика Split-Brain",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/2. GlusterFS/9. Мониторинг и Troubleshooting.md",
-    "title": "9. Мониторинг и Troubleshooting",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/9. Rebalance, расширение и сокращение томов.md",
+    "title": "9. Rebalance, расширение и сокращение томов",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Объектные и распределенные хранилища/3. Распределенные файловые системы и протоколы/3. SDN.md",
-    "title": "3. SDN",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/10. Замена Brick, диска и узла.md",
+    "title": "10. Замена Brick, диска и узла",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/6. Управление схемами и миграции/1. Проблемы ручного управления схемами БД в CI-CD.md",
-    "title": "1. Проблемы ручного управления схемами БД в CI-CD",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/11. Производительность и диагностика.md",
+    "title": "11. Производительность и диагностика",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/6. Управление схемами и миграции/2. Liquibase.md",
-    "title": "2. Liquibase",
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/12. Мониторинг и алерты.md",
+    "title": "12. Мониторинг и алерты",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/13. Обслуживание, обновление и миграция данных.md",
+    "title": "13. Обслуживание, обновление и миграция данных",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/0. Принципы миграций/0. План изучения.md",
+    "title": "0. План изучения",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "83a4ca2b847928fe732b442ede244ebc8208bf2c30c9e40c4608b748b86b7926",
-    "lines": 1
+    "sha256": "3d9541e0e0ca71d9c1cc649ab5662e6591b7dfc2e2b225587ff457cf372025d3",
+    "lines": 11
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/6. Управление схемами и миграции/3. Flyway.md",
-    "title": "3. Flyway",
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/0. Принципы миграций/1. Версионирование схем и проблемы ручных изменений.md",
+    "title": "1. Версионирование схем и проблемы ручных изменений",
     "area": "DevOps",
-    "has_content": true,
-    "sha256": "d9853b37a61f38df38ede3beb138d30fc93a3b1dd488d43453273a04da89c9c8",
-    "lines": 1
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/6. Управление схемами и миграции/4. Интеграция инструментов миграции в пайплайны CI-CD.md",
-    "title": "4. Интеграция инструментов миграции в пайплайны CI-CD",
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/0. Принципы миграций/2. Миграции в CI-CD и порядок развёртывания.md",
+    "title": "2. Миграции в CI-CD и порядок развёртывания",
     "area": "DevOps",
     "has_content": true,
     "sha256": "3b2dcecc0cb964d14a977ec01dfef56fcf24de52057ab7ef71e857e769c428f0",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/6. Управление схемами и миграции/5. Стратегии миграции больших таблиц без блокировок.md",
-    "title": "5. Стратегии миграции больших таблиц без блокировок",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "71fc16721722322e674a6cb869a65ec2361a106d37e6eb90a3aa8ca3acf37a08",
-    "lines": 1
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/7. Эксплуатация, HA и проксирование/1. Проксирование и балансировка соединений/1. PgBouncer.md",
-    "title": "1. PgBouncer",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "25243decade0b913567fc5ef71a9a886587cc9742cf132eaca050d15f68d05ae",
-    "lines": 1
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/7. Эксплуатация, HA и проксирование/1. Проксирование и балансировка соединений/2. ProxySQL.md",
-    "title": "2. ProxySQL",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "1ccac6c13baee0510e14952ea95f3aa24b2632287e40c56b2921eeb2f4f37256",
-    "lines": 1
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/7. Эксплуатация, HA и проксирование/1. Проксирование и балансировка соединений/3. HAProxy как балансировщик для реплик БД.md",
-    "title": "3. HAProxy как балансировщик для реплик БД",
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/0. Принципы миграций/3. Expand-Contract и совместимость приложения со схемой.md",
+    "title": "3. Expand-Contract и совместимость приложения со схемой",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/7. Эксплуатация, HA и проксирование/2. Мониторинг баз данных/1. Ключевые метрики.md",
-    "title": "1. Ключевые метрики",
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/0. Принципы миграций/4. Online Schema Change и блокировки больших таблиц.md",
+    "title": "4. Online Schema Change и блокировки больших таблиц",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "71fc16721722322e674a6cb869a65ec2361a106d37e6eb90a3aa8ca3acf37a08",
+    "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/0. Принципы миграций/5. Откат, Forward Fix, тестирование и восстановление после ошибки.md",
+    "title": "5. Откат, Forward Fix, тестирование и восстановление после ошибки",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/1. Liquibase/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "a3830b5b9caead2040d0d35c52fecab24bb596df62608effd8c50469547d075b",
+    "lines": 11
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/1. Liquibase/1. Архитектура, установка и подключение к БД.md",
+    "title": "1. Архитектура, установка и подключение к БД",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/1. Liquibase/2. Changelog, Changesets и контроль применённых изменений.md",
+    "title": "2. Changelog, Changesets и контроль применённых изменений",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "83a4ca2b847928fe732b442ede244ebc8208bf2c30c9e40c4608b748b86b7926",
+    "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/1. Liquibase/3. Contexts, Labels и Preconditions.md",
+    "title": "3. Contexts, Labels и Preconditions",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/1. Liquibase/4. Rollback и проверка миграций.md",
+    "title": "4. Rollback и проверка миграций",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/1. Liquibase/5. CI-CD, конкурентный запуск и диагностика.md",
+    "title": "5. CI-CD, конкурентный запуск и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/2. Flyway/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "cd84a27b2076f69b5e8942ebb49b7c7a33824be732693f7a0a0c52acfe02dba8",
+    "lines": 11
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/2. Flyway/1. Назначение, установка и конфигурация.md",
+    "title": "1. Назначение, установка и конфигурация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/2. Flyway/2. Versioned и Repeatable Migrations.md",
+    "title": "2. Versioned и Repeatable Migrations",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "d9853b37a61f38df38ede3beb138d30fc93a3b1dd488d43453273a04da89c9c8",
+    "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/2. Flyway/3. Schema History, Validate и Baseline.md",
+    "title": "3. Schema History, Validate и Baseline",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/2. Flyway/4. Ошибки миграций, Repair и стратегии отката.md",
+    "title": "4. Ошибки миграций, Repair и стратегии отката",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/2. Flyway/5. Интеграция с CI-CD и управление окружениями.md",
+    "title": "5. Интеграция с CI-CD и управление окружениями",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "ef3eaf2b8d279273be3591ed74c203c62763dd7a896a55aae01703007f67f33a",
+    "lines": 14
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/1. Доступность, RPO, RTO и выбор топологии.md",
+    "title": "1. Доступность, RPO, RTO и выбор топологии",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/2. Выбор лидера, quorum и отказ сети.md",
+    "title": "2. Выбор лидера, quorum и отказ сети",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/3. Split-Brain, fencing и защита от двух primary.md",
+    "title": "3. Split-Brain, fencing и защита от двух primary",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/4. Switchover, failover и failback.md",
+    "title": "4. Switchover, failover и failback",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/5. Маршрутизация чтения и записи и согласованность.md",
+    "title": "5. Маршрутизация чтения и записи и согласованность",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/6. Подключения, таймауты, retries и Connection Storm.md",
+    "title": "6. Подключения, таймауты, retries и Connection Storm",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/7. Capacity Planning и нагрузочное тестирование.md",
+    "title": "7. Capacity Planning и нагрузочное тестирование",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/8. Регламент обслуживания и проверка сценариев отказа.md",
+    "title": "8. Регламент обслуживания и проверка сценариев отказа",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "fd797c8ba1317e4e8dd53fd0cc5f21851da309729251697b3c4fe852665c1c4c",
+    "lines": 14
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/1. Архитектура и взаимодействие с PostgreSQL.md",
+    "title": "1. Архитектура и взаимодействие с PostgreSQL",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/2. DCS, etcd и требования к кворуму.md",
+    "title": "2. DCS, etcd и требования к кворуму",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/3. Развёртывание и bootstrap кластера.md",
+    "title": "3. Развёртывание и bootstrap кластера",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/4. Конфигурация и управление через patronictl.md",
+    "title": "4. Конфигурация и управление через patronictl",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/5. Switchover, failover и режим обслуживания.md",
+    "title": "5. Switchover, failover и режим обслуживания",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/6. Возвращение узла, Reinitialize и pg_rewind.md",
+    "title": "6. Возвращение узла, Reinitialize и pg_rewind",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/7. Интеграция с HAProxy и PgBouncer.md",
+    "title": "7. Интеграция с HAProxy и PgBouncer",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/8. Мониторинг, диагностика и обновления.md",
+    "title": "8. Мониторинг, диагностика и обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/2. PgBouncer/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "61178554b3cb2820ea04f61996b05c988acbe7e1d233121381436e226c786961",
+    "lines": 12
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/2. PgBouncer/1. Архитектура и режимы пулинга.md",
+    "title": "1. Архитектура и режимы пулинга",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "25243decade0b913567fc5ef71a9a886587cc9742cf132eaca050d15f68d05ae",
+    "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/2. PgBouncer/2. Установка и конфигурация.md",
+    "title": "2. Установка и конфигурация",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/2. PgBouncer/3. Аутентификация и TLS.md",
+    "title": "3. Аутентификация и TLS",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/2. PgBouncer/4. Transaction Pooling и совместимость приложений.md",
+    "title": "4. Transaction Pooling и совместимость приложений",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/2. PgBouncer/5. Лимиты, таймауты и настройка производительности.md",
+    "title": "5. Лимиты, таймауты и настройка производительности",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/2. PgBouncer/6. Администрирование, мониторинг и обновления.md",
+    "title": "6. Администрирование, мониторинг и обновления",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/3. ProxySQL/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "cdfc56b0e1b7dda91392d32d077af0e52b6490a98f8287f94809d67ab9dfd590",
+    "lines": 12
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/3. ProxySQL/1. Архитектура и уровни конфигурации.md",
+    "title": "1. Архитектура и уровни конфигурации",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/3. ProxySQL/2. Установка и подключение MySQL и MariaDB.md",
+    "title": "2. Установка и подключение MySQL и MariaDB",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/3. ProxySQL/3. Hostgroups, Query Rules и маршрутизация.md",
+    "title": "3. Hostgroups, Query Rules и маршрутизация",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "1ccac6c13baee0510e14952ea95f3aa24b2632287e40c56b2921eeb2f4f37256",
+    "lines": 1
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/3. ProxySQL/4. Пулинг, кэширование и ограничения.md",
+    "title": "4. Пулинг, кэширование и ограничения",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/3. ProxySQL/5. Проверки состояния, репликация и переключение узлов.md",
+    "title": "5. Проверки состояния, репликация и переключение узлов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/3. ProxySQL/6. Безопасность, мониторинг и обслуживание.md",
+    "title": "6. Безопасность, мониторинг и обслуживание",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/4. HAProxy для СУБД/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "b1cc29790eaa1fb2f0a98daa7f6b640d758d03b25f115a4f642266605fa51f66",
+    "lines": 8
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/4. HAProxy для СУБД/1. Маршрутизация к primary и репликам и проверки ролей.md",
+    "title": "1. Маршрутизация к primary и репликам и проверки ролей",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/4. HAProxy для СУБД/2. Интеграция с механизмами failover и диагностика.md",
+    "title": "2. Интеграция с механизмами failover и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/5. Мониторинг/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "98026303b9bcfc48be77fc27dde3899c37912a49d6c177ac429d651d19029b9d",
+    "lines": 10
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/5. Мониторинг/1. Ключевые метрики и интерпретация.md",
+    "title": "1. Ключевые метрики и интерпретация",
     "area": "DevOps",
     "has_content": true,
     "sha256": "21d22da675c37c6ca2fa26ad633519b62ebc5a4c2ac6f9937019876b5eecef0e",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/7. Эксплуатация, HA и проксирование/2. Мониторинг баз данных/2. Настройка алертов.md",
-    "title": "2. Настройка алертов",
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/5. Мониторинг/2. Настройка алертов и порогов.md",
+    "title": "2. Настройка алертов и порогов",
     "area": "DevOps",
     "has_content": true,
     "sha256": "48a422fa7ea522645c0247300b96dba356696b4ba6d2d3e6b67ca711b15eeab2",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/8. Инструменты администрирования и клиенты/1. DBeaver.md",
-    "title": "1. DBeaver",
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/5. Мониторинг/3. Экспортеры, dashboards и разделение ответственности.md",
+    "title": "3. Экспортеры, dashboards и разделение ответственности",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/5. Мониторинг/4. Диагностика по симптомам и эксплуатационные Runbooks.md",
+    "title": "4. Диагностика по симптомам и эксплуатационные Runbooks",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/9. Клиенты и администрирование/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "da2ddf51d32a69c5f993819679a6d2503f51e6d4d0a667d0ad51cb0c1b921551",
+    "lines": 11
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/9. Клиенты и администрирование/1. DBeaver — подключения, драйверы и работа с данными.md",
+    "title": "1. DBeaver — подключения, драйверы и работа с данными",
     "area": "DevOps",
     "has_content": true,
     "sha256": "3fdf3a82ed4dc74387b2aadd4c1c453bdc5eaa0f306a8d587f14ca56d87ead29",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/8. Инструменты администрирования и клиенты/2. pgAdmin, phpMyAdmin.md",
-    "title": "2. pgAdmin, phpMyAdmin",
+    "path": "Synced/DevOps/Базы данных и хранилища/9. Клиенты и администрирование/2. pgAdmin — администрирование PostgreSQL.md",
+    "title": "2. pgAdmin — администрирование PostgreSQL",
     "area": "DevOps",
     "has_content": true,
     "sha256": "d14ef5fbc5eaf93958be4ffec76fe7171cdec3f13a3f060d3cdb86216c02c5df",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/8. Инструменты администрирования и клиенты/3. CLI-утилиты.md",
-    "title": "3. CLI-утилиты",
+    "path": "Synced/DevOps/Базы данных и хранилища/9. Клиенты и администрирование/3. phpMyAdmin — администрирование MySQL и MariaDB.md",
+    "title": "3. phpMyAdmin — администрирование MySQL и MariaDB",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/9. Клиенты и администрирование/4. CLI-клиенты и диагностика подключений.md",
+    "title": "4. CLI-клиенты и диагностика подключений",
     "area": "DevOps",
     "has_content": true,
     "sha256": "b78fcf3997909a222c40717f34f4a033af3283d31485fd7d7f368d80700b3af9",
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/1. Архитектура и компоненты.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/9. Клиенты и администрирование/5. Безопасный доступ, TLS и управление секретами клиентов.md",
+    "title": "5. Безопасный доступ, TLS и управление секретами клиентов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/0. План изучения.md",
+    "title": "0. План изучения",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "3968f32425d95976909134be06d49483e1e400c3b94d5d73e674b3f7ede76771",
+    "lines": 30
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/1. Архитектура и компоненты.md",
     "title": "1. Архитектура и компоненты",
     "area": "DevOps",
     "has_content": false,
@@ -6984,7 +8280,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/2. Установка и базовая настройка.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/2. Установка и базовая настройка.md",
     "title": "2. Установка и базовая настройка",
     "area": "DevOps",
     "has_content": false,
@@ -6992,15 +8288,15 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/3. Хранение файлов и структура данных.md",
-    "title": "3. Хранение файлов и структура данных",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/3. Хранение файлов, БД и структура данных.md",
+    "title": "3. Хранение файлов, БД и структура данных",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/4. Пользователи, группы и права доступа.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/4. Пользователи, группы и права доступа.md",
     "title": "4. Пользователи, группы и права доступа",
     "area": "DevOps",
     "has_content": false,
@@ -7008,7 +8304,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/5. LDAP и интеграция с Active Directory.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/5. LDAP и интеграция с Active Directory.md",
     "title": "5. LDAP и интеграция с Active Directory",
     "area": "DevOps",
     "has_content": false,
@@ -7016,7 +8312,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/6. External Storage и S3.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/6. External Storage и S3.md",
     "title": "6. External Storage и S3",
     "area": "DevOps",
     "has_content": false,
@@ -7024,7 +8320,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/7. Redis, PHP и фоновые задания.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/7. Redis, PHP и фоновые задания.md",
     "title": "7. Redis, PHP и фоновые задания",
     "area": "DevOps",
     "has_content": false,
@@ -7032,7 +8328,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/8. WebDAV и синхронизация клиентов.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/8. WebDAV и синхронизация клиентов.md",
     "title": "8. WebDAV и синхронизация клиентов",
     "area": "DevOps",
     "has_content": false,
@@ -7040,7 +8336,7 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/9. Sharing и управление общими ресурсами.md",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/9. Sharing и управление общими ресурсами.md",
     "title": "9. Sharing и управление общими ресурсами",
     "area": "DevOps",
     "has_content": false,
@@ -7048,44 +8344,84 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/10. Безопасность и аутентификация.md",
-    "title": "10. Безопасность и аутентификация",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/10. Квоты, версии файлов, корзина и жизненный цикл.md",
+    "title": "10. Квоты, версии файлов, корзина и жизненный цикл",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/11. Обновление и обслуживание.md",
-    "title": "11. Обновление и обслуживание",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/11. Безопасность и аутентификация.md",
+    "title": "11. Безопасность и аутентификация",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/12. Производительность и масштабирование.md",
-    "title": "12. Производительность и масштабирование",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/12. occ, Maintenance Mode и административные операции.md",
+    "title": "12. occ, Maintenance Mode и административные операции",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/13. Мониторинг и Troubleshooting.md",
-    "title": "13. Мониторинг и Troubleshooting",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/13. Обновление и совместимость приложений.md",
+    "title": "13. Обновление и совместимость приложений",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/9. Специализированные приложения/1. Nextcloud/14. Production-архитектура Nextcloud.md",
-    "title": "14. Production-архитектура Nextcloud",
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/14. Производительность и масштабирование.md",
+    "title": "14. Производительность и масштабирование",
     "area": "DevOps",
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/15. Мониторинг и диагностика.md",
+    "title": "15. Мониторинг и диагностика",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/16. Согласованность БД и файлов и восстановление.md",
+    "title": "16. Согласованность БД и файлов и восстановление",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/17. Миграция и перенос хранилища.md",
+    "title": "17. Миграция и перенос хранилища",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/10. Файловые платформы и совместная работа/1. Nextcloud/18. Production-архитектуры и планирование ресурсов.md",
+    "title": "18. Production-архитектуры и планирование ресурсов",
+    "area": "DevOps",
+    "has_content": false,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lines": 0
+  },
+  {
+    "path": "Synced/DevOps/Базы данных и хранилища/План раздела.md",
+    "title": "План раздела",
+    "area": "DevOps",
+    "has_content": true,
+    "sha256": "4a0e6a12572d7d2af7eac2951ffaf258ffc749eb069bbbdaf0d6fd0ac55577a2",
+    "lines": 50
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/0. Теория и фундаментальные концепции/1. Прямой (Forward) vs Обратный (Reverse) прокси.md",
@@ -14876,7 +16212,7 @@
     "title": "1. Принцип работы ОС",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f8d7d7ebe1675c829e2b57934476a51e2275398d3fb104f3a2cd205baca8ea01",
+    "sha256": "404693ed523eeced5108c199846cce9413363a1e55f480337e2d15ae5bbef5a2",
     "lines": 470
   },
   {
