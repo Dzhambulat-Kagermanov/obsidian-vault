@@ -1,0 +1,50 @@
+{
+  "notes": 37,
+  "bash_blocks": 85,
+  "yaml_blocks": 10,
+  "toml_blocks": 3,
+  "json_blocks": 1,
+  "python_blocks": 1,
+  "dockerfile_blocks": 3,
+  "mermaid_structural_checks": 12,
+  "wikilinks": 271,
+  "heading_links": 10,
+  "words": 30695,
+  "compose_offline_config_checks": [
+    {
+      "files": [
+        "compose.yaml"
+      ],
+      "result": "valid",
+      "stderr": ""
+    },
+    {
+      "files": [
+        "compose.yaml",
+        "compose.resources.yaml"
+      ],
+      "result": "valid",
+      "stderr": ""
+    },
+    {
+      "files": [
+        "compose.yaml",
+        "compose.tools.yaml"
+      ],
+      "result": "valid",
+      "stderr": ""
+    }
+  ],
+  "app_behavior_checks": [
+    "HTTP standalone 200",
+    "HTTP missing 404",
+    "mock Redis PONG 200",
+    "mock Redis bad reply 503",
+    "mock Redis connection failure 503"
+  ],
+  "containers_started": false,
+  "linux_commands_executed": false,
+  "mermaid_rendered": false,
+  "bytes": 383760,
+  "section_link_errors": 0
+}
