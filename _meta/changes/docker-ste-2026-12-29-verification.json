@@ -1,0 +1,112 @@
+{
+  "notes": [
+    {
+      "file": "1. Архитектура и компоненты Docker.md",
+      "lines": 156,
+      "code_blocks": {
+        "mermaid": 1,
+        "bash": 1
+      }
+    },
+    {
+      "file": "2. Установка и настройка Docker Engine.md",
+      "lines": 215,
+      "code_blocks": {
+        "bash": 11
+      }
+    },
+    {
+      "file": "3. Docker CLI и управление контейнерами.md",
+      "lines": 193,
+      "code_blocks": {
+        "bash": 10
+      }
+    },
+    {
+      "file": "4. Docker Images и управление образами.md",
+      "lines": 188,
+      "code_blocks": {
+        "bash": 8
+      }
+    },
+    {
+      "file": "5. Dockerfile и сборка образов.md",
+      "lines": 226,
+      "code_blocks": {
+        "bash": 5,
+        "python": 1,
+        "dockerfile": 2,
+        "text": 1
+      }
+    },
+    {
+      "file": "6. Docker BuildKit и Buildx.md",
+      "lines": 195,
+      "code_blocks": {
+        "mermaid": 1,
+        "bash": 7,
+        "dockerfile": 2
+      }
+    },
+    {
+      "file": "7. Docker Volumes и Bind Mounts.md",
+      "lines": 187,
+      "code_blocks": {
+        "bash": 7
+      }
+    },
+    {
+      "file": "8. Ресурсы, ограничения и политики перезапуска.md",
+      "lines": 167,
+      "code_blocks": {
+        "bash": 6
+      }
+    },
+    {
+      "file": "9. Rootless Docker и безопасность.md",
+      "lines": 168,
+      "code_blocks": {
+        "bash": 6
+      }
+    },
+    {
+      "file": "10. Логирование и мониторинг Docker.md",
+      "lines": 150,
+      "code_blocks": {
+        "mermaid": 1,
+        "bash": 5
+      }
+    },
+    {
+      "file": "11. Docker API и автоматизация.md",
+      "lines": 129,
+      "code_blocks": {
+        "bash": 3
+      }
+    },
+    {
+      "file": "12. Обновление и обслуживание Docker Engine.md",
+      "lines": 149,
+      "code_blocks": {
+        "bash": 4
+      }
+    },
+    {
+      "file": "13. Troubleshooting Docker.md",
+      "lines": 162,
+      "code_blocks": {
+        "bash": 5
+      }
+    }
+  ],
+  "syntax_and_structure_problems": [],
+  "removed_original_headings": [],
+  "broken_original_incoming_anchors": [],
+  "containers_started": false,
+  "mermaid_rendered": false,
+  "style_reference": "https://www.asd-ste100.org/STE_faq.html",
+  "style_scope": "Russian adaptation of STE writing principles, not English dictionary conformance",
+  "link_check_failures": [],
+  "new_link_issues": [],
+  "index_stale": false
+}

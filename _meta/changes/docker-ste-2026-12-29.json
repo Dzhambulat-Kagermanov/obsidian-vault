@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "scope": "Все 13 лекций подраздела Docker",
+  "style": "Русская адаптация принципов ASD-STE100: короткие предложения, активный залог, ясные термины и последовательные инструкции",
+  "rules_updated": ["Synced/AGENTS.md", "Synced/_meta/NOTES_RULES.md"],
+  "sources": [
+    "https://www.asd-ste100.org/STE_faq.html",
+    "https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf",
+    "https://docs.docker.com/engine/install/ubuntu/",
+    "https://docs.docker.com/engine/storage/containerd/",
+    "https://docs.docker.com/reference/cli/docker/container/run/",
+    "https://docs.docker.com/reference/cli/docker/image/",
+    "https://docs.docker.com/build/building/secrets/",
+    "https://docs.docker.com/engine/containers/resource_constraints/",
+    "https://docs.docker.com/engine/containers/start-containers-automatically/",
+    "https://docs.docker.com/engine/security/rootless/",
+    "https://docs.docker.com/engine/security/rootless/troubleshoot/",
+    "https://docs.docker.com/engine/logging/configure/",
+    "https://docs.docker.com/engine/daemon/remote-access/",
+    "https://docs.docker.com/engine/daemon/live-restore/"
+  ],
+  "verification": "Synced/_meta/changes/docker-ste-2026-12-29-verification.json",
+  "docker_commands_executed": false,
+  "mermaid_rendered": false,
+  "illustrations": "Mermaid; генерируемые картинки разрешены в тематической _Изображения по правилам базы"
+}
