@@ -1,0 +1,47 @@
+[
+  {
+    "file": "02-ustroystvo-konteynera.png",
+    "meaning": "Четыре независимых составляющих окружения и общее ядро",
+    "method": "Original diagram drawn with Pillow; exact labels and relationships"
+  },
+  {
+    "file": "03-pid-namespaces.png",
+    "meaning": "Видимость из родительского PID namespace и два номера одного процесса",
+    "method": "Original diagram drawn with Pillow; exact labels and relationships"
+  },
+  {
+    "file": "04-cgroups-obshchiy-limit.png",
+    "meaning": "Общий родительский предел не суммируется из пределов потомков",
+    "method": "Original diagram drawn with Pillow; exact labels and relationships"
+  },
+  {
+    "file": "05-overlayfs-copy-up.png",
+    "meaning": "Lower и upper объединяются в merged; work служебный, copy-up не меняет основу",
+    "method": "Original diagram drawn with Pillow; exact labels and relationships"
+  },
+  {
+    "file": "06-image-index-manifest.png",
+    "meaning": "Index выбирает manifest платформы; manifest ссылается на config и слои",
+    "method": "Original diagram drawn with Pillow; exact labels and relationships"
+  },
+  {
+    "file": "07-oci-tri-standarta.png",
+    "meaning": "OCI Image, Distribution и Runtime описывают разные границы совместимости",
+    "method": "Original diagram drawn with Pillow; exact labels and relationships"
+  },
+  {
+    "file": "08-runtime-docker-kubernetes.png",
+    "meaning": "Две цепочки управления и разные роли CRI и OCI runtime",
+    "method": "Original diagram drawn with Pillow; exact labels and relationships"
+  },
+  {
+    "file": "09-rootless-nonroot-userns.png",
+    "meaning": "Сопоставление прав приложения, отображений UID и пользователя управляющей службы",
+    "method": "Original diagram drawn with Pillow; exact labels and relationships"
+  },
+  {
+    "file": "10-reconciliation.png",
+    "meaning": "Цикл требуемое состояние → наблюдение → действие → повторная проверка",
+    "method": "Original diagram drawn with Pillow; exact labels and relationships"
+  }
+]

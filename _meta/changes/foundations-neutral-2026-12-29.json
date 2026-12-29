@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-29",
+  "scope": {
+    "rewritten": "10 foundational lectures",
+    "neutral_style": "23 lectures across foundations and Docker"
+  },
+  "images": {
+    "count": 10,
+    "directory": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения",
+    "generated": [
+      {
+        "file": "01-vm-i-konteynery.png",
+        "method": "built-in image_gen",
+        "prompt": "Use case: scientific-educational. Create a polished explanatory bitmap illustration for a Russian DevOps textbook, landscape layout, crisp large readable Russian typography, off-white background, restrained blue/teal/orange palette. Subject: virtualization versus Linux containers. Two side-by-side cutaway architectural stacks, with carefully aligned layers, not decorative shipping containers. LEFT heading 'Виртуальные машины': two separated towers each with 'Приложение', 'Гостевая ОС', 'Ядро'; both stand on one layer 'Гипервизор', below 'Оборудование'. RIGHT heading 'Контейнеры': two separated app enclosures each with 'Приложение' and 'Библиотеки', sharing ONE clearly visible foundation 'Общее ядро Linux', below 'Оборудование'. A tiny note on right 'Изоляция процессов'. Teach the difference: each VM has its own kernel, ordinary containers share the host Linux kernel. Spacious, precise, rich technical cutaway illustration with simple app and CPU icons, no logos, no watermark, no invented labels, no extra kernels inside containers. All listed text verbatim."
+      }
+    ],
+    "drawn": {
+      "files": "02 through 10",
+      "method": "Original technical diagrams created programmatically with Pillow",
+      "source": "Synced/.tools/draw-foundation-figures.py"
+    },
+    "generation_limit": "Subsequent built-in generation requests returned usage_limit_reached (HTTP 429). No alternative image model used."
+  },
+  "sources": [
+    "https://docs.docker.com/learn/content/what-is-a-container/",
+    "https://man7.org/linux/man-pages/man7/namespaces.7.html",
+    "https://docs.kernel.org/admin-guide/cgroup-v2.html",
+    "https://docs.kernel.org/filesystems/overlayfs.html",
+    "https://github.com/opencontainers/image-spec/blob/main/manifest.md",
+    "https://github.com/opencontainers/runtime-spec/blob/main/bundle.md",
+    "https://github.com/opencontainers/runtime-spec/blob/main/runtime.md",
+    "https://kubernetes.io/docs/concepts/containers/container-runtimes/",
+    "https://docs.docker.com/engine/security/rootless/",
+    "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/"
+  ],
+  "rules": [
+    "Synced/AGENTS.md",
+    "Synced/_meta/NOTES_RULES.md"
+  ],
+  "verification": "Synced/_meta/changes/foundations-neutral-2026-12-29-verification.json",
+  "limits": {
+    "container_commands_executed": false,
+    "mermaid_rendered": false
+  }
+}

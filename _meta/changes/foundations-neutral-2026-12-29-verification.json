@@ -1,0 +1,146 @@
+{
+  "notes": [
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/1. Виртуализация VM и контейнеризация.md",
+      "code_blocks": 0,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/01-vm-i-konteynery.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/10. Контейнеризация и оркестрация — назначение и различия.md",
+      "code_blocks": 2,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/10-reconciliation.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/2. Архитектура контейнеров Linux.md",
+      "code_blocks": 6,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/02-ustroystvo-konteynera.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/3. Namespaces и изоляция процессов.md",
+      "code_blocks": 7,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/03-pid-namespaces.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/4. Cgroups и управление ресурсами.md",
+      "code_blocks": 4,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/04-cgroups-obshchiy-limit.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/5. Union Filesystems и OverlayFS.md",
+      "code_blocks": 3,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/05-overlayfs-copy-up.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/6. Контейнерные образы и слои.md",
+      "code_blocks": 2,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/06-image-index-manifest.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/7. Стандарты OCI.md",
+      "code_blocks": 0,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/07-oci-tri-standarta.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/8. Container Runtime, CRI и эволюция рантаймов.md",
+      "code_blocks": 2,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/08-runtime-docker-kubernetes.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/9. Rootless Containers и модели безопасности.md",
+      "code_blocks": 2,
+      "images": [
+        "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/_Изображения/09-rootless-nonroot-userns.png"
+      ]
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура и компоненты Docker.md",
+      "code_blocks": 2,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md",
+      "code_blocks": 6,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/11. Docker API и автоматизация.md",
+      "code_blocks": 3,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/12. Обновление и обслуживание Docker Engine.md",
+      "code_blocks": 4,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/13. Troubleshooting Docker.md",
+      "code_blocks": 5,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/2. Установка и настройка Docker Engine.md",
+      "code_blocks": 11,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/3. Docker CLI и управление контейнерами.md",
+      "code_blocks": 10,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/4. Docker Images и управление образами.md",
+      "code_blocks": 8,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/5. Dockerfile и сборка образов.md",
+      "code_blocks": 9,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/6. Docker BuildKit и Buildx.md",
+      "code_blocks": 10,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/7. Docker Volumes и Bind Mounts.md",
+      "code_blocks": 7,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/8. Ресурсы, ограничения и политики перезапуска.md",
+      "code_blocks": 6,
+      "images": []
+    },
+    {
+      "file": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/9. Rootless Docker и безопасность.md",
+      "code_blocks": 6,
+      "images": []
+    }
+  ],
+  "bash_blocks_parsed": 103,
+  "errors": [],
+  "images": 10,
+  "image_inspection": "All ten PNGs viewed; labels, clipping, and technical meaning reviewed",
+  "index_stale": false,
+  "container_commands_executed": false,
+  "mermaid_rendered": false
+}

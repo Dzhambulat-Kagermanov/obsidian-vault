@@ -8900,119 +8900,119 @@
     "title": "1. Виртуализация VM и контейнеризация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "08adb1ca4866f6e8555b304a143384d3d5ccd6c7e53c287c350107ef97d7c682",
-    "lines": 276
+    "sha256": "4f637ebb69a56393154cc64462267190685add65088e5630421c9d6b40f175bd",
+    "lines": 191
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/2. Архитектура контейнеров Linux.md",
     "title": "2. Архитектура контейнеров Linux",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "650d82b7f76498ee01142e2ba87da43eb161c3e853b18604afc6c8ff702408f5",
-    "lines": 290
+    "sha256": "2a2147a367e2277f5620abe15763b5d0ee18f96a34fd7764055372e05d77a5c7",
+    "lines": 282
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/3. Namespaces и изоляция процессов.md",
     "title": "3. Namespaces и изоляция процессов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "67f7f4d6508e98a9648efc68e6e8c4aedaac662d38449a67ccfedf13230feb10",
-    "lines": 318
+    "sha256": "bb698c3d534e9e9de11fd5dc0047b015002d15016d33dbe79340d143eb80612c",
+    "lines": 333
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/4. Cgroups и управление ресурсами.md",
     "title": "4. Cgroups и управление ресурсами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ea3113db36309b066e0ce2f9529f9746454a0b433ad33323941178a0ed34923f",
-    "lines": 164
+    "sha256": "e3db316ce35cd3cb6ce12a402fe1b8fcbd166d2822bd28f8f1306cc5ac00986c",
+    "lines": 205
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/5. Union Filesystems и OverlayFS.md",
     "title": "5. Union Filesystems и OverlayFS",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9ee2079e50033827ed20ed9826351d259412ed2dfc621aa9b40b4e5be6c058f4",
-    "lines": 156
+    "sha256": "4a0034450b736f177dd917b364e6c9be2d61963baae4af6d0e977061d1ce38d5",
+    "lines": 179
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/6. Контейнерные образы и слои.md",
     "title": "6. Контейнерные образы и слои",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8c34f908457807bfe0caa25f7141648f82ff943ff0957e7de4c36af56b2d546a",
-    "lines": 167
+    "sha256": "de56003ece4a7412a80e9b879cda607ed3dcba4aff63b9697176d3eb757d4211",
+    "lines": 191
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/7. Стандарты OCI.md",
     "title": "7. Стандарты OCI",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6499bb63983110879ab6ca785bdb05e6bed6ebba1d29f4cb4e7ccf68cb64e5be",
-    "lines": 129
+    "sha256": "c5b219a9a1319c0fcf149b45410bb761b38213a2871385a6e1f11b0f0a6c72d2",
+    "lines": 159
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/8. Container Runtime, CRI и эволюция рантаймов.md",
     "title": "8. Container Runtime, CRI и эволюция рантаймов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "025df96ea91201d9d40575d1e4f959b763319714d1c80e9c95a6f3f19cc0607f",
-    "lines": 164
+    "sha256": "291135e4b1f9fa614d3a6668d185e7fcba65aba9fcfe75726199ad27c1cec6a7",
+    "lines": 184
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/9. Rootless Containers и модели безопасности.md",
     "title": "9. Rootless Containers и модели безопасности",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1c380ad94080417c93bec26bafb8297db4e84332b9d0f7696b5126c226e33ae6",
-    "lines": 173
+    "sha256": "8ada9b1a0eb87b81116a340e0af13210b14a3999363bf3091efff45d5053f71c",
+    "lines": 201
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/10. Контейнеризация и оркестрация — назначение и различия.md",
     "title": "10. Контейнеризация и оркестрация — назначение и различия",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6ca3efdfe83d56cc1864d668a213ac3e295365f611f70d8282341b9291bef01a",
-    "lines": 197
+    "sha256": "d6a498e67898d24d7d9da4ebd90fa60dc5b74f93529e4b8feeb660135afadc74",
+    "lines": 241
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура и компоненты Docker.md",
     "title": "1. Архитектура и компоненты Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "50aa44b901df70395a06f249e2a05cfe3572cc102d229483aa744e2a50f87e50",
-    "lines": 156
+    "sha256": "00ae5b36a10d021623373e8a7b9c2bae175ccc6951cccbcf505219789b1d1f1a",
+    "lines": 155
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/2. Установка и настройка Docker Engine.md",
     "title": "2. Установка и настройка Docker Engine",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3806aa25132eef7d0f3e18cc1ea06d6e3e529289a296a97157f234d122cacc8c",
-    "lines": 215
+    "sha256": "50499689ae8cceda1fc7ea94a57d695dbaf37b5e165b283d0ffba5ebd35a6b19",
+    "lines": 214
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/3. Docker CLI и управление контейнерами.md",
     "title": "3. Docker CLI и управление контейнерами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "814171632e3987170d8a8324d4118b0c90366be82eed49310a66c7ca029f33bc",
-    "lines": 193
+    "sha256": "55a32566f851bc05657772a93ce8beddf1354f0a5fb03d3cf65e890b43507531",
+    "lines": 190
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/4. Docker Images и управление образами.md",
     "title": "4. Docker Images и управление образами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "190ac27cb0f06831353c16b700d485ecb5abe50581727981874c95488a629f00",
-    "lines": 188
+    "sha256": "3f99ca4039262a8f52edd32c2c3ddd2de19070c2c1c7303fc1c6c280721c0a55",
+    "lines": 185
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/5. Dockerfile и сборка образов.md",
     "title": "5. Dockerfile и сборка образов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ec529c98d0668e9d2ab85ac92b93d20a258d045cae64c7672bf2ae2353715322",
+    "sha256": "cca55a1bfd86e3c148c1694d414830388084b82e1c43525f9788bda0b1322a9e",
     "lines": 226
   },
   {
@@ -9020,7 +9020,7 @@
     "title": "6. Docker BuildKit и Buildx",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "38c32d8f57cbfa4be03f3fdd3ca3d18519a55fdc6af988740077faa5361b6dbe",
+    "sha256": "87b79956bd593202a66801ab5f6f0e6add7295d72d7cb6001aa7747e064283bc",
     "lines": 195
   },
   {
@@ -9028,7 +9028,7 @@
     "title": "7. Docker Volumes и Bind Mounts",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "59040f8ec5241137071767a335d0e869db8bca30d70fb1cc2d476342f07f2436",
+    "sha256": "fcbdd201c4c9948854e9b6e72d0a8dab483ff68f3bc92c4d9b0022a959246dd8",
     "lines": 187
   },
   {
@@ -9036,7 +9036,7 @@
     "title": "8. Ресурсы, ограничения и политики перезапуска",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "39d90a37bcd3e361d04caa804cebd695fd008bd5ececc4ef4cb97999f723a5dc",
+    "sha256": "e65df619bba2b5e011a19535dfcd1a3fbdc502a85d3610f5c621d332153057d7",
     "lines": 167
   },
   {
@@ -9044,15 +9044,15 @@
     "title": "9. Rootless Docker и безопасность",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "91dc70944dfe0e6e415a0830e1c09b920fba79563d7ff0bfe8ae62f2ca44e3b9",
-    "lines": 168
+    "sha256": "e47e3a3df2a610821d26ea23c4218a1da09bee6e532b052487e6b1e36776f4b7",
+    "lines": 171
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md",
     "title": "10. Логирование и мониторинг Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "22d8f4ece34c04995f1a37ccdaa4bd6ae21c6040f27820ca03fcd1eebfa23589",
+    "sha256": "e5eac7b8291991fefbcd91d832457b79e9c2903909d03896a3d4bd4519c593b6",
     "lines": 150
   },
   {
@@ -9060,7 +9060,7 @@
     "title": "11. Docker API и автоматизация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c5c79caddd9a4c12d36599dd342fc3dc98f9d19885427c65d420fa0be1550736",
+    "sha256": "7c4285560917379ef915c5b20a799d96c5c8b6bdbf90d7f50f6901e411240285",
     "lines": 129
   },
   {
@@ -9068,7 +9068,7 @@
     "title": "12. Обновление и обслуживание Docker Engine",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1c49c268917f12282792028ea49c7593e0dfd78e46c0a8c7731bb2eb73b6d03c",
+    "sha256": "4c8a103b43f6d1d1bad9c7c56e034afbb1df5eab00abf2216135178bb7900e04",
     "lines": 149
   },
   {
@@ -9076,7 +9076,7 @@
     "title": "13. Troubleshooting Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6911fb233314d7b893c9ed0e51a0de7a33101f7924f3ae69634c8a380c246f0d",
+    "sha256": "4e99e221b35f469563b2142d1e532a74ddb82889cc9be2881d042ef1ed540565",
     "lines": 162
   },
   {
