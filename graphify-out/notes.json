@@ -4,7 +4,7 @@
     "title": "0. Основы синтаксиса, DI-контейнер и Жизненный цикл",
     "area": "Backend",
     "has_content": true,
-    "sha256": "6084a09e79d05443b443386ac00c88a7eaf80f895eb43ef2d27989e8e6be1266",
+    "sha256": "ed6a629f8319c748e13d7a28f16b8a0210fdcb636339045dd47b8deddb43cd9a",
     "lines": 15
   },
   {
@@ -12,7 +12,7 @@
     "title": "1. Контроллеры, Маршрутизация, Кастомные декораторы и валидация",
     "area": "Backend",
     "has_content": true,
-    "sha256": "c47c24f07caa188c9f49742cc4d5531028ece6938de1d4bc4e5784dd1e0695d7",
+    "sha256": "4c122cd3167f43cfdf88ed0728d2080789599b422ef191f9e895f731e47a0544",
     "lines": 13
   },
   {
@@ -20,7 +20,7 @@
     "title": "2. Провайдеры (Services) и Паттерны внедрения зависимостей",
     "area": "Backend",
     "has_content": true,
-    "sha256": "1e3bc048d8701993314cf7e856144f863f956bdc66921024485ee91705898d02",
+    "sha256": "1f9bfb861c53c2921073f6da9117d78a85041ed2110f695f88dcef36c507a625",
     "lines": 6
   },
   {
@@ -36,7 +36,7 @@
     "title": "3. Работа с данными (ORM, Отношения и Транзакции)",
     "area": "Backend",
     "has_content": true,
-    "sha256": "a76ce3703c8bd3dc16155c4068187e99362312e452458fb4d40120985a539183",
+    "sha256": "5c0620c5b55cea2e84e7772bc0bef0d7eab301878ab87ca7ca9ca8a041b7a872",
     "lines": 12
   },
   {
@@ -44,7 +44,7 @@
     "title": "4. Безопасность (Guards, Аутентификация (JWT) и RBAC)",
     "area": "Backend",
     "has_content": true,
-    "sha256": "ff9205094d66e9e922d9314897976340fac7ea40d716deb2c94a2c928783c9ef",
+    "sha256": "b9a20c4d04b9276878fa7d3dad849d861a272b759b4328f9b5e4d412d26c3ace",
     "lines": 6
   },
   {
@@ -52,7 +52,7 @@
     "title": "5. Жизненный цикл запроса (Middleware, Interceptors, Pipes, Filters)",
     "area": "Backend",
     "has_content": true,
-    "sha256": "f1ecd5b53f3f4778426c3f2f21cbdb55ac62dea4cbeff83787d2bf5c974b246a",
+    "sha256": "330667456dbf8a23c667c191155ccd5e73222fd0ae87597124df459086729e75",
     "lines": 6
   },
   {
@@ -60,7 +60,7 @@
     "title": "6. Real-time коммуникация (WebSockets (Gateways) и SSE)",
     "area": "Backend",
     "has_content": true,
-    "sha256": "21cba52227c635bd25877e97cc5747a6060f4ec3801dd1830da36d983a24bcee",
+    "sha256": "d56499f6d5c11c695dc1e7ed1427db158aaf5aab73c13e9507a4a00751ff8fc5",
     "lines": 12
   },
   {
@@ -68,7 +68,7 @@
     "title": "7. Продвинутая архитектура (Clean Architecture и CQRS)",
     "area": "Backend",
     "has_content": true,
-    "sha256": "883aa636799d37d908ec3b04437bcdd8c73306e743d8a43d7e7230836b6f0ca4",
+    "sha256": "dbd47145a97968e1da7dd820e60062dd84fb1dccfaff0e2fe9f4c679075fa4a4",
     "lines": 5
   },
   {
@@ -76,7 +76,7 @@
     "title": "8. Масштабирование (Микросервисы, gRPC и Очереди задач)",
     "area": "Backend",
     "has_content": true,
-    "sha256": "0597345e93e8b6eb2ffc17929e48833b68b653cca6dc29154e9a45c1d6902f15",
+    "sha256": "5e686719f156a0f2e6e8e07cd9a70ea04367a791906ed19c66239a9180dfdef6",
     "lines": 5
   },
   {
@@ -84,7 +84,7 @@
     "title": "9. Производительность и Оптимизация",
     "area": "Backend",
     "has_content": true,
-    "sha256": "c30ac6f254af60a408eae5655ef917c7ddc3b40bc16e2e8741e6c694e72052a5",
+    "sha256": "b7f426dee56e984003ddca5243112c12e8872068166a5e15c105e1783b670288",
     "lines": 6
   },
   {
@@ -92,7 +92,7 @@
     "title": "10. Тестирование (Unit, Integration и E2E)",
     "area": "Backend",
     "has_content": true,
-    "sha256": "085089772ed7a226535973a019d5a8df0831fd54fb27b907bfd0a026221124ed",
+    "sha256": "1a69c2d19be7d0cdacb46789eaadd88adb6fc72a46583ac675441d22cabbbc0f",
     "lines": 6
   },
   {
@@ -100,7 +100,7 @@
     "title": "11. DevOps, Документация (Swagger) и Мониторинг",
     "area": "Backend",
     "has_content": true,
-    "sha256": "c01178da84b474ee32574ada668d0a666c0e476bae9d1d66251e82c72d336d30",
+    "sha256": "7b67cb698172d3d5171a668de59a4a6306a26f8de052ed0f9d387973eac1f8b9",
     "lines": 6
   },
   {
@@ -124,7 +124,7 @@
     "title": "1. CI, Continuous Delivery и Continuous Deployment",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c60ed2859823892bb86f3b84a42490df844a40b693e78ad48806ffa83fc9a61e",
+    "sha256": "2fd1671696e6661049fbc6420fad620a9614e3d71cf623e56c0ad574b931c32c",
     "lines": 3
   },
   {
@@ -788,7 +788,7 @@
     "title": "2. Альтернативы (Обзорно)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4a155c1f90520b2352cdcfe9bf702517e4ded4645565e7ff7e8ca82ac8e487e2",
+    "sha256": "fe4d879a518e75eae084a8a9104696b6e3deb19a8fde230f4e09d53dccb4258b",
     "lines": 3
   },
   {
@@ -804,7 +804,7 @@
     "title": "1. OWASP ZAP (Zed Attack Proxy)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9a0b7041020e90b39bbf97a574375a68e98b459c42df416291fa4ec8eeac83c6",
+    "sha256": "1daf4535f1720a6e5834b37784579fa1f87b1530c48f4553dfe0e658f6950ae6",
     "lines": 14
   },
   {
@@ -812,7 +812,7 @@
     "title": "2. Альтернативы (Обзорно)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f132185fbd60402b05e8836698f3f25f8c93eeb48e9d1b322e2440e2ddc09b30",
+    "sha256": "678c4bd19feb65d1575d468272e87d27c632f60dac8c86d9ed7a7326d52cafa6",
     "lines": 3
   },
   {
@@ -860,7 +860,7 @@
     "title": "2. Интеграция сканеров в registry",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b860456c246787f0512ee60386c2a3f559185e4869ea64220d92c0d69cd98a66",
+    "sha256": "cd543c88b562ba9d9cc72b46342196bb3824c57cdc7d94ca61d4d46dc1197846",
     "lines": 3
   },
   {
@@ -884,7 +884,7 @@
     "title": "6. Подписание образов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4fb38ad6481695dee898184dd4fb4e587c4824397c7e9aafc595192d1178df36",
+    "sha256": "efb8a62ea2f6e718a036249d1fd841879fea4a492ba98c49d41737c2e3c1ffa2",
     "lines": 3
   },
   {
@@ -892,7 +892,7 @@
     "title": "7. SBOM — форматы, генерация и анализ",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f477907bb03421d79c4a2cbab9ba2e5393715a2e3e9121fd1f7d8dfb243096a9",
+    "sha256": "3f18b96fc60da0fae556ee2f42da216ee0def474098ee518f131f29b2f8cad98",
     "lines": 5
   },
   {
@@ -1292,7 +1292,7 @@
     "title": "1. Sealed Secrets",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "51096fc069ee5b3c519a180817857d4b06efa1527921b6ec884466d047f761e6",
+    "sha256": "f008f741a1695b48fb4df65555e94c182acaad5fbe83d14cc77d8ee746e4f115",
     "lines": 4
   },
   {
@@ -1300,7 +1300,7 @@
     "title": "2. External Secrets Operator",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e45353a678f96d490ef5fcdb517cca2836040976487ae50b46167c5af720f8d4",
+    "sha256": "a41d6a4f23130b14be08e9cb6d4422b2e1cff8bdc879fc0ce70a407ee690f26c",
     "lines": 4
   },
   {
@@ -1308,7 +1308,7 @@
     "title": "3. Mozilla SOPS",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ee5918079d964780cced0fa68e7058554b5e6e848c7f39dbde781603180cf74a",
+    "sha256": "5a41aa0f9043bec5a4fad48bfa1154c892abe311829ee45b27ebdb879af45dab",
     "lines": 3
   },
   {
@@ -1316,7 +1316,7 @@
     "title": "4. Сравнение подходов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "469436f22fbd577b8fc497b9ac3b8f0420d86f1fce861d756dc7f607e27228db",
+    "sha256": "cb18c766450459ca33864a6d0ab45f67e1f6b18f5f875ccb4724797b95a6e4b9",
     "lines": 2
   },
   {
@@ -3468,7 +3468,7 @@
     "title": "1. Требования к хост-системе",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3255060faee27746d049e35b9c7e06e1249e79be3b966d5e91b478ef14c285e4",
+    "sha256": "b8ca3c3f14dfdfa2216547ad6c789502ca3320544b0f49a2b3ddd24991d303b7",
     "lines": 5
   },
   {
@@ -3476,7 +3476,7 @@
     "title": "2. Подготовка диска и файловой системы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "48f362b6ddf60443dbd20c1e0695c9aef9a427378d11a88c0bf7e670a9266a26",
+    "sha256": "71ab92ac5d7cee029e8497366069902a867276a2879c76e9c38865acc8fdc22e",
     "lines": 5
   },
   {
@@ -3484,7 +3484,7 @@
     "title": "3. Загрузка исходников и патчей",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "82aa3f5f49e5787d1edf82bb928d3080b2414fa1752aa61acf32abf5e45c10d1",
+    "sha256": "bc835650b1837856199c7bc08bfdd866d0b622b8103fa307048a626cce57d35f",
     "lines": 5
   },
   {
@@ -3492,7 +3492,7 @@
     "title": "4. Создание ограниченной среды сборки",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dbdda129b0928f725eae17f7d6b4602db4e4df67af10daf363c7ddee704e6771",
+    "sha256": "ed9688b7bbe5e0aac94e5614529d4d4fe9413fe9e8fdf7a4e763fdb5f0fc8283",
     "lines": 5
   },
   {
@@ -3524,7 +3524,7 @@
     "title": "4. Linux API Headers",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2b295de9ac7a2b71bcd88789aaba17e9c65f5458f066b78c610341fc06508984",
+    "sha256": "32569baa42f0b6645b025e89d0677da3bc48284fe15d7eb4e316e10cbe382889",
     "lines": 1
   },
   {
@@ -3580,7 +3580,7 @@
     "title": "1. Вход в chroot",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "058e7c1ae9691a6a3abde601f3a6b2a9152dce6363b5b93d2415f3bd3910bfac",
+    "sha256": "c1bea69f6e5a7bd4058ec48c83b64d3d378a58110cbc01976a1bce4554025476",
     "lines": 4
   },
   {
@@ -3732,7 +3732,7 @@
     "title": "1. Конфигурационные файлы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d309bf6168cd81bd741748d6fef91938276977a8abcbdeaa668900b5c1f30f88",
+    "sha256": "a9c6ff85b631dca3168675c3082c18d773d8e9896887cd5603d01155a1b5e043",
     "lines": 6
   },
   {
@@ -3740,7 +3740,7 @@
     "title": "2. Системные скрипты (Sysvinit vs Systemd)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c2e890c1d5638c40b5958f937d634545fc3551d0c4765d3357839e21509535ba",
+    "sha256": "7587298ba070fc568c7e8f65664eba407758173f25f34f29e7973e8910d1ec87",
     "lines": 5
   },
   {
@@ -3748,7 +3748,7 @@
     "title": "3. Ядро Linux",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3131fa809c26611cf99e1c075777475e147ae6c1111dc15f83859441bbbbf856",
+    "sha256": "a8456b042b93b4c6b61aa286b4f2dc22bf5c3838da4bca5fee6a5512e7ecfc92",
     "lines": 6
   },
   {
@@ -3756,7 +3756,7 @@
     "title": "4. Загрузчик GRUB2",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "292eaf928759836b12cf0dbf72cc3756e389088b2c6211570fdc64c4fa56a3c9",
+    "sha256": "752b9d7b332630869020e16533ed8daaeaf5b4121c4c2c233f4094011464215e",
     "lines": 6
   },
   {
@@ -3764,7 +3764,7 @@
     "title": "5. Финальная настройка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5a9c1b9ba54267adb4e0181da09c929574f3e36f4c5e0219b852db0b32b56dc9",
+    "sha256": "ef9ba9ec1b3b778041b8d69eb938ce4cc9145ba627c3e6a3d12e89e11c38785c",
     "lines": 6
   },
   {
@@ -3852,7 +3852,7 @@
     "title": "3. Базовые расширения",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8ec228e71676b0f77ae0b836253f64d8cdcaf53f2491a8a117152fed0904ca16",
+    "sha256": "fcfdcdd8a751bd5defcf065512a093b8a25771e9dde72777c4bb6fea184a9a88",
     "lines": 5
   },
   {
@@ -3860,7 +3860,7 @@
     "title": "4. Графическая среда",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ecf5e90fdd86ec8b05a4057a78bca65b5366dab2a7c2f7ce9e712e336da9aac4",
+    "sha256": "3ba0bc8ed975e1fa996272cd5df0244c25daf404aa281cd0c01c6e9d6d7d96b8",
     "lines": 3
   },
   {
@@ -3868,7 +3868,7 @@
     "title": "5. Системные сервисы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d881b9a8966f288f15db73c2fa14f3e149d458633d06003c096e733fe3c74ae2",
+    "sha256": "c2ef64557db2b231ce3a664986245e81b9bda07e3796ac468434321354d4b4d6",
     "lines": 4
   },
   {
@@ -3876,7 +3876,7 @@
     "title": "1. Оптимизация системы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9c62e0ffda351dad2058268375b182d4f0dbdd692a0169a2c456e8079e6a69e1",
+    "sha256": "ee7fea29de157690126dc852ca24c5dec664f1cabd44ca2084bbdcbf17f92fa0",
     "lines": 4
   },
   {
@@ -3884,7 +3884,7 @@
     "title": "2. Безопасность",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d16bf41c08619790de2d06a737c45653f3494aa9f531a8cc5d883c25ba16a054",
+    "sha256": "c7e0fd2db59e20f04d7dc115593fc7e490370f4e37573100ff505cc8020cc1b2",
     "lines": 4
   },
   {
@@ -3892,7 +3892,7 @@
     "title": "3. Автоматизация сборки",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5bae12306e9615ad55b68110df70c166b0f7eff70e50ff290993053347a03359",
+    "sha256": "4112ce9617ad15e95d17ef60597f51334a08607acaff8ff287a6c3a51625b80f",
     "lines": 4
   },
   {
@@ -3900,7 +3900,7 @@
     "title": "4. Создание минимальных образов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4a043ca37a8aba1cdf2eaf59b144570115c0f25d5a2265ded135d9dd269a88be",
+    "sha256": "11f9062ce76d1a31d38e088d8585456b25eb21ca0dae30a99bb80b73d7155aac",
     "lines": 4
   },
   {
@@ -3908,7 +3908,7 @@
     "title": "5. CLFS (Cross-Compiled LFS)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c2455fd0868046dc597c0c1e6a7e1cd81e0618b1e22b269e7af6137a2cba47a3",
+    "sha256": "adc1b611f9d520f5096cbf604800d82e405dc1f8ca01acecca54b1383fa868e7",
     "lines": 4
   },
   {
@@ -3916,7 +3916,7 @@
     "title": "1. Создание кастомных Docker base images",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1edf4b49142292ecb6e31132314860384cbceabc6315c9cf812ffc82c4f7923d",
+    "sha256": "a333bc54065783e86be392621e0593674b1fbdfa287fb483cd5d1842a2729a2b",
     "lines": 2
   },
   {
@@ -3964,7 +3964,7 @@
     "title": "7. Troubleshooting production систем",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d0ce60ff91e91c29370bdb3de633a4ca1766978fea38751ec7ef7877f024a65c",
+    "sha256": "46631f9f07645eedbca0504f971bfe85f260184563baa2895d66ed3f6ac0bcc3",
     "lines": 1
   },
   {
@@ -4036,7 +4036,7 @@
     "title": "1. Основы криптографии",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f16a0704304ff721ee0c2166a9cf3022a214e756918e511b89aea4fb01d195da",
+    "sha256": "eface0d7d1a5055237c88905aaab3252bf7f02632363f97cb713baa34c167426",
     "lines": 907
   },
   {
@@ -4044,7 +4044,7 @@
     "title": "1. Архитектура PKI и цепочка доверия",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b8d5006ff45554e90af9a8f5715ae1d8140f04d3b2b9e6b00db08ed11b463f91",
+    "sha256": "1a8e2b26e338768adfc0cd7c022e500eb7a113995c3773fe8c3e6fed090b7da1",
     "lines": 119
   },
   {
@@ -4052,7 +4052,7 @@
     "title": "2. Root CA и Intermediate CA",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "40f2d37cc7c66b5907aec653617c72235e0289ba3765ea4328adabaf841295ab",
+    "sha256": "e4ed5fc1c78e2c5c683344c30557e1790b7ae228e8ee83ea4f8ba154f973060b",
     "lines": 273
   },
   {
@@ -4060,7 +4060,7 @@
     "title": "3. Создание и подписание сертификатов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a5b5f9b4d2d99561d948a8c9c5499736eb21fa3ef4947974efa648c10142e2d2",
+    "sha256": "37e4008c5377858d0825ca4572585d7a25ff00efc990f94274f6248079e1fb4b",
     "lines": 230
   },
   {
@@ -4068,7 +4068,7 @@
     "title": "4. X.509, Extensions и Certificate Policies",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c5dd106ad844dd7306ed1841150a0d6d40257c0c08cf87efbb279cc3a1495644",
+    "sha256": "b7e2200426eb4b1ff105799287ac2f8c60b0f5286c4c8f0ee13c4a0e323f543c",
     "lines": 166
   },
   {
@@ -4076,7 +4076,7 @@
     "title": "5. CRL и OCSP",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "78da5ab88577856355cc28b0e8190d6dc2eac49b516a0de925cbe01376aa287d",
+    "sha256": "e383d10270c31c13dca5b39e316ad62659472fb0ccd16e2bd390be61895f7ba6",
     "lines": 333
   },
   {
@@ -4084,7 +4084,7 @@
     "title": "6. Защита ключей CA и HSM",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6565ec2716b529ffd9b496c53ed2175cf5e6206e36ea5783359f82bf63a99a32",
+    "sha256": "8162c3dd4f6abbb5b74a89d24606a77e461164ccc6b2b5ae24d7d6209513d9a3",
     "lines": 122
   },
   {
@@ -4092,7 +4092,7 @@
     "title": "7. Резервное копирование и восстановление CA",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c9d7b2ee318c32c0c2f75921c891f007491350bff4d633ae2e1c553e7c68b48a",
+    "sha256": "489f82fd5859aefb2f055ec99a7e1418a8a503c8fe3adf028426dba1e2c9d3e7",
     "lines": 216
   },
   {
@@ -4100,7 +4100,7 @@
     "title": "8. Проектирование корпоративной PKI",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9ab7a7fd8e3a71ebc262a5ec6b5b3c5a902518e4e17f6c24baf9c013ae60dbf7",
+    "sha256": "1091b55fb98fa92d6e1f600719ec80d8da508afdad6f06e674120b873dbc41a5",
     "lines": 176
   },
   {
@@ -4108,7 +4108,7 @@
     "title": "3. Форматы сертификатов и ключей",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4807edc7df4c60e21249e613d586459411366b5ab3478e8fac1c6e99e6a810b2",
+    "sha256": "cfaa2682f2703a1de6a6e696f569755b3bfd656cd557d0aedcf1e607846769dd",
     "lines": 355
   },
   {
@@ -4116,7 +4116,7 @@
     "title": "4. Управление жизненным циклом",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "84f74cedb427e1fdfe6c6488e05ef0202859a372f97f80572e678a0ca83932c1",
+    "sha256": "a893e13bb1331774beeb074f5ee3b1e4d767137f0aa2553c747b7e3f1c152330",
     "lines": 348
   },
   {
@@ -4124,7 +4124,7 @@
     "title": "1. ACME — архитектура и принципы работы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b6fc431b149a995f1f78687716a95036ceaaa6b98999da9f4f9b41bd77f52c92",
+    "sha256": "c90080d7e534e42316f903779c0f976b4c415c8567e45109adb3ad138f75c666",
     "lines": 324
   },
   {
@@ -4132,7 +4132,7 @@
     "title": "2. Smallstep step-ca — архитектура и установка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "736727e0935f07ee3a5b5978724b6beaf3c8b30393ff9ba9445eba557d596e35",
+    "sha256": "73cff7b6f88168fea2b1550854cccaa2066b013625e4939a3cc7090c17eb40a8",
     "lines": 968
   },
   {
@@ -4140,7 +4140,7 @@
     "title": "3. Smallstep step CLI — управление сертификатами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5ccd123d6dd2241a69fa2b293ee8868f0370e367e22fc1120d9b87c3578047f0",
+    "sha256": "74dd4254c585a26f4f375fd2a3d2f29d179aa0b4cb4c5d5103313a2d720daf4b",
     "lines": 395
   },
   {
@@ -4148,7 +4148,7 @@
     "title": "4. ACME — автоматическая выдача сертификатов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "08a723eef421b47ceabbe0af0a5ae0bd4f5286575cf49d9f065b1ba4ccd21968",
+    "sha256": "2f5830e1d067af9ced689b7cb338742bea34d259a8c826c0af8d5d8c6be47304",
     "lines": 445
   },
   {
@@ -6764,7 +6764,7 @@
     "title": "3. Структура конфигурации и контексты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6afb02f630aa75636c879ce47108dda43b16e1d1a5c47c692c44f16718ffb465",
+    "sha256": "5e0c54872a7e2f3ddb4a66c171e889ec35ae5b9483f624b65a452abf2564bd93",
     "lines": 340
   },
   {
@@ -6780,7 +6780,7 @@
     "title": "5. Маршрутизация запросов и location",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "663c1112f679f25a76728d0a792c399e3e146526143c7540b27cb3e22ea2710c",
+    "sha256": "b9858f5429bb4fae0897e224f170d951566c982c67c837601f79f56a4b719ab9",
     "lines": 454
   },
   {
@@ -6788,7 +6788,7 @@
     "title": "6. Переменные, map и условная обработка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dd8643897b1982fc92b0d20ab73abda4a53a3865bc76817622dd437c207b568b",
+    "sha256": "f3b2fa242f8474b65fad423200613217a13b0de09b8e723d6390de4a81abb52b",
     "lines": 475
   },
   {
@@ -6804,7 +6804,7 @@
     "title": "8. Обслуживание статического контента",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9f0d459334ea9b7a7c5f3fe3ca0972268b9f35ad11a2db3855466e3d07637dd7",
+    "sha256": "1c5cbba8fb7ec2c2079d2c593755e51b87f6dadda6f793ebdc11d3d1adf2defe",
     "lines": 400
   },
   {
@@ -6812,7 +6812,7 @@
     "title": "9. Reverse Proxy и HTTP-проксирование",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "467ed531af74ceccf504331a662e8bf47a8f4a9a756845bb32c64cce4a1c7f76",
+    "sha256": "89ee18d4a3093475c02330467a3b29be1814b9ce26872f6781970c8ab5ab6bc8",
     "lines": 359
   },
   {
@@ -6820,7 +6820,7 @@
     "title": "10. Upstream и балансировка нагрузки",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "036e9955b1956f7a47487894b0f03ced3364466118c4580dba5f0a437e9e4ed3",
+    "sha256": "3065588941597d5bbabfe91037012ef275874f89af023f0ebc69fb9c21375d0b",
     "lines": 396
   },
   {
@@ -6828,7 +6828,7 @@
     "title": "11. Управление соединениями и таймаутами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e4fee97a55f666095d4eeea72d50a2f97e84615a7198b1a8673e2ce05e0876ac",
+    "sha256": "5860d23f369d2085d1b61046299328216373dd1b0d9901f2d166d2545f09d81e",
     "lines": 380
   },
   {
@@ -6836,7 +6836,7 @@
     "title": "12. Буферизация запросов и ответов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dec1894afed00b07e594bb16b577e452ec7288954b66aed1ca875ecc1509550d",
+    "sha256": "ee36e20d69ac6e2e2064afc35c50caca3c63cc95852caf82647eb41fe8c991ff",
     "lines": 509
   },
   {
@@ -6844,7 +6844,7 @@
     "title": "13. Кеширование",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0c7da20c875df81a4867a494e3d1f3df5f2b03f4f98bf47ebc47187b2d36f10c",
+    "sha256": "afa57c08d1c805097d1d7a49530017926378a09fdce20a87192066ed4449a8c3",
     "lines": 603
   },
   {
@@ -8068,7 +8068,7 @@
     "title": "1. Базовые модели и принципы защиты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "37d68621bcacdedc5bacb65352adb7b013bcaa91767127fde6167bd942c8a883",
+    "sha256": "1e58550d64c314cc9118ac2750209ecb9f3fc7be38a782ddb152305e365ab10f",
     "lines": 3
   },
   {
@@ -8164,7 +8164,7 @@
     "title": "3. Автоматизация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c4268c8dcc9dd753f3d43ea8f1d7238ce04ae0c0e83d289edbd55babe4cdf1d2",
+    "sha256": "9a746bf1b092ede9efcbbc63ad3e692d15ec70ab06729ac30edf92fe10b864ea",
     "lines": 1
   },
   {
@@ -8244,7 +8244,7 @@
     "title": "1. Зачем нужны брокеры сообщений",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "891cfd5c38a68a98ccc1dee0528b5d276ab5e22f1720ae45e2e055d8f13655aa",
+    "sha256": "66c4ad9f7c2b70c7134fcca73d335a53506d241f42fb8e45d4dec621be960f38",
     "lines": 2
   },
   {
@@ -8612,7 +8612,7 @@
     "title": "0. План изучения",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d482cbabda7bf23d406e7b1b7536f87809aa3b62727e5ea735fd4cdd3808ec9b",
+    "sha256": "b0e611cb1ae28fe9e7b42b7e3077a0d2dd5e4847d589c4c2d2293c9d53b35bc7",
     "lines": 22
   },
   {
@@ -8620,7 +8620,7 @@
     "title": "1. Назначение, архитектура и различия Core NATS и JetStream",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "70f35aeda7cf222c4de7e3973eb133a24fc3dc187dbbc4a3a82cb9fd05a8dd8b",
+    "sha256": "b583cfe8821877e9eedf55e48951d75f534e4804e09f50b297e8bbca31aa2cb6",
     "lines": 3
   },
   {
@@ -8716,7 +8716,7 @@
     "title": "0. План изучения",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b60d62c4def378ccabe6890974956cc78ee6161516a80e4071de3e2f59d97f4a",
+    "sha256": "c8631fef1876f74ffbfdb6f258de37e073a9999027ad63b5c0cb3983ee6c704d",
     "lines": 24
   },
   {
@@ -8724,7 +8724,7 @@
     "title": "1. Архитектура Brokers, BookKeeper и Metadata Store",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9054715d83acd635b2a3e7a3ef311d0c6900f68004e02af94e22f4d0deca77b9",
+    "sha256": "f17ce5fb7f25f22dd3e9e63906a809e3bfd1be17b7a6d22c619b44c4913e311c",
     "lines": 3
   },
   {
@@ -8836,7 +8836,7 @@
     "title": "3. Использование БД как брокеров",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2f81c9e88af19b2c66e3f021e862611cf0f78f1d75626f84a8cd069701f2a5fb",
+    "sha256": "4b20341c4b0b656d010066439379b547a13f892cf09c8d44b1c03eab231886db",
     "lines": 2
   },
   {
@@ -8844,7 +8844,7 @@
     "title": "4. Безопасность и Compliance",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b8fda7eec550985e04ac866e674d027da44b6a3390d2fe175d564972aac5d3a5",
+    "sha256": "445ea1bb90d5ddfed7073c919acb37e7165d831c8cb3c101ea2eeaa033a091d1",
     "lines": 5
   },
   {
@@ -8852,7 +8852,7 @@
     "title": "1. Infrastructure as Code (IaC)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6811bb543eb7330bc5b5a4544b9e1470f7bc34df89e79fc5743e4de97a397772",
+    "sha256": "35817ec5af17c3f5c8dcb73ee7a3ceeadb5b77dbd55efc3ced61469f0b9cac76",
     "lines": 3
   },
   {
@@ -8860,7 +8860,7 @@
     "title": "2. Тестирование в CI-CD",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "be5fad5a953a885fd14c3713c8ce3d4e7a5efa721c207cf0c7bb147e3722e36e",
+    "sha256": "7ffe3619c42121ed638c36e0eecbfab96741c716a39ff13a71e33384544c25ba",
     "lines": 3
   },
   {
@@ -8868,7 +8868,7 @@
     "title": "3. Миграция и обновление",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "922cff1986e6a7f1cc92d292fcc17d798a89ae4e6ef1bcba464b2a4b98430426",
+    "sha256": "b24067b182ad9ea29330a89392de38d902f2dbb588432dee65e3770563b8a18f",
     "lines": 2
   },
   {
@@ -8884,7 +8884,7 @@
     "title": "6. Troubleshooting и оптимизация производительности",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "58e3a2af996591240f479ae1cfcfdaaa20a9ae138124ca2f0ef888533c82074c",
+    "sha256": "fe04d9482d8aba1122ea16b50691091833b8783c1c34b90f8f05991b20fd668b",
     "lines": 5
   },
   {
@@ -8908,15 +8908,15 @@
     "title": "2. Архитектура контейнеров Linux",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "57164e4a391ae1eaabf083fda729f20cbb93cbc9b646c4b83271676b2ca55afe",
-    "lines": 157
+    "sha256": "5c0942e4cc311364a4c84ae03c1e60e52682d1ed9e776bce5bb69f5687442bb9",
+    "lines": 291
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/3. Namespaces и изоляция процессов.md",
     "title": "3. Namespaces и изоляция процессов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "39a02e2f2f430dddea67ab9be98f2c79e53503e9c9d5764e8f7602715be124bb",
+    "sha256": "f2ce1c602cb6952ae06e6df772eb95168885518d7363562cdc2b5beac54d79c8",
     "lines": 147
   },
   {
@@ -8924,7 +8924,7 @@
     "title": "4. Cgroups и управление ресурсами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ea3113db36309b066e0ce2f9529f9746454a0b433ad33323941178a0ed34923f",
+    "sha256": "93e734a13b70e64a4b8529d7cbe8c0665c1d5b69b85522638685811b375e33ba",
     "lines": 164
   },
   {
@@ -8932,7 +8932,7 @@
     "title": "5. Union Filesystems и OverlayFS",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b3ce07a0eaa3042d2cf28e4793c3233807623ec79297362b8cadc84ac566fd4a",
+    "sha256": "cb7d8862e3d33a53bd16bb21605bee8150c9717359ad369dd1eb325eb7ae08b0",
     "lines": 154
   },
   {
@@ -8940,7 +8940,7 @@
     "title": "6. Контейнерные образы и слои",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8c34f908457807bfe0caa25f7141648f82ff943ff0957e7de4c36af56b2d546a",
+    "sha256": "ac661e14e51615f4bcf48255ce055f5bde19fcf6e42b59742fdc7bf9a6b0cb6d",
     "lines": 167
   },
   {
@@ -8948,7 +8948,7 @@
     "title": "7. Стандарты OCI",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6499bb63983110879ab6ca785bdb05e6bed6ebba1d29f4cb4e7ccf68cb64e5be",
+    "sha256": "a2c5e47e1b091ca4ea1d0d5b5b262179411de139bdb6047f1ba5f3b1ded85aab",
     "lines": 129
   },
   {
@@ -8956,7 +8956,7 @@
     "title": "8. Container Runtime, CRI и эволюция рантаймов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "025df96ea91201d9d40575d1e4f959b763319714d1c80e9c95a6f3f19cc0607f",
+    "sha256": "a0d6dea2941e5de8434fdae3b0e74936c54aeea2e17b616b48f7c9e36f5fb809",
     "lines": 164
   },
   {
@@ -8964,7 +8964,7 @@
     "title": "9. Rootless Containers и модели безопасности",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1c380ad94080417c93bec26bafb8297db4e84332b9d0f7696b5126c226e33ae6",
+    "sha256": "7bec79a7eb4a59d04a7dab68d4ffeaeaf5d2f026b84cb07ceceb6e6eea014f6a",
     "lines": 173
   },
   {
@@ -8972,7 +8972,7 @@
     "title": "10. Контейнеризация и оркестрация — назначение и различия",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6ca3efdfe83d56cc1864d668a213ac3e295365f611f70d8282341b9291bef01a",
+    "sha256": "a29dd5563ea474a99d9fc6330049af39aa3a8b07a3628ea8efafa3612a27fd90",
     "lines": 197
   },
   {
@@ -12764,7 +12764,7 @@
     "title": "4. Сравнение managed vs self-hosted Kubernetes",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "61a9408ebf491b249ef4de2d83b0d0aaf190cde4180048dbe5d3f8fe4dce3112",
+    "sha256": "9d146b938852bed15a8968886626dfb72ff3e7be687eb09680d3d3b968df74ed",
     "lines": 2
   },
   {
@@ -14220,7 +14220,7 @@
     "title": "1. Архитектура и компоненты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d651e787ef96edde2948d4b638b7d5db85a5a43da07f1cf553c389aa40513857",
+    "sha256": "e2e5d1e68610a9c56775b5cf18ff8a9f77c1ee37741e28ed241fc48783a6007a",
     "lines": 4
   },
   {
@@ -14228,7 +14228,7 @@
     "title": "1. DevStack",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8f1b0ffed2f4bb341d4ecc811efa0df0fb5ebc36f62346446073d4a4d697b400",
+    "sha256": "dc07cd6d8ef2842dc540ad793ba29b1d5b272126de62734e00ce3626db1263fc",
     "lines": 3
   },
   {
@@ -14236,7 +14236,7 @@
     "title": "2. Kolla-Ansible",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "aa4306d04c4ca09f0c4cbc3e8034c88b70df636b381b7a587b3d5f189f577dba",
+    "sha256": "bce4e3eb8d24ecc4d4cf7373100a6eff8ac4c8d58ff0e03e4d6278ade185a659",
     "lines": 5
   },
   {
@@ -14244,7 +14244,7 @@
     "title": "3. OpenStack-Ansible (OSA)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5f0047357611bb97262b1e85508d1eed3f51e3b12d7265d57b8cc1d08c0813f5",
+    "sha256": "7e6167b137de8ffb2203f0d38411f6127b01a65f9c8a885220440c2c792c7713",
     "lines": 4
   },
   {
@@ -14252,7 +14252,7 @@
     "title": "4. OpenStack-Helm",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "27a7837f2056df77d506c696a826d6f4f2e04a417e65c8d2c813f9570905c719",
+    "sha256": "90e869937e239dbf1d3322d0b0be75d3debe90a79cf27d1343c280b9dd58d802",
     "lines": 3
   },
   {
@@ -14260,7 +14260,7 @@
     "title": "5. Charmed OpenStack (Juju)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d507678b8b11ba4af614cc164070de84f062fd2670c9ef028e6758ae7f1fed33",
+    "sha256": "106070eb43b63b39dd15211190573fd331aa684525504953f151c7a686551b33",
     "lines": 3
   },
   {
@@ -14268,7 +14268,7 @@
     "title": "6. TripleO (OpenStack on OpenStack)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b5ddb4b5dc57ad9b5cb2446d832356f662a6df4e258abf6fc4b15635e16ad738",
+    "sha256": "183cf79f1e7fc438e178f48d13c009b88969bc758046358d69670710d64a52da",
     "lines": 3
   },
   {
@@ -14276,7 +14276,7 @@
     "title": "7. Сравнение инструментов развертывания",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "efbba5f4a815e40a410e93068f3324c99531b4b6babbdd99b5f3708fe47ae3e9",
+    "sha256": "92b79b2a2d223363b4ace893dec38ea3ae14ca91765be1c6148a7c18b5b44d62",
     "lines": 2
   },
   {
@@ -14284,7 +14284,7 @@
     "title": "1. CLI-инструменты и SDK",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "622795b00aa925d89053d3c0e0a1239320f409a962908e186d50d2590ce0b5fc",
+    "sha256": "c6696f833dd8d7d2ec6bb1296b1cf950bc1e082c42bb79b67842ae36b437d1a7",
     "lines": 23
   },
   {
@@ -14292,7 +14292,7 @@
     "title": "1. Иерархия ресурсов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d4f475afc1954f33f58bff7de6310418a1274ab14a7680d9c95018bcbbccf537",
+    "sha256": "90fec18b3647aea5126f4a02e754135a65d6cd17aee46eb3ce6c0688f2fea047",
     "lines": 3
   },
   {
@@ -14300,7 +14300,7 @@
     "title": "2. Интеграция с внешними источниками",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9cdfa50944573c4b1b6dafeaa02a5523f2e1330a7c6469ce8a5e2930d36c9c6f",
+    "sha256": "70f1271b441f105c19567fbb2a1265e890d6a1ea75834663d1ff10c14edf3062",
     "lines": 4
   },
   {
@@ -14308,7 +14308,7 @@
     "title": "3. Service Catalog",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e38b5d40dabc9990641a6e6ca525fc1b60a080164e6cfc8e22107cd7b60f8ec8",
+    "sha256": "758f8de8607a28173b55ce33a15e66831708ec133c883e8fef386fe85b6e1358",
     "lines": 3
   },
   {
@@ -14316,7 +14316,7 @@
     "title": "4. Quotas и лимиты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a0ca140a5e835e7e10103af0c95150ce0c036835a592747e5d3722a52600b397",
+    "sha256": "aa7d15d0a8a6fbca8ad5b7150cca33c2a5058f6624c8c8f16e8a015b5e674b3d",
     "lines": 4
   },
   {
@@ -14324,7 +14324,7 @@
     "title": "1. Форматы и контейнеры",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6cf4e2d6d4a67fa79b721a7489ad589389a4264891d783b03b881041d8ca5940",
+    "sha256": "c10fe385a544f8b592ecd47c27a4cfa399bb21c4c888a690fb21bd7dfcd6c9c8",
     "lines": 3
   },
   {
@@ -14332,7 +14332,7 @@
     "title": "2. Операции с образами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e5c63fba76f8199d696591b5f91cc017aeed0b1b633142f2d2e9cbdb36391a31",
+    "sha256": "77e2671e7b25e5f3d19c3fab00c2ce10a74fd11984d2499bce6551f5cb0e6934",
     "lines": 5
   },
   {
@@ -14340,7 +14340,7 @@
     "title": "3. Хранилище образов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5e81a615a5d2baaf120ae1a2d9d4044dd97c18566d14bfbe1569e747b21d3928",
+    "sha256": "8a2f310ca0f21d59fae9a4eb9a160c67a5778996d6ac388dbfbcecd937b1ea8f",
     "lines": 3
   },
   {
@@ -14348,7 +14348,7 @@
     "title": "1. Flavors (шаблоны ресурсов)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "82b50a61f883bd999fbdaeb5b33f1ba5973290475dc1adac35a281caade88e3c",
+    "sha256": "a9ab3abda74125089ccda0495cde265839021adfdcd030ae5a7b78601501f17c",
     "lines": 4
   },
   {
@@ -14356,7 +14356,7 @@
     "title": "2. Запуск инстансов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "645ca6d45301f8cd6836f9a73575e408c773349c8ae45c132c7d9fc1e048d45a",
+    "sha256": "ee0275bbbb818176a14b03d3a0b5240aba7f9fda109d6bb09125e515bfe27caf",
     "lines": 4
   },
   {
@@ -14364,7 +14364,7 @@
     "title": "3. Жизненный цикл инстансов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "804577631638a64e40dd71377fa78b9c80f056a706c0022f9e2533eee40ca3a9",
+    "sha256": "2fbab51f84d1f1cb23e7e92a8d6076088faf72068b2de9f29442b5bafe054ef0",
     "lines": 7
   },
   {
@@ -14372,7 +14372,7 @@
     "title": "4. Host Aggregates и изоляция",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ec8e4a0c1b02ea1a2a0ca48bc602fab6c864a26baceaa36e6757252a62d1ff71",
+    "sha256": "475a5b4514498b551e7465326b0f3a84db7aae4022717f4d38d553550c24698f",
     "lines": 5
   },
   {
@@ -14380,7 +14380,7 @@
     "title": "5. Метаданные сервис",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ab7288a48ba691707948f196be31ec1dad59d8db423cbae86e532924a41af9b7",
+    "sha256": "3e33ecda4b964a7c156969923d1fac7d323bce759541a12b74b962f1161e9394",
     "lines": 3
   },
   {
@@ -14388,7 +14388,7 @@
     "title": "1. Базовые объекты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "81b6139c508928bca858dd9bb930863aca545ddbf3d342f8ea01ea882721dcbe",
+    "sha256": "efe63b8dcca66c778d22d5107f90f5e636f3f0765e1c2b895f77f49e404b119f",
     "lines": 4
   },
   {
@@ -14396,7 +14396,7 @@
     "title": "2. Floating IPs и публичный доступ",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1240e8652a9c778cbad34a66604d5f939cfa4dcf54f81e0d776f6163d5a033f5",
+    "sha256": "b7f39ba07e7262af2470f7dd26da76be341f97c18c7c8b99bf89e316dcd47271",
     "lines": 4
   },
   {
@@ -14404,7 +14404,7 @@
     "title": "3. Security Groups",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c8f82b5cbf2123b48885e67e406d3fc3a81598e9bc158e8ecec2388b77e72730",
+    "sha256": "0423ee1609be9ac3911977e4a6ff56145134bfb5327062b0776d6dbaf7ac6b50",
     "lines": 4
   },
   {
@@ -14412,7 +14412,7 @@
     "title": "4. Продвинутые сетевые сервисы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "cf02534892cd0037d18ae1fb9b5c703fa60e74e3054c05f628854b16f86f5c07",
+    "sha256": "610f933cc344da572e896d71e9acd1b0d728f832542498783a7e85bbaf4fd4b3",
     "lines": 5
   },
   {
@@ -14420,7 +14420,7 @@
     "title": "5. ML2 Plugin и механизмы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e9c367057f135e9b5b260b6b64421f709a1a7bc68c43a536305985e29536047f",
+    "sha256": "bc6570e5cf06f0a5efaab749cabd962b054641bdeb2c821643308bf023ddf99b",
     "lines": 4
   },
   {
@@ -14428,7 +14428,7 @@
     "title": "1. Cinder (Block Storage)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "35dc5e3fb20fb00236a4a314856942951ea200dd2b95e2846a7292e30c949a6e",
+    "sha256": "e6fa4247f5aa57e00fa8dabc0e56f2c6a847ad1073c17570c6c1c587dcbcfc6d",
     "lines": 7
   },
   {
@@ -14436,7 +14436,7 @@
     "title": "2. Swift (Object Storage)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "23db908285ed3c0a3c6e1f4f03c9d3225dcc83898c96cd9b9c2e1fe6f220bf7f",
+    "sha256": "ce73036ce1ee079a6fc55797923f4ba100dc0a384ff674de3fd53256dff94eb9",
     "lines": 7
   },
   {
@@ -14444,7 +14444,7 @@
     "title": "3. Manila (Shared File Systems)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "11600063ad913a7ab2f47cce1b3fbade9c8e2f27b1c431727bf2511abf81478f",
+    "sha256": "90ae7bf0e288096a68ea7cb27f83c08647174b9f67e7fc6c90a8728e5a6e1882",
     "lines": 4
   },
   {
@@ -14524,7 +14524,7 @@
     "title": "1. Ceilometer, Aodh и Gnocchi",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "7425324294656e67e2203b6c3a021f4774bb5b19d5e9f958b79c1bb075dc1b17",
+    "sha256": "8e2f8d96e5e76cc4eb567e0a122067c24557a93ba417e42d67590e0d0f69c763",
     "lines": 4
   },
   {
@@ -14532,7 +14532,7 @@
     "title": "2. Prometheus интеграция",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "10149668bbf1cd2cc9596f3df7527774c7d5022bd73097a0856b4d2fc39e6b54",
+    "sha256": "2b8b19aa13a54f025f3e8d66fb781ed53a5073ca8a7e1bf2340ac28d32299c52",
     "lines": 4
   },
   {
@@ -14540,7 +14540,7 @@
     "title": "3. Health checks и status endpoints",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d2ee40654337c9d2f5e1fe1eba034ec13303197270c37d2b3c52858904451d56",
+    "sha256": "48150f38f7329b27e3ce621ea95ac1db9f878ada645a9296a4eb999657340a6e",
     "lines": 3
   },
   {
@@ -14548,7 +14548,7 @@
     "title": "4. Логи и отладка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ee9361423700769626c101f3948738ed4e6b8c6952b8e28cbe027e6bc0b8097c",
+    "sha256": "3f7ecaedc7f99bdf694f5e4b91fed891694d0f447abb755fdd61c3a1d10c6081",
     "lines": 6
   },
   {
@@ -14556,7 +14556,7 @@
     "title": "1. Сетевая безопасность",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d3e42547d1933690cc9ee3ecc69402cfe44fa20afc8d2c7f8603a573713f4c8b",
+    "sha256": "d40b26d248ba5939eec8ce06e3c80a7061a1c51632b584ed867eaad0dcf1c126",
     "lines": 3
   },
   {
@@ -14564,7 +14564,7 @@
     "title": "2. Шифрование и секреты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d1a7ea9767757cf525b3398c733f674e86b0765e095a96642f4e1846bb3d04e4",
+    "sha256": "2065621c9257a3f6d0c616b27cd1cf594b8dddb37258c0e1804219efadce2b6c",
     "lines": 3
   },
   {
@@ -14572,7 +14572,7 @@
     "title": "3. Аудит и compliance",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5417554e9553c027451dd177b6a455caaa7b08bf7aad17424044a8e1e192fcb7",
+    "sha256": "179d7fa8898b18d9a46e246ae4ce5fca518c2069b104bf717f0a88e0234d1539",
     "lines": 3
   },
   {
@@ -14580,7 +14580,7 @@
     "title": "4. Hardening",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f98a03fa06f3cb61a8d5b34efab6143dc26f545d5845bb3f3ddca011dfb93dc6",
+    "sha256": "6eff4fee04d2f669ffacf170e73eb0f1ebc59494fc9e69b665134ff068f2b480",
     "lines": 4
   },
   {
@@ -14588,7 +14588,7 @@
     "title": "1. Rolling upgrades",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "7eef73147cf4fa2b7252b7f81a4687d444746665e9f08412820dbc25cbe4b41f",
+    "sha256": "615c938d9d7c8f2f90ede1c4c6fe68ba5a90f2a1bf79e10d9bcc31761a3ebf0b",
     "lines": 3
   },
   {
@@ -14596,7 +14596,7 @@
     "title": "2. Database maintenance",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c9ad081d63f395538a32d3b3e7fe1b54d64ed65c87e4adb7a9c4e00aef201348",
+    "sha256": "7649514b43fcf8a9895d228026a701b20aafe2b0e786866ce51256c45c8b18fe",
     "lines": 3
   },
   {
@@ -14604,7 +14604,7 @@
     "title": "3. Message queue maintenance",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "33d7095b36eb906f58d4561998102f681e160628104a399f897a63e9de39a02c",
+    "sha256": "40887ca6f8d462be33b06c7ef4bd5bdc235c50d7db76884eacd33660579e6ec2",
     "lines": 2
   },
   {
@@ -14612,7 +14612,7 @@
     "title": "1. Magnum (Kubernetes as a Service)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9c5f8cbc8ea47aca658ab4b120ae42b1da8471f5cd83d485ee74204d3c245085",
+    "sha256": "31fad550a507295a0ef21435205ddf873c91e1de47c3b0736c33eccad49ca439",
     "lines": 4
   },
   {
@@ -14620,7 +14620,7 @@
     "title": "2. OpenStack Cloud Controller Manager (OCCM)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "779cf8b2c576ec92a302f138584b21c00fd92605c9dc2dc9425ce75a2f72f52f",
+    "sha256": "b4f7498629c7e9ca0a827b32ea9f1dd874fb2c45896ac0cc9c6e4bcc180cff45",
     "lines": 3
   },
   {
@@ -14628,7 +14628,7 @@
     "title": "3. CSI драйверы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "242f8f2daa0804adfd9e410d69da982b9207b5e3cd13b14197a46c0719e92158",
+    "sha256": "61923e6d3de0f09e3e6886b427ca28f9df3ac26658efb1ca8d5ee965b4aa1227",
     "lines": 2
   },
   {
@@ -14636,7 +14636,7 @@
     "title": "4. Kuryr (Neutron networking для K8s)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1074befa5532a1b0b19b984e0c79f0aaf85249207da3557e5ce1437f92e62da3",
+    "sha256": "36cffbfdc4c91913b85b55294de359877ac6bff613c7ec95b5be6751b58d1712",
     "lines": 3
   },
   {
@@ -14644,7 +14644,7 @@
     "title": "5. Cluster API Provider OpenStack (CAPO)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2052bd576236199eabfaf261fd2afd86b4b706f16db93f090b5ce0d78c67ae5d",
+    "sha256": "bc50bff9dad6f9868551449b5dc1f7d90ac941fbb336bacbf7bfbe90f1a77a99",
     "lines": 3
   },
   {
@@ -14692,7 +14692,7 @@
     "title": "13. Troubleshooting",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5f728d77bccf379f984b63dd8c928acef308c730c446eb0303a337d8f631f82d",
+    "sha256": "0518d43133a7b089864745d670ec640a48d41831ad34c5b08f362253ab2e7821",
     "lines": 7
   },
   {
@@ -14700,7 +14700,7 @@
     "title": "4. Сравнение с публичными облаками",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9f753ad14c1be7bc7e1929096eebbb61628280ccb304a0af464cee2c47b9e8fa",
+    "sha256": "b87183b4b45c8d0471e6bb02cf4ba615f0d887ebc24a1c65959f1bc890b38da3",
     "lines": 2
   },
   {
@@ -14732,7 +14732,7 @@
     "title": "1. Архитектура",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "7381b1fb4fe17fac38f01e9c6b3423864928d3106e87834009ca085bc669d9fa",
+    "sha256": "40cd7b0f78f97d3882baafb63c77cf45c2f46307df2c0bdb454e685934b8ddcd",
     "lines": 3
   },
   {
@@ -14740,7 +14740,7 @@
     "title": "2. Развертывание",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ffa2fd43c708d7a14498bead6b7eac8c64f5b05827fca21be9a033d7431a95c6",
+    "sha256": "d3a4fa42d7beec6c43975a517738bd1fa23b0d1ad9eff971cdd3a44c207170e6",
     "lines": 4
   },
   {
@@ -14820,7 +14820,7 @@
     "title": "1. Архитектура",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a9603c26177d3921815acac6f71b0a0a6f614ce1d5bcb92ed81c4fc8ec8f82b8",
+    "sha256": "c2324966d46111043ec2a98a2522c3ca6dda45830ec14b98ce25ae4be655dbc1",
     "lines": 3
   },
   {
@@ -14884,7 +14884,7 @@
     "title": "1. vSphere Client (HTML5 UI)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a0b7618ce26a8dea5e856ab2330ded368b20df8e1dedd304f473305a282eb76b",
+    "sha256": "d4b464353fff6f6b57051ba687c9cd4b7c463b2441ef97dc7c06e32a0f0425af",
     "lines": 4
   },
   {
@@ -14948,7 +14948,7 @@
     "title": "1. vSphere Standard Switch (vSS)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "88e3c0bdd8dc47f3a82e84668119b9ba6ac04ddd3d05b6fcc5130cff12651819",
+    "sha256": "4a64420737f6b1e50c3c631a940c0d0fcd8b343ed3165b2ffbd5502a184c8546",
     "lines": 3
   },
   {
@@ -14956,7 +14956,7 @@
     "title": "2. vSphere Distributed Switch (vDS)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a0a37168c008f86d7e23c5e7b605ae8edb3edbff42b3fdc8727c08b5c176ad5d",
+    "sha256": "719ceb5aa861ffb7906346f0e903f918f449d568ec9b5d918560882633d414f0",
     "lines": 4
   },
   {
@@ -14964,7 +14964,7 @@
     "title": "3. NSX (Software-Defined Networking)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "538c3f5d66d0f4287e90b0eb15480640c3c4ced2510df9c223e969905dc0f50d",
+    "sha256": "e78c4d965d39ee53b57f02bfb555a5dcb3111a17563d2f6be2c23730736666a0",
     "lines": 3
   },
   {
@@ -14996,7 +14996,7 @@
     "title": "1. vSphere Data Protection (VDP), Veeam",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ec8698a754e0f890c24d82fea44d9262bfc76d96dc4b4a3fa22ca6283bc0c536",
+    "sha256": "0c8010cd74e8c7c2b4ac8e0758827d333125222b1d055dd799444a75c6aa95b8",
     "lines": 4
   },
   {
@@ -15004,7 +15004,7 @@
     "title": "2. vSphere Replication",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8331ae20021a74174fde4fc069bebfb42043e9169b19d5654f2f3238b820156a",
+    "sha256": "ee85be3dcf2c48d2fb93720362f0474e7110cf5b9cb70a846fbc4034ada5dac5",
     "lines": 3
   },
   {
@@ -15060,7 +15060,7 @@
     "title": "1. PowerCLI (PowerShell)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a7ca448f4ab7a9bc473b99a09567d19ef458432bf768dea17d0de1d54c0b4964",
+    "sha256": "c8f0e507d4fe8fac353cac77f9ae877d98e0afd4e8897ab74f9725b23b6c40f2",
     "lines": 4
   },
   {
@@ -15068,7 +15068,7 @@
     "title": "2. govc (Go CLI)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1f0f91306a278ad9631b487900729d961184e6ae66e85e3188bf47b80b3b4bf4",
+    "sha256": "7442188d84f35aa000dc05a69d02625d3c0fa947926896c10b2cdcf589df2151",
     "lines": 3
   },
   {
@@ -15076,7 +15076,7 @@
     "title": "3. vSphere API, REST API",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f2dc9c192328a1b96532d105993240c3af476f0e8c9a8f5838f8b757c204a7cf",
+    "sha256": "44ca46906d6695dc3691392dadbeb70429503a18070150630d2b22893b3de106",
     "lines": 5
   },
   {
@@ -15084,7 +15084,7 @@
     "title": "1. vCenter Update",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "fbf3456533e6dd8dc62f6620847deb9f4beac96765d1d8cdb41da2def6c5fe46",
+    "sha256": "6881b8806a1b0d19d6623c8669d2f8d6f18257795f4b1ca07730a26969c1656f",
     "lines": 4
   },
   {
@@ -15092,7 +15092,7 @@
     "title": "2. ESXi Update",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f27536f34737f920ed1f7c5576d769ec8e704c4f9803ab2cac7c04762cd6770f",
+    "sha256": "22f6e673eb44b223deda71632b6db93d50eaabbfd565554d48a94d0c32e89639",
     "lines": 4
   },
   {
@@ -15100,7 +15100,7 @@
     "title": "11. Troubleshooting",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e22a548bee9fd752a019936d2bc04ef9968cd72bca69cc8f46af0b9392120a57",
+    "sha256": "e238287d23f47b3ee3df14c339c6fd474c57a37fac48066f0e81cce7af424e28",
     "lines": 5
   },
   {
@@ -15620,7 +15620,7 @@
     "title": "1. Архитектура",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f14429362525f2a03caeae46b7ab02b84003d3f624ebdd7469b6ac3ea9727f89",
+    "sha256": "7910f279298db4ba01b71f63834bef4fdf86a0f880a3d99eaace3ce25f827ffc",
     "lines": 3
   },
   {
@@ -15628,7 +15628,7 @@
     "title": "2. Развертывание",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "7d3740ee44c2cd41ed1ca4befa7295794ce4c4cf5e766d6ad341503c89b3bbc0",
+    "sha256": "5becb47e920c6704551339cb9f99b2a80914f359256649963e5d0ba2807719a9",
     "lines": 3
   },
   {
@@ -15676,7 +15676,7 @@
     "title": "1. Концепция",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dfacbb188258b36372d4d2144fa7d5acf974ddda7a74bd3e3f2af8fa6eb8090a",
+    "sha256": "c58ed77b4ba0bf9420606d00e732f6c33ce4ea0ba9adb7ed2c764553a8fc0c70",
     "lines": 3
   },
   {
@@ -15684,7 +15684,7 @@
     "title": "2. Развертывание",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c55416c12cd1a88ee2197b90b4c96e52fb98fb103f0230b6576c21f1b4ff7681",
+    "sha256": "5bbaf1937a88df409d0b02bdbf0f1e457773d79f448dd4b72e7925ac238b8ff7",
     "lines": 3
   },
   {
@@ -15764,7 +15764,7 @@
     "title": "7. Сравнение Private Cloud платформ",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4b0a7e51b94f13f770ec29d5b10ad2af3610c3bf22d6b3c58ea373db658fc524",
+    "sha256": "e725dd1477bcfd434739fe87284426ce4cb3ba92ca680c4efd08b4aa7854d949",
     "lines": 3
   },
   {
@@ -16148,7 +16148,7 @@
     "title": "Полезные ресурсы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "83590cdc6b847ed4ada4949f508549a54ff215ab131c4f23337c925a79d5064c",
+    "sha256": "5be120a559a4ea6a9dd6cde0480962aef28286a0c0539bc4dcf8499722ca0293",
     "lines": 9
   },
   {
@@ -17124,7 +17124,7 @@
     "title": "1. Принцип работы ОС",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "404693ed523eeced5108c199846cce9413363a1e55f480337e2d15ae5bbef5a2",
+    "sha256": "dff0454a749f98424341898a7e801ba672ea222f9801613b4092e036d9c503b7",
     "lines": 470
   },
   {
@@ -17140,7 +17140,7 @@
     "title": "3. Документирование",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "022dff3979f91fd26f90baa30c6efd68f09d41b774c15649ae65febcc0d123cd",
+    "sha256": "211f6c85163722bba0e921565e1624c961b7d2f3cf6b1389785b10ebeae4560d",
     "lines": 547
   },
   {
@@ -17156,7 +17156,7 @@
     "title": "5. Карьера и сертификации",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "825eff73b2cb176083be111234c42a81c627b48ee5726ad331204f9a1e542415",
+    "sha256": "19851689506f4161bbdc74102aec89e9a6b70b4bbd97b158f4ec5f96a5cb4b2b",
     "lines": 265
   },
   {
@@ -17164,7 +17164,7 @@
     "title": "1. Основы работы в терминале и навигация по ФС",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "65a1924a5fa6cdb23f5461e32e371707259c5590ac025655924ac72fb68eab8f",
+    "sha256": "9cfd028e94f74adb5b47d15dde6cc7b7934cd24ce492af8560ff69de7eba3cf2",
     "lines": 763
   },
   {
@@ -17564,7 +17564,7 @@
     "title": "5. ACL",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4ee4b39395a050cbf5776513b4cffc9a4cb21eac06bfaea448ac2c0a77f97aa4",
+    "sha256": "5774b69d4a0a8248a7111ac979f6d24716307137c65fb65ed3207b01dea2884f",
     "lines": 238
   },
   {
@@ -21284,7 +21284,7 @@
     "title": "1. IP адресация и маршрутизация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5308aa054eb81816acd313fe3287ca66d51828af84affc4d78675bc84fc36e31",
+    "sha256": "91c868e402d9cad07555204d48cbb9311eda34ba3dc40e412231c96c67bb29aa",
     "lines": 7
   },
   {
@@ -21732,7 +21732,7 @@
     "title": "1. Концепции и роль транспортного уровня",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c202577d541e7b7a865cc36d39adfc228f3b44ee98080fa684cfd91e5e700d5a",
+    "sha256": "6bd9e25732f38f104e5363ec9e437e70000f363198aeaf4f4938f448d0c1f41b",
     "lines": 8
   },
   {
@@ -21740,7 +21740,7 @@
     "title": "2. TCP (Transmission Control Protocol)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "556ce8e50a4ba4e35b8aa11a9470373beea282b40b4dcd3cc4dc25006d5ab7bc",
+    "sha256": "22c2fc6f651de095c1b5ad4b0df0f77c701e3a7cb41225099a792c541b10bd5e",
     "lines": 54
   },
   {
@@ -21748,7 +21748,7 @@
     "title": "3. UDP (User Datagram Protocol)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0be0b6982ac956feab88b648e11197958d5af4f52790c1f209f297c2df7d9d92",
+    "sha256": "266b8d37f48a0cf1a6f9c76f323432daea1a7f6c4a3813b03e67e9c642c5b07f",
     "lines": 29
   },
   {
@@ -21756,7 +21756,7 @@
     "title": "4. Альтернативные транспортные протоколы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c4da58efeed39c26b5312d1cc69c57f3cf308fbf40de07ad850e1b43b5c509af",
+    "sha256": "02d702c10d8decfc93a5eaccfab936c39a7a0f84cbd2b724145d9d1b84ee191b",
     "lines": 21
   },
   {
@@ -21764,7 +21764,7 @@
     "title": "5. Порты и сокеты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "007e8d9fe55328dfa6e7e9ed83f04740d5e8be81f64167c14fea7d77e880e1bb",
+    "sha256": "615b4d0d8ea61c6ddf341cdad0c25391d463643c3c37965c8d7a03515e341bb3",
     "lines": 23
   },
   {
@@ -21772,7 +21772,7 @@
     "title": "6. NAT и транспортный уровень",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "409e9388348d0a6245af8939dd4a3f6f383fa29df22d76ba299c45b4260ed6fe",
+    "sha256": "f18b13afdafcc4f09ae8f088cf8bf4c539a035c7255bc2b219ff09aa58186dfb",
     "lines": 4
   },
   {
@@ -21780,7 +21780,7 @@
     "title": "7. Диагностика и анализ L4",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6c32bc4f831ff8b5cfdd337291204dc7988348e4354d4ae076cecf203a8ff80a",
+    "sha256": "b8f23d65f926c08f4323a1a05c6e61b7581b0a6a59887b44c8afc8850e401566",
     "lines": 28
   },
   {
@@ -21788,7 +21788,7 @@
     "title": "8. Безопасность на транспортном уровне",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "71890ee11ba741f3bd7fd15b7e5c1a95c321fd3a7dcf6474e60bd7d5486e711d",
+    "sha256": "dfaa8266024519d5ce3f9a0b88a99f542bc299caeb0c1eafd14ae5735ef519a1",
     "lines": 8
   },
   {
@@ -21796,7 +21796,7 @@
     "title": "9. Troubleshooting типичных проблем",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "bdb0cf19513e555578711eb8d5c5e13e0b026bb324e72b9a6e38cb13777f359f",
+    "sha256": "9ec2852a7f5fdb0838582382c45781058fd7eab877c85b154f2ea07355ba451a",
     "lines": 8
   },
   {
@@ -22020,7 +22020,7 @@
     "title": "1. Архитектура и назначение DHCP",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ef22ad26f4ec69c44cfe555166a8b486b99440eda601ca5aaf9b9fbc480961e0",
+    "sha256": "14cf29df046f1c563b220da84ae0a77493c13ecfdc0cc56188cac1c65e4e6ce6",
     "lines": 248
   },
   {
@@ -22028,7 +22028,7 @@
     "title": "2. Протокол DHCPv4 и процесс DORA",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "34db6b099ae1cf8664ebc4eb93786a3b87399d0acfc7ecd1eb36c8491d0d2245",
+    "sha256": "b0705103eb8c7fa742ec23ef8524d43a25637db99f37ebe4d7b42e69dd10f8d6",
     "lines": 341
   },
   {
@@ -22036,7 +22036,7 @@
     "title": "3. DHCP-адресация, аренда и параметры",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "40283c51592306091e536e0006b220d180d77f00dc990027e7c007da27b0fe68",
+    "sha256": "75c0c6b405060dfeb2ca17dacf85239dda009df83bb9c476ce74253e9aa69c59",
     "lines": 296
   },
   {
@@ -22044,7 +22044,7 @@
     "title": "4. DHCP Relay и работа между подсетями",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1e745cb03ddfef0f4588d51188d1b227c56fe801e2ed8798a0ca0f15dcac7f6a",
+    "sha256": "29042609ee9e08912048521bb405726561aaf62fa4cd1061774bad34df5fce4a",
     "lines": 301
   },
   {
@@ -22052,7 +22052,7 @@
     "title": "5. DHCPv6 и взаимодействие с IPv6",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "41f486c0cec48fa346262e9d75fd22a527d30aff2f64cff59b8db4698cba6172",
+    "sha256": "2ff125fdf3707be3d52aa2bd3fd8f5241781a01b84cfb2dfce473c54c5f3f806",
     "lines": 368
   },
   {
@@ -22060,7 +22060,7 @@
     "title": "6. Безопасность DHCP и типовые угрозы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dedb53acbe7e473b16d88934d89f34f36c583607f931e88554b3bf262b27edcf",
+    "sha256": "74ce247fed389f19e0f1a1e6d63c09306895b2c94f1947c62d5531c72969d31e",
     "lines": 237
   },
   {
@@ -22068,7 +22068,7 @@
     "title": "1. Архитектура и особенности ISC DHCP",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "12884d36b5645cf73a65c34bd53114362b69037250a8b84069963ab4cfce6007",
+    "sha256": "61326ecf6a41c833eb814d2aff85a4017c7525a2c42bf41ba0f221431426b623",
     "lines": 278
   },
   {
@@ -22076,7 +22076,7 @@
     "title": "2. Установка и базовая настройка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0a9f67af93f4805190675e0b17514363ee1165b10ed8dfc0181e31212276e0ce",
+    "sha256": "4003d51e19166ea3f50dcd7bbd7cd908a993782d2d5c6d98b32dce1576cd10ea",
     "lines": 270
   },
   {
@@ -22092,7 +22092,7 @@
     "title": "4. Подсети, пулы, резервации и DHCP Options",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0a8218e5d296097af848818959c5bd53b255d6afd0d0844076e5fa901c33f010",
+    "sha256": "3b3563fc4adf687aee528d05ead0c5eaf6f896f25153d858c216caadef29fabc",
     "lines": 214
   },
   {
@@ -22100,7 +22100,7 @@
     "title": "5. Расширенные параметры DHCP и пользовательские Options",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "853e35f5d8a954777b31bfcfccf5c77446fc00b407d262a1619fd1e141aaf89d",
+    "sha256": "9346c703d26ed5ffd567cce2a7918c8c5d5513112796a8bc9a21ddaa5fe46c78",
     "lines": 335
   },
   {
@@ -22108,7 +22108,7 @@
     "title": "6. Классы клиентов и условная выдача параметров",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "7e2f6b20f718d1b8742a1103bae844cd7c2bb61dbfd6e855ed2fdf05d67c4b44",
+    "sha256": "f05ad0f51e55c3f6f463e75eba48de6b7947588cafebf3138795daf0d1891989",
     "lines": 297
   },
   {
@@ -22116,7 +22116,7 @@
     "title": "7. Выражения, функции и переменные dhcpd.conf",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "bf2e7c55d636606f1e6dda5ff4fd9922b308a1159c9880204d4ea1641517226f",
+    "sha256": "8e3cde8b72e9d1a451d5256655aba2c607d9aa20d4be3125ddda7639de9a0d2b",
     "lines": 417
   },
   {
@@ -22124,7 +22124,7 @@
     "title": "8. Обработчики событий и выполнение скриптов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c243c3689c4feb637fb9ee70cf79c4bb3312de7e3b1ba83619642924e7402a50",
+    "sha256": "1769328ec7da186cfaacc5ec1587d7e9707fa6fc18c8a6101d5f155bbfd92262",
     "lines": 390
   },
   {
@@ -22132,7 +22132,7 @@
     "title": "9. Dynamic DNS и интеграция с DNS",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "cec96d251b995b275fa21f9673c547a4d837529fb427bbc09915330d54cb9420",
+    "sha256": "2a52c44da3067a120e3bf010997e5ebd83893bc44ac157e5546e488c4cc5ede9",
     "lines": 357
   },
   {
@@ -22140,7 +22140,7 @@
     "title": "10. PXE, BOOTP и сетевая загрузка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a18e0383f4d7e58ff455b8716f9f2f7becb43e6c63c1c9f95f55480f7968bcde",
+    "sha256": "c161cf17dca9656d3962058c43ba58500fb85e8c4541ddbca0aa7eb38d17f022",
     "lines": 311
   },
   {
@@ -22148,7 +22148,7 @@
     "title": "11. DHCP Relay, shared-network и сложные топологии",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "92b5729fb96fb39be4f85c0a0b94c53510fc780a4b2533e9679cd3e7985d232c",
+    "sha256": "b332bb6752d85dce9422872c3f4cae4208c3a0d0886bad8a9bb1fb825650e94c",
     "lines": 401
   },
   {
@@ -22156,7 +22156,7 @@
     "title": "12. DHCP Failover и отказоустойчивость",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "261f0e30c3bf77fadeaf48738cfb1ca4b98f699ee6b53abc450d7c8ef9a06a81",
+    "sha256": "deda1690219302e4d174b1a4e2f0173ca023cc98292197f99e0d466ac0cc7653",
     "lines": 391
   },
   {
@@ -22172,7 +22172,7 @@
     "title": "14. Безопасность и контроль выдачи адресов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e270f85b64facd8576ac00ce388d930911c2ead2a03212875bc4b8d2bd399785",
+    "sha256": "3f285293265491ccc7a226d99e6bf2411bc4082d23e2db0833b0515c79a1be2b",
     "lines": 362
   },
   {
@@ -22180,7 +22180,7 @@
     "title": "15. Логирование, диагностика и Troubleshooting",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "987fb346cda6d3b55aa0d0e2e0119fa562559e50b57cb5d917c81d8433b0caf7",
+    "sha256": "a1ffdb1b4e0a3fd103810fadc5c550673b128a31819b2988f866c489316a3709",
     "lines": 468
   },
   {
@@ -22188,7 +22188,7 @@
     "title": "16. Полная конфигурация production DHCP-сервера",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "88e0e2dd771db905967dcba04d891d03b93c415bed150c08caaf33fff62eb3c7",
+    "sha256": "c5344c10201a454a0cb221016bb869de9d44f59fcb50858c8c3426f43369d85b",
     "lines": 500
   },
   {
@@ -24292,7 +24292,7 @@
     "title": "1. Назначение и архитектура домена",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9ad1d5f72f468c1d6503ec1adcb2203adda3048cec9f2980c98455b3b7d6db58",
+    "sha256": "2f57628e07533addf06dcb4311adfc2940d691512d7da0a686664b2bacd7074b",
     "lines": 324
   },
   {
@@ -24300,7 +24300,7 @@
     "title": "2. Active Directory — объекты, структура и службы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3bb8e7c79e0fde3b2b1f630802a137709bfea5f4b3339d7264a912ca78d5ef79",
+    "sha256": "ce399dbc0b26cdb95eee7631175a2a9d5b13e41b876e0074ed57f861ba599757",
     "lines": 671
   },
   {
@@ -24308,7 +24308,7 @@
     "title": "3. LDAP — каталоги, DN, атрибуты и запросы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "331f3338da50f6d78aa350e13d99d1bd37aa82ccd2da9302785844c4537aad99",
+    "sha256": "e410fa7eb93e7602451dd3329ba2d2001912162640a81152540ec678e83d2afb",
     "lines": 497
   },
   {
@@ -24316,7 +24316,7 @@
     "title": "4. Kerberos — архитектура и процесс аутентификации",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "788136fc5bc824d88ff211a356a7350769ae9cb19c77848558b2b19c3b7b77a6",
+    "sha256": "ceed4a94a91cff0a682d6e003aa5bba39dc93f32612a46de8746a53baba5e8c2",
     "lines": 661
   },
   {
@@ -24324,7 +24324,7 @@
     "title": "5. DNS, SRV-записи и обнаружение контроллеров",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3d5083167f1b6d7bc3fcbda9983b571a64f5e3606a43f1ce1d3125a41966d085",
+    "sha256": "d4f1da588f2bcb08b3616495f231207e5b67d5cfaa4cb7ac710d1b7e488bf3bb",
     "lines": 353
   },
   {
@@ -24332,7 +24332,7 @@
     "title": "6. Домены, леса, доверительные отношения и FSMO",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "92078a96a58c658258ad420bdd42c6f4243a0351a24a625532598407160a0500",
+    "sha256": "d1a75fc5e5d3bb10aca16af8c8010a7e2891efdfc31fc1ef7ced067c841dac8d",
     "lines": 882
   },
   {
@@ -24476,7 +24476,7 @@
     "title": "1. Архитектура и компоненты Samba AD DC",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f35b0c7adcd68922b178dc412ddfb4e6bfb41b4067c51acdf14d9628e00dead3",
+    "sha256": "2db89a25a702722f7330adf25b707479f2464964550b284c00afdef45a3c4fea",
     "lines": 354
   },
   {
@@ -24484,7 +24484,7 @@
     "title": "2. Установка и создание домена",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e75109e0f97d235d850272f29599ad1cb919e4f1ffbc2a6b296ab3ff372892d5",
+    "sha256": "603ec146aac935ce7a9b7675afc2dd21e4b3d8b7f35cdc3887767d5ce78b6380",
     "lines": 769
   },
   {
@@ -24492,7 +24492,7 @@
     "title": "3. Структура конфигурации и параметры Samba AD DC",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d1afb8647c08a5b6222f57d10416c51d0df3ee74accf582eb3bcf33c6a1392ff",
+    "sha256": "fd166301889ba6d0630769b558b65519bc58c16282812d3feaa0dcc087f0b90f",
     "lines": 672
   },
   {
@@ -24500,7 +24500,7 @@
     "title": "4. DNS и интеграция с Samba AD",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f66b8d514dc3026b9b230d02b683bb1633534f14fca3130c1b6ce9be34179ebe",
+    "sha256": "86b969bdda6dd57be45b1e34ddf17b1c2feab63ae3e15c8d6abae52adc6eebd6",
     "lines": 593
   },
   {
@@ -24508,7 +24508,7 @@
     "title": "5. BIND9 DLZ — архитектура, установка и настройка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "eca4a1ce919f588e702c16dbb821b1874d04ebe0c924a5c6db89c966b1bd4932",
+    "sha256": "90d4cefc5be9e103ab82babaec03230533426cf082c7916f1541aac4bd04d70a",
     "lines": 738
   },
   {
@@ -24516,7 +24516,7 @@
     "title": "6. Dynamic DNS и защищенные обновления GSS-TSIG",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1428a241db678a91fcf6f061ca05a91cc649da4340a2511e7dfe23344a4feead",
+    "sha256": "0605b4756a13c4ceeccf038ecde3a2971435ff5a91d198523a522e3e6ff29396",
     "lines": 1576
   },
   {
@@ -24524,7 +24524,7 @@
     "title": "7. Kerberos, KDC, билеты и keytab",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f3a0da4faa64a92596a5419a24f2f91f86344ae2f214aa547143aa92b560e955",
+    "sha256": "dd0fcd56bc4173b2a119337d1931aff801b3dc923dc68b21d26196336a459412",
     "lines": 736
   },
   {
@@ -24532,7 +24532,7 @@
     "title": "8. Сервисные учетные записи, SPN и делегирование полномочий",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6f5a4ee0eb718418c38df45b39bc6ea4739fe171f88aad8cea9be565b3af4c09",
+    "sha256": "93f88df9cec84d6ccd968ce9c7a05dad1c357ebf3de0756e6f2bc38f0420a38d",
     "lines": 1232
   },
   {
@@ -24540,7 +24540,7 @@
     "title": "9. LDAP-каталог, схема и управление объектами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b064ce17e3a499a16265292976fa60f6e629ff33d2958d23be9e4d43e22a4464",
+    "sha256": "1d389be2ebb5f6746ec7667d22f7799372762d5ce7f58b99698ae4fe419a0a3b",
     "lines": 942
   },
   {
@@ -24548,7 +24548,7 @@
     "title": "10. Пользователи, группы и организационные единицы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "7cc1589a55def934b15a0099062fe99cc0239c98e2ec4a46b81aa79bdec500c5",
+    "sha256": "cbd615b5f291873ee39f06c8f59437edbd4e57f6234735db4875d09cb1482241",
     "lines": 871
   },
   {
@@ -24556,7 +24556,7 @@
     "title": "11. Компьютерные учетные записи и присоединение к домену",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "26d10f68fd0f19bdd159dbd4b8c114141d9a283f9a13c4989a42f1e7c047b9bd",
+    "sha256": "8e776193f98076ec85bd8b971f148d9236a0fce1b0f5be7f0ed9ecf3d72dcd37",
     "lines": 789
   },
   {
@@ -24564,7 +24564,7 @@
     "title": "12. Group Policy и централизованное управление",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "39e2cb7b2d12b34ed564eff00d434a1f6f970f776f02824f4359c94344224aad",
+    "sha256": "efe874bf2739c0fde8c749b6e909e88573a98e630e965008d2870e5572d8d799",
     "lines": 739
   },
   {
@@ -24572,7 +24572,7 @@
     "title": "13. Репликация и дополнительные контроллеры домена",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ba71d55ad53b6f1083a03e9153f4f4b1fc834e7feff86f59f7e13edf8882454b",
+    "sha256": "391ff5f05506156dff88598dabcb981a4b6f7f459529c9599d744b9f26c3c06b",
     "lines": 1544
   },
   {
@@ -25396,7 +25396,7 @@
     "title": "1. Пирамида тестирования, V-Model и Shift Left",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6a002ec82bd08d54415d50aa6d7d4d36477c26236718ccd146418f179b11d8ef",
+    "sha256": "20275b2f77144185c44aed21b5453bd743561d0f5eb40e6c8ee600fb1c90ad90",
     "lines": 3
   },
   {
@@ -25420,7 +25420,7 @@
     "title": "1. Инструменты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6891492a57ca7595551a893047ca285233de62dc48431850969c6fd17be65f8d",
+    "sha256": "cdc9d14ba141c2d0b27828a80bde051662ead30dbd361002e34b0d355e2700ef",
     "lines": 4
   },
   {
@@ -25428,7 +25428,7 @@
     "title": "2. Концепции",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e14acfc76943f428ed9c3fd16a5d45b76fd1aaf9b1c24ca973ce408e3e2b0103",
+    "sha256": "7754ebfff35d3d42dfc4c2edfc48c33ef57ad3da676c5df7f33227398f4d4301",
     "lines": 4
   },
   {
@@ -25436,7 +25436,7 @@
     "title": "3. Контрактное тестирование",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f9fc2288746b8bba90a4a43d0cc32fea00e5d5c5923e4474c4e20d278f373b04",
+    "sha256": "e5211605cc833452927994feb59177a0d82b7e2ac90a8b058be4abebe6bf4c2c",
     "lines": 3
   },
   {
@@ -25444,7 +25444,7 @@
     "title": "1. Классические инструменты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "133cbe130518eab432352bbbf3b327429cb3e0ab74025b80e86678eb5a9679b9",
+    "sha256": "c74a3a463a30e9a50bf02bcc48b2de2fca7357d2f0a0108c2eefd8ff886a8330",
     "lines": 2
   },
   {
@@ -25452,7 +25452,7 @@
     "title": "2. Современные альтернативы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d2d092c81f4bc9ad2ca2dd6d28e79069017cffa1dd452cab143ebbadbd506660",
+    "sha256": "f8d1dbafa4ae7d84cdded2a125b902e21b9f6e20e2a8f91c8925754d119b56cf",
     "lines": 3
   },
   {
@@ -25460,7 +25460,7 @@
     "title": "3. BDD",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d8eb2b1357831f55dc7255b7cf8496f30ede76fc0f46fbf0138465fcd959f055",
+    "sha256": "30590d3cbec354f23314396079bf24b1620d0e91dfc9628d902a1b7ed59807be",
     "lines": 3
   },
   {
@@ -25572,7 +25572,7 @@
     "title": "2. Метрики",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b8fe6a4546eb31c980fc9935be602bd8ae06a94747373d651288c1a306c273c6",
+    "sha256": "0f7e77ff36cdf9d3d9791cb1f7989a9f1cb15ee90b3fba79b798187620e098cf",
     "lines": 1
   },
   {
@@ -25900,7 +25900,7 @@
     "title": "1. Что такое артефакты в DevOps",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1288459c086dfeea92c835f4b99c92e6a6b7b46c7fefd1e513e3d632e5b582c5",
+    "sha256": "89aaee4871f21c93df821a7aefd40aaeaf56006a553e0db30ce6f01ccf253bd8",
     "lines": 2
   },
   {
@@ -25940,7 +25940,7 @@
     "title": "1. Концепции хранения",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4bb21f7e5ce6962c3bf1728104cd7bf167d04827ee1e2ac50a6518a3409abe37",
+    "sha256": "8e52063dfd20467ccaf0b53981a219620c9e2db1fc231b082568bb74d88905d3",
     "lines": 2
   },
   {
@@ -26452,7 +26452,7 @@
     "title": "6. Best practices и архитектура",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "deb0e6ff844c0ea6bed8c20dcc6b25f2f12802eac89dd69d9bf4087f9bcb48a4",
+    "sha256": "e1d83426784cc7b0b565ed0aaedc10a25bdd5c0da94436dc2d53393fda8cb6fe",
     "lines": 6
   },
   {
@@ -26460,7 +26460,7 @@
     "title": "1. Концепции IAM",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ac21d1c7d4eccbe6613e820dcb4495e05dcce9af12ce42de4800ba43841ac233",
+    "sha256": "ac7f5029fe5a3ce562664f44859ef61197b2bf7abe8e28fa5946f834248742ae",
     "lines": 4
   },
   {
@@ -26652,7 +26652,7 @@
     "title": "1. Назначение и архитектура Infisical",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "88040f1b41b419627c77f55e111b2ae5029bd430d5191eb13ea1f9f7ad27a6d0",
+    "sha256": "c8dfa53ed1e67e12235e1304e8433948d7bcd0ea7227537234edb67107127c54",
     "lines": 425
   },
   {
@@ -26884,7 +26884,7 @@
     "title": "1. Архитектура и принципы работы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b887edd33590554e33a1181342eb19d9f45c83e986e1834b0f19c1f3c0d1d248",
+    "sha256": "baa4cdd2f602d4d77a7f843f3958723f0a831a12f054a04045b335974de15626",
     "lines": 1442
   },
   {
@@ -26892,7 +26892,7 @@
     "title": "2. Установка и настройка Vault на Linux",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "792c352fa1d305c8e038be63bb507a094556f3939275a32950932db419dd9efe",
+    "sha256": "d2d0db4f998c3a72fd22643ac743d61614de9b1be0dfa9a28195c75afae416f8",
     "lines": 1446
   },
   {
@@ -26900,7 +26900,7 @@
     "title": "3. Аутентификация, авторизация и управление секретами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4d6f9cf99f3fac932a7aeefeffcc3be6b55120e1e1f17aca08056a6e96d6277d",
+    "sha256": "56bbffe1cb862dbbce564af5b83d54e3e47089a48e4a979c5e5d4d3ce28c4c1a",
     "lines": 666
   },
   {
@@ -26996,7 +26996,7 @@
     "title": "0. Архитектура, Настройка и Цепочка Links",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "0de0a59eb0099d6794f4f783976c951dfc6e95ccdb23c3e3aa54e86475efa769",
+    "sha256": "4eb298692ad0e1f1d831efd1fd34576417bb020b95fbe69481c9542aa746d824",
     "lines": 9
   },
   {
@@ -27004,7 +27004,7 @@
     "title": "1. Основы (useQuery, Fetch Policies и Обработка состояний)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "ead85a8fcfecd6319ff0ce465be2453fae4549dc35c6c9376a35eb3bfd20a715",
+    "sha256": "5294557bda8bc6ab53ebfb434a03b0db65dfe2b623a31a8440c366624aaeb37a",
     "lines": 10
   },
   {
@@ -27012,7 +27012,7 @@
     "title": "2. Мутации (useMutation, Оптимистичный UI и Refetch)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "bda37a8cf54ab180091bd0e5c1a65efdda637bad384352ee69ad35ea47954453",
+    "sha256": "4b38d545365a96f96f1060cc165d1c506f36550a151a2edb8a2ff7401371b8a8",
     "lines": 7
   },
   {
@@ -27020,7 +27020,7 @@
     "title": "3. Магия Кэша (Нормализация, cache.modify и Фрагменты)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "1f2175742e8d00f1c5b8d21a3312e15c785d3f683cd69c4d74055c934b4e47b2",
+    "sha256": "e3e0809b474b82905d0954f20e84a02bc349bc53f30237159364e181ee607bbb",
     "lines": 6
   },
   {
@@ -27028,7 +27028,7 @@
     "title": "4. Продвинутые паттерны (Пагинация (Offset vs Cursor))",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "b80c97dcd8c7bdaaf62837547876985831f16a23a7379437a745b6e1a21bcd77",
+    "sha256": "5e08336ce74bb125088b345e58282d3bfe992b3b7cc7ccf8e8df37bdf809d2ae",
     "lines": 6
   },
   {
@@ -27036,7 +27036,7 @@
     "title": "5. Локальное состояние (Reactive Variables и @client)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "a46dbdd85679a771d491d1b96a6d948db45f9f33beecc315f1b19f5b38cc94dc",
+    "sha256": "6227ed2cfbffbd275657edb2002d61bcbac52a57962de9645ff4d6733a6f0df1",
     "lines": 5
   },
   {
@@ -27044,7 +27044,7 @@
     "title": "6. Производительность, SSR и Гидратация (Next.js)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "bd23186ca34314368e2aedceb2099f3aa55a24557a7ed22eab47675104af61df",
+    "sha256": "4fe042c65224861844c45230c51aa4c716007ec4d39c9c700c92832a45608ca4",
     "lines": 5
   },
   {
@@ -27052,7 +27052,7 @@
     "title": "7. Экосистема (GraphQL Code Generator и DevTools)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "261afd83b9607d48b080d926d0dea75b900ff4d527c631e09603585857649e7b",
+    "sha256": "595696737398de58d920a4b5366726699be32ea1ed868710424c5079461993b6",
     "lines": 7
   },
   {
@@ -27060,7 +27060,7 @@
     "title": "1. Основы работы с SVG графикой",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "aa15ad0644b49d7dd39a3a4697a95a1b106ab0f30c5de91d491ef609e10fd55c",
+    "sha256": "d76e86a7ab5da48b187efbcf9396830d218637781cd3290706e10daeacb136dc",
     "lines": 142
   },
   {
@@ -27068,7 +27068,7 @@
     "title": "2. Выборка элементов",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "9fd18d5fe4da84d0d271e7b5061d3017ec6be7545edc9c9eeae15e7edf16f468",
+    "sha256": "d1c325561ab063b26345fada99517f33f97acb1459478378fd7b8e80cfa1240c",
     "lines": 56
   },
   {
@@ -27076,7 +27076,7 @@
     "title": "3. Привязка данных",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "4f7e668ccbb2bc21070a8274af2dbe07d877e93ded6793d4243d24501a139e1b",
+    "sha256": "522aba43aa8272a49e37c554c9c105522c88416244a4dfb53e13a18633e62372",
     "lines": 17
   },
   {
@@ -27084,7 +27084,7 @@
     "title": "4. Рисование с использованием SVG-элементов",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c7145ee4b1dddbeb745c56f89b08fbcd60842b277e1c7712b1d317d233a61063",
+    "sha256": "191070ff4226991833c4a9a277f5bd4442095402fe0165ca1be0b0ea55a889bd",
     "lines": 197
   },
   {
@@ -27092,7 +27092,7 @@
     "title": "5. Функции для работы с данными",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "9bbbefb96cd203af563a7e45fc74b9a7693fd412a7bbce75c972d40093374a47",
+    "sha256": "9a6a5f85be2f22e03bff6c18f62b0672fe494f8ba8290f05bf5afa844a448107",
     "lines": 96
   },
   {
@@ -27100,7 +27100,7 @@
     "title": "6. Масштабирование",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "d05d9936bc5184aa74eac6ef5f987e80facd9fa4ce4811378a8f09eca204d8ea",
+    "sha256": "745e44d2d591367f179c11180b48b8a1ce43bec431c11f55d123a450222bb8fa",
     "lines": 287
   },
   {
@@ -27108,7 +27108,7 @@
     "title": "7. Переходы (transitions)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "e346e82dc27b65b08c6e1c277da469b49f907df9fdf373a9d2f160022b83614c",
+    "sha256": "c504eacd4eb2e0358433cec02f52adf2bdcbcffe8fe2f9d1bdbb66e5cd172820",
     "lines": 28
   },
   {
@@ -27116,7 +27116,7 @@
     "title": "9. Координатные оси",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "0724d20b351910f7d9619cd0cf61a36f878dfb7bc2fb9baa88ba81b825ce5c75",
+    "sha256": "b26e6ab2be40b9eee8fe3e5d80c45bd383e3aa4c0f3498cd6834268f1ed3efc2",
     "lines": 79
   },
   {
@@ -27132,7 +27132,7 @@
     "title": "0. Введение и базовые концепции",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "34b4b9e8ca58e6f34c2bce0cc5c6148c6b110bfa9520b3d049a71ae6c74867ea",
+    "sha256": "b148ea0eeba5154f439c7a6e6a27adc92262ffd5b07628b991769d59eaeafe53",
     "lines": 5
   },
   {
@@ -27140,7 +27140,7 @@
     "title": "1. Tween (to, from, fromTo)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "21b21714ad9671c1cb0da5d24f10be0050ff26633a0f19dc542dd9d603f0936f",
+    "sha256": "46d0d068fe6a6fdd5dd83b00177d5fe54bc7cee89d5f69ece142b206bcabb1d4",
     "lines": 5
   },
   {
@@ -27148,7 +27148,7 @@
     "title": "2. Timeline и позиционирование",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "4692aae5d35ac6fd94861ec01b7a9653cdb2e9a6d0646d910383474f95bd3ae1",
+    "sha256": "cd519ae6e54898d28c33573eebe63b0f3d394e4f2608a1332421b87c688cc11c",
     "lines": 6
   },
   {
@@ -27156,7 +27156,7 @@
     "title": "3. Stagger и продвинутые easing-функции",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "d38a553c7522a72bb690464dfabf7d8997d7571ef3bf4124f18cd46261855ce8",
+    "sha256": "81fd84332595c27b10b813783cddc69164922f78394d1ea1d57500729aa90367",
     "lines": 5
   },
   {
@@ -27164,7 +27164,7 @@
     "title": "1. Основы ScrollTrigger (start, end, scrub, pin)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "42bfc4bd3830d45ec7ec71427c2a3dd64a1a0eca91596f46ea2412ac6b4eed6a",
+    "sha256": "a694fd8c5527d49a0410fef290d27be9fd6881843023f8b5133a9400d85c8126",
     "lines": 5
   },
   {
@@ -27172,7 +27172,7 @@
     "title": "2. Паттерны (Parallax, Reveal, Horizontal Scroll)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "19133e72ee83f73286b797a974dc146ce9a2dab2abba3da8ef0a15df473042bc",
+    "sha256": "fedb58dfa3e6c0942ccb056b788fd86a9b853b1d7c9b03262401a734f8a6dbc2",
     "lines": 6
   },
   {
@@ -27180,7 +27180,7 @@
     "title": "3. Отладка и очистка (Markers, kill, revert)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "7cfb5b519e263959080481e5d62c3a74f59aeae1feae1ea3bcf8205bc5730449",
+    "sha256": "942df2d6cf219980f133b2b787d26c972042798c85902a1aeda50e93b4f977a9",
     "lines": 5
   },
   {
@@ -27188,7 +27188,7 @@
     "title": "1. Flip Plugin (Анимация изменений состояния)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "9b9c8a41141221dd872188229ff18aafbbf489a48c340cadf4aeda8e138d1a1a",
+    "sha256": "c61ebfeb852a43b9e050c059bc339dac14d3391949683edd0f2d06b025968836",
     "lines": 5
   },
   {
@@ -27196,7 +27196,7 @@
     "title": "2. Observer (Унифицированные события ввода)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "915c5facc8423394c26551c89776cfecad579491386f886912fd7db229f33a65",
+    "sha256": "da2e8319708efae8cfb12a72ee9608e59760a0259c8d933805a0781a918661c9",
     "lines": 4
   },
   {
@@ -27204,7 +27204,7 @@
     "title": "3. MorphSVG и DrawSVG (Club GSAP)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "ee51c0eb61d89077965d33bc47b8c1bddb85767eeb77d5dba22c3daf307963ea",
+    "sha256": "8ab3542079a98747ede4ad56a20c7ff903f41edd53e8a7c74b5014ee4d8e8bfd",
     "lines": 6
   },
   {
@@ -27228,7 +27228,7 @@
     "title": "1. GSAP + React (useGSAP, gsap.context)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "ee51c0eb61d89077965d33bc47b8c1bddb85767eeb77d5dba22c3daf307963ea",
+    "sha256": "8ab3542079a98747ede4ad56a20c7ff903f41edd53e8a7c74b5014ee4d8e8bfd",
     "lines": 6
   },
   {
@@ -27236,7 +27236,7 @@
     "title": "2. GSAP + Vue (Composition API)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "318483ea508aa7d345ae083686c646ea070b8a94ec0cd723ad0bda224988d115",
+    "sha256": "cdfa31441beeddc6604e0d388e8ee96bd75d6cadd813de117d04b562a11271de",
     "lines": 5
   },
   {
@@ -27244,7 +27244,7 @@
     "title": "3. Особенности SSR (Next.js, Nuxt) и гидратации",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "241753d6759ed8189b3ca72850007896bb645470e2afe247977ce274ca8ea2f6",
+    "sha256": "2044da138605b2bef29ca8d78323aed4e394633ec4770fa9b0f9bad95664c084",
     "lines": 5
   },
   {
@@ -27252,7 +27252,7 @@
     "title": "1. Оптимизация рендеринга (Transforms, will-change)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "60982d25ea93150406b74304c9eac6474abbb2dcc8c6d518dabc602f9a38ea17",
+    "sha256": "c3c40315f3dcb87f3fb76a29f2cd4b58dff4ac26ee0ebf22f1ed721152718bb9",
     "lines": 6
   },
   {
@@ -27260,7 +27260,7 @@
     "title": "2. Доступность (prefers-reduced-motion, gsap.matchMedia)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "7052c0a74ca6e59f2a8eec4042a6195a7ebf29dd30105c79246f37057d9d1653",
+    "sha256": "b5edefbdb0b9cc99907284277ae47b37a2fcbbce6eb40a47a9801d1ca56e4478",
     "lines": 5
   },
   {
@@ -27268,7 +27268,7 @@
     "title": "0. Архитектура App Router (RSC, Границы и Жизненный цикл)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "49875a9817712eac86d5a09707094c40785dfb6c69c6507435698419fead717a",
+    "sha256": "df1c7fcce744088ca726e1d1315ae8d2d5a48e1bd1713be7773cdba31987ad5f",
     "lines": 6
   },
   {
@@ -27276,7 +27276,7 @@
     "title": "1. Продвинутая маршрутизация и UI-паттерны",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "dcb64f25b6f227c2ccb841fcaf6eb8af44d0c65a33534e021574bfe507c3fe46",
+    "sha256": "6499684ce7698c12feda2e9c2e9468d38f90d1a6bca6462a8c081b3228dd85ad",
     "lines": 6
   },
   {
@@ -27284,7 +27284,7 @@
     "title": "2. Стратегии кэширования и Работа с данными",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "8daf8b9fdcb3db97199a1624692585d24a5371590671a308dd998ccbf3d19f1e",
+    "sha256": "eae8f401b17f11c1908addaf0fcd2c39108597a0a8e69b8a924907978ae511cb",
     "lines": 10
   },
   {
@@ -27292,7 +27292,7 @@
     "title": "3. Fullstack (Server Actions и Мутации данных)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "46b2028cc6f640f3ee22bb17622265093aeab74bf77b0e30bb90b671f43c2734",
+    "sha256": "6141f781868399b39e468b9f5a53396d15b348dd4b87fe43fec5126004b49280",
     "lines": 8
   },
   {
@@ -27300,7 +27300,7 @@
     "title": "4. Интеграция с БД (Supabase, Drizzle ORM и Паттерны подключений)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "87355d76cb9bdab3e6ce60ce3fb7b6d67548cc5c6d5c30efb9c4345cc0e37950",
+    "sha256": "5e3e86853d6b7620d91633f41099cedff701d1dcdd147dab27d97ab0fc47a82e",
     "lines": 8
   },
   {
@@ -27308,7 +27308,7 @@
     "title": "5. Аутентификация и Безопасность",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f8e50d4bce83256b6d06a7d7bc0821749302b8cb496e841620cf384b61b1080d",
+    "sha256": "91c8cfea2c892e53b5f82a243eb413f3521ee672236f404ae3dd6b326b47b872",
     "lines": 8
   },
   {
@@ -27316,7 +27316,7 @@
     "title": "6. Оптимизация производительности",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "1ffbde130a9320d4c676d9ac2e71495b926ddc994cc227d73ca111bd35dec960",
+    "sha256": "ee0656892b4b302844a8dafa5bc3e4b405c4a6628067f55ca10439e69c2e84c6",
     "lines": 7
   },
   {
@@ -27324,7 +27324,7 @@
     "title": "7. Архитектурные паттерны и Структура проекта",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "00402b3ee08a47418ba1a7e80a8405d3c6498964fc8d3355aaeb9cd138f1bd80",
+    "sha256": "b60c6be692dc8375acf1e869cffa7b148f4a7455a9517d6b0289682e2fa91ef0",
     "lines": 5
   },
   {
@@ -27332,7 +27332,7 @@
     "title": "8. Тестирование, Мониторинг и Деплой",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "bae8aa9aa794001606e6867a8cb182b8f693133b65a884d094ad0852e63b6c11",
+    "sha256": "5ea0fb9892aba9d38adf7717bc54bc39a06748de4afe5bbfcf593d14564965b9",
     "lines": 7
   },
   {
@@ -27340,7 +27340,7 @@
     "title": "0. Введение и архитектура OpenLayers",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "d3045453892d22a51f76502bbc89d4d354fb68894156af5d0c66c6436b10f7e4",
+    "sha256": "cee68c46bbf6562a030487dbf182063b1960d585306927558b229e34e79f8c95",
     "lines": 6
   },
   {
@@ -27348,7 +27348,7 @@
     "title": "1. Слои и Источники данных (Layers & Sources)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "04e3b7f987e5cb9b19819646e1bd161f6911e8c8151ad66dbcfde389c5c170d2",
+    "sha256": "81580a3e9c6db53855bd3b81a32b8417e98f7d7a1904791a1da86b721b91631b",
     "lines": 6
   },
   {
@@ -27356,7 +27356,7 @@
     "title": "2. Проекции и Система координат",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f7d67d0a82d26585da0e88741ee98d530f658baf44fc0f80cdbba43c61e36de8",
+    "sha256": "8b5c096c768addb084eba61b0f8eb0b65dc91e89d3b84be09b694cf5e65e1a77",
     "lines": 6
   },
   {
@@ -27364,7 +27364,7 @@
     "title": "3. Стилизация и Визуализация",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "96f303e04e2c8ddeed5dbf2520979ba853cf81c3f36e80a3e0865ebae1e398a4",
+    "sha256": "ea54b7d11515c8cef103aa520e90f356f1e6ce9757f84cdfbe9b38249ed04689",
     "lines": 6
   },
   {
@@ -27372,7 +27372,7 @@
     "title": "4. Взаимодействие и Управление (Interactions & Controls)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "12ea2109a1b2ddabd92eb4e3a093239df349b30b94a477820a28ae0b609c3f9b",
+    "sha256": "838d5b2bb01ba486a0db5882508efde78838f6fe03574e5b4bcf5edcdfa670ca",
     "lines": 6
   },
   {
@@ -27380,7 +27380,7 @@
     "title": "5. Работа с векторными данными и Геометрией",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "fe60d3b348fbee4a2281bce5a2d714073a6fc347927c22493c3d0cad8735e0b0",
+    "sha256": "b55554d8c40c3cf3c7917396a97fa82a23ba35cd2402b3a826a12ad985b673c1",
     "lines": 6
   },
   {
@@ -27388,7 +27388,7 @@
     "title": "6. Продвинутые техники",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c1fd43e4b507594f9d0a39a8d6d9c4bbade4af2f030f2ed598ff980862733d8d",
+    "sha256": "7e2f5a50ab32ec8083948c342cdde3c21881dedc6e26900349e833f48fdca446",
     "lines": 6
   },
   {
@@ -27396,7 +27396,7 @@
     "title": "7. Интеграция с фреймворками",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "1c96bcff02e9955b3357a92f5964dfabb99af6a28ce5d9e4bb7d1d6ce80d757b",
+    "sha256": "f1aa0338ac7fa46f6a06787fc8bfb86157ccc9fc0a071913f222dc0198d85a88",
     "lines": 6
   },
   {
@@ -27404,7 +27404,7 @@
     "title": "8. Производительность и Оптимизация",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f9b4726235a412c6f18114166bd24f45b94d7590708c18d9f59c480835aa4697",
+    "sha256": "8a32ec13572cf1a9b9cb79d9d7b6417b8aca7ba4fbff5a4fe80891ea2bc895d5",
     "lines": 8
   },
   {
@@ -27412,7 +27412,7 @@
     "title": "0. Архитектура Payload 3.x и Next.js интеграция",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "00d079d4b1b88e49e26f39e06f300d509d641d6a80209bca08767b60b1c08f65",
+    "sha256": "66364def1f371e4c220efba4f223ac2663882af5ce93391714289863af4817d5",
     "lines": 6
   },
   {
@@ -27420,7 +27420,7 @@
     "title": "1. Проектирование данных (Коллекции, Глобалы и Поля)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "af5a3ff2e04f7f548f5fd6de12ba198eeff824abb035f7d227f6c6ac00b8d4e0",
+    "sha256": "ec62e0d512da90a6b692b77d058bf9b4133d93497d47cf46d86ed705cb347e66",
     "lines": 6
   },
   {
@@ -27428,7 +27428,7 @@
     "title": "2. Продвинутые типы данных (Blocks, Uploads и Relationships)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "6532d766855ea3316c45062cb23a975a0fdbba353dbe734aa2f694710c9811e7",
+    "sha256": "790c881939c08fa7e98582eca017be21855978e4f36353fc7941c3c623b36d4a",
     "lines": 6
   },
   {
@@ -27436,7 +27436,7 @@
     "title": "3. Local API (Работа с данными напрямую из Next.js)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "75b76d5a726618b8925094b7d348d6ab5ec945779004bcd368641dd7ad433302",
+    "sha256": "810f9ce3b32cde89c7934480d882ba9ff20f81904e3347ca5874919acf424e60",
     "lines": 6
   },
   {
@@ -27444,7 +27444,7 @@
     "title": "4. Бизнес-логика (Хуки и Access Control)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c24740835ad05e30e9e9d0b294d267fa0df3a3b102e6dd71e92bf931599e36d8",
+    "sha256": "826514abc7a5681478689b0cffd66909c534ffed4e30d028cfc232f668d95d93",
     "lines": 9
   },
   {
@@ -27452,7 +27452,7 @@
     "title": "5. Кастомизация Админ-панели (Admin UI)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "33428e375eb2265f6238c8c5dba23c84493e4b0287fa72282190ea7531344d36",
+    "sha256": "4ced79feb8d160b812d8e559608490c35a6304c7aa24993f738b1e8c02590344",
     "lines": 6
   },
   {
@@ -27460,7 +27460,7 @@
     "title": "6. Интеграция с фронтендом (Кеширование, Webhooks и Revalidation)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "add024cd40b372ffb6706919991347bd2f8481673cd4eead9665b09e368a5218",
+    "sha256": "c4feaefb62178bdff28c8486db045ce03ffdc6db3e15128381d34b5de68437e7",
     "lines": 6
   },
   {
@@ -27468,7 +27468,7 @@
     "title": "7. Миграции, Деплой и Работа с БД",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "9f2c8025153ff3d6c020122dfbf8ae69f598b7ac40f6a6624ab3da9fc5364388",
+    "sha256": "ba73097eb6b19b1a3067c7f5065f77005d21cd01b56e010517ddbc48341efc8d",
     "lines": 6
   },
   {
@@ -27476,7 +27476,7 @@
     "title": "0. Архитектура Pixi.js v8 (WebGL, WebGPU и Application)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "ba51745376df59f94363c2aa83ebb8af8fc679dbcbaa4d944ccb7c6b6e8033cf",
+    "sha256": "62bb0490d038e815ac1296ae69732cf1db6f7baa38a2b4d07b63f84c00951430",
     "lines": 6
   },
   {
@@ -27484,7 +27484,7 @@
     "title": "1. Дисплей-лист (Контейнеры, Спрайты и Трансформации)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "b7d987cf1ca2a04245c9edd5335ff19faba88333b8a9afbeb73796a53a01c8fd",
+    "sha256": "6499699eae4bc783335cabb24fc664a94c434ce9004709c05db397100eaf650f",
     "lines": 7
   },
   {
@@ -27492,7 +27492,7 @@
     "title": "2. Работа с Ассетами (Assets API) и Управление Памятью",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "4d87158aae9e2702720e3e61c951c8afa68c6f116e72e31e62c11a0b8d34e4ea",
+    "sha256": "1fd79bb2eacdbc6546eccd881e57196c1dbae9d6d207ee968028b735da81ea3a",
     "lines": 6
   },
   {
@@ -27500,7 +27500,7 @@
     "title": "3. Отрисовка (Graphics, Текст и Маски)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "3eab581361930a224fa0a77d653c5f6b935dbe89cc25479b04d92efc8d0ed656",
+    "sha256": "0eef19cb2c13ff5154586cdcb0ae40b7a6a562535ef552abb1250a1a8dd32719",
     "lines": 10
   },
   {
@@ -27508,7 +27508,7 @@
     "title": "4. Интерактивность и Система Событий (Event System)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "1c947f3673912d909b6d598419c92a88195266c52afa87465c9ed0f34e162c23",
+    "sha256": "35d9292a829ecdaf72e27ca5d8d8b7280332f51f94dbd2f4e8ebca788f4ba1b8",
     "lines": 6
   },
   {
@@ -27516,7 +27516,7 @@
     "title": "5. Продвинутая визуализация (Фильтры и Частицы)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "2138bae1586096e268ac9b7ee0aea21d6ef96c7bd8cf4f5cb9698bdbecbbfa74",
+    "sha256": "857904988c6793b4218f103df51eaa08f9a3df009f65b5ad55a36e47e6ce2b9c",
     "lines": 6
   },
   {
@@ -27524,7 +27524,7 @@
     "title": "6. Производительность и Оптимизация",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "195f2b435c47a24f8faea5e645732ae9989d0c3d6e1fbe3960ab11838218f2f5",
+    "sha256": "75cebfb8fd703ba501ad4641184e0bddadf4c58c1c23d555f541f747df298586",
     "lines": 6
   },
   {
@@ -27532,7 +27532,7 @@
     "title": "7. Интеграция с Фреймворками (React, Vue) и Адаптивность",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "72807429e84fd9c2e7eb34b88e41af8bca948c94d6042a6b206ab64b04d60171",
+    "sha256": "ada72cfffb1c999eda96d3e0ffa9056e4495365a097a4cd374a2aac205dcc28e",
     "lines": 6
   },
   {
@@ -27540,7 +27540,7 @@
     "title": "8. Отладка, Профилирование и Инструменты",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "ced1a773da4127ce5b1b50ee2bee667d8bca599ba4507f2fce71ad5a852d3e4a",
+    "sha256": "bafaffa88b207072714bd9da6154edb55372abbb2c96aea5b1fec64ef8ae82c7",
     "lines": 6
   },
   {
@@ -27548,7 +27548,7 @@
     "title": "0. Архитектура, Экосистема и New Architecture",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "53a07c946281fd50c060e676ea0293beba3f6184068ecfc9fcc859848213adfd",
+    "sha256": "0bda36bacbd29da98f847966eb56e5034bd130fd6abac1e646e0edca53c01c46",
     "lines": 6
   },
   {
@@ -27556,7 +27556,7 @@
     "title": "1. Основы UI (Компоненты и Платформенные API)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "45de01c032054adaaebecd8791c74e79bc31d7b2398c38fa53e2f9c8b9c87f3a",
+    "sha256": "c1dc4bbe50727a706d1a4ef97f6e0412f5358761daca2ca886833afd69633421",
     "lines": 6
   },
   {
@@ -27564,7 +27564,7 @@
     "title": "2. Стилизация, Адаптивность и Темы",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "4a08b1cef0a99d44111acbcb5b5e2dc37b0f769589979eb6924828288a4777d1",
+    "sha256": "e9fc54759a938ba31f1eaeed54c3f768cc3d06b818cdeac596d186dd0a57f737",
     "lines": 7
   },
   {
@@ -27572,7 +27572,7 @@
     "title": "3. Навигация (React Navigation)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "9888b21efc26f6e39c99c1da77bb095c8f1e9867e7b2a0e952126ef26b5aca17",
+    "sha256": "41debecb3713bc17404ed6ef71cdfad767d4f9e25ee25cbb3d242620f57f508c",
     "lines": 7
   },
   {
@@ -27580,7 +27580,7 @@
     "title": "4. Управление состоянием и Локальное хранилище",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "380b70693e50f1db6fd720940b7dbd07e4ed5cabe3503081b8d785a1d194bb2c",
+    "sha256": "17293a91d2db1c761d91c625321809a5fcda274a15e0c2a939534f34e770a93d",
     "lines": 6
   },
   {
@@ -27588,7 +27588,7 @@
     "title": "5. Работа с устройством (Камера, Геолокация, Push)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "98370e3cf2e25ddbb130e54101a9235430b3224be7271441fb39a4f8040b333d",
+    "sha256": "134a1b2980ebd87359c4b5595383fafc3013b809bda80a8bb2349bda5c2491bc",
     "lines": 6
   },
   {
@@ -27596,7 +27596,7 @@
     "title": "6. Производительность и Оптимизация",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "ea3f8b386e89a52c9a3d0ca87337f639f3cc83df9fe5b847cbe994c51672133c",
+    "sha256": "84f0898ae2553fb1ac351d685c9c3fe65e02209d8383116825c3e68cf05b9e90",
     "lines": 7
   },
   {
@@ -27604,7 +27604,7 @@
     "title": "7. Анимации и Жесты (Reanimated, Gesture Handler)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "3884412237df62ee265d1cae88b48566274e5115dccd198f8105439cfcadff78",
+    "sha256": "46171951d1b548e9ba0487d3bd3f440c082e9293a867ac14de76ffa1bd4cc803",
     "lines": 7
   },
   {
@@ -27612,7 +27612,7 @@
     "title": "8. Нативные модули и Мосты",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c69a7d43d0d93ed4225dff6b9d2fffc12cdaad9cb89661d129ac45e3f16281a9",
+    "sha256": "2cc383a0cce82c04657cc813650b7ee6a6e9e07a7f3bee6c718ed827bfb33181",
     "lines": 6
   },
   {
@@ -27620,7 +27620,7 @@
     "title": "9. Отладка и Тестирование",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "e4f0396f56f1322f7b90c4048cddcfca697a0681c57609569cc1078657dff116",
+    "sha256": "08c9245fcc4a3213f3ffb132fcb6e4547c64ca214e83af8c849557384ff33e43",
     "lines": 6
   },
   {
@@ -27628,7 +27628,7 @@
     "title": "10. Сборка, CI-CD и Публикация",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "212e91ea6ad69fa448965539c44e49861406c21fe31c98b6104afeaf8dc45860",
+    "sha256": "288ee418d53b02280cbb9a431de670f2d264ae2d8fe3ac4dc6edfab23312b8b6",
     "lines": 6
   },
   {
@@ -27636,7 +27636,7 @@
     "title": "1. Что такое render (ключевое различие)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "d10e13b8763e4049f9724386391082aa3d57f5ae317df6090097b9320c93d660",
+    "sha256": "02b1869876880677dc4eaa2051cf2076c44f7d83003a056cfd0e50c4a6e57d9a",
     "lines": 13
   },
   {
@@ -27644,7 +27644,7 @@
     "title": "2. Три фазы жизненного цикла",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "4cff40628777ba0a8fde74312e62e61793d68a0a08d7e7303a5e44b35f9972b0",
+    "sha256": "07437a927e08c4a42b4b57c87aebd52483aa3a4ed9f04a22cfbc1a443bdd4e00",
     "lines": 9
   },
   {
@@ -27652,7 +27652,7 @@
     "title": "3. Замыкание состояния",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "d47c844a156cc68aafa253e676e9cf92a49dabc0c5084fcc2b4a0b394f3209cb",
+    "sha256": "790c54993c43f3672760c3bf24fc3650c7fcf4aade74b869616e1257a192fdf6",
     "lines": 22
   },
   {
@@ -27660,7 +27660,7 @@
     "title": "1. Virtual DOM — объект, не DOM",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "7a4ad121265afcd173dca0cbea8e817f6b13c3c5dd84a5e44ef02950412270ae",
+    "sha256": "2f6077ede1dbf117b75dca969966359192f77bc01a18ced1df2f9d9ef6880808",
     "lines": 9
   },
   {
@@ -27668,7 +27668,7 @@
     "title": "2. Эвристический алгоритм O(n) вместо O(n³)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "15e66c1e66b21a9a0ccc12bc27a9fe3b5e81fabe82f40f14f1b68b63c3e4bbb8",
+    "sha256": "ee1e5c2b10d96acfe76a4c9a8c07eb6beac9da862b63b058187306b5036f4928",
     "lines": 16
   },
   {
@@ -27676,7 +27676,7 @@
     "title": "3. Ключи (keys)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "5db6c3a6ddc0cafd28d473d34cf7ad1e9b71963e921f956cf23126fcbf22f9e1",
+    "sha256": "6921fb9f01b2685818c088667a591899e63d89e0076b950ba2e389f333bd168b",
     "lines": 9
   },
   {
@@ -27684,7 +27684,7 @@
     "title": "1. Как работает подписка",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "cd5fe418e2ee858a9f6f8a7a8468a96ecd0a5aa2c7abc649aae57058641785c1",
+    "sha256": "361d5ff82a77712354d6000d9d635da643e73d9b6589095f5f84c2d595ed8978",
     "lines": 8
   },
   {
@@ -27692,7 +27692,7 @@
     "title": "2. Почему children не перерендеривается",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "bff655b1a90630e1244fc71b0781dd6cd68780f9977898180fbc91cb93dd9ade",
+    "sha256": "4e07202f9a076d05005976ea97c39628fd8d71488dd30940c62ca11ffb3b4208",
     "lines": 11
   },
   {
@@ -27700,7 +27700,7 @@
     "title": "3. Провайдер с состоянием",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c38a718d1325b7c00f798d07bdf28135ad79b5325b8dc44027087892795257c0",
+    "sha256": "50e15ea4c5de728a2fa2cb765130d3156404688ad92e866f4df4cd523e95417e",
     "lines": 6
   },
   {
@@ -27708,7 +27708,7 @@
     "title": "1. useState — массив состояний",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "af523c9abd19d894e5bdc340fee90c1458b5edfc96266143e0a72c5c2734212b",
+    "sha256": "8eaaaf020e428a074d1998326487bd8de8dc1356c61741331b3ffa57317dfae2",
     "lines": 9
   },
   {
@@ -27716,7 +27716,7 @@
     "title": "2. Почему setState не меняет значение сразу",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "47a19fd628cbd4461c9df3a9c1de2a4199d340efdf14b1b1c4572d56c6c5f561",
+    "sha256": "c1a69f724ce4ce328806a3ea6d4fa4b303b38674970e67c2d480358129701f5d",
     "lines": 6
   },
   {
@@ -27724,7 +27724,7 @@
     "title": "3. useRef — объект без перерендера",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "5ca41d809c4ce85c175d106a1a29c83b24206efc61b2d2b70d3bdf8571276dfc",
+    "sha256": "3799a4ac13afae314ca38cd10730112d7896762f01906f9129e46b6d97c44100",
     "lines": 11
   },
   {
@@ -27732,7 +27732,7 @@
     "title": "4. useImperativeHandle — специальная фаза рефов",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f7d08dfcf1d0b2149151128e20f222e570ff49de3ca788c37db2aedf2dab4649",
+    "sha256": "e8606f3448cb9cd167fcf3cd78dbad51099d743c9d4057181886d72a18d18e12",
     "lines": 8
   },
   {
@@ -27740,7 +27740,7 @@
     "title": "5. useTransition — прерываемая работа",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "84a776fe22ca03304628bf2c136c37357ecf85da572ecb933edcb25d292c4680",
+    "sha256": "0bcbdbd5289fe6487c4d53031c5d0ae0ef803009570e9cc7b3015a944ab59d95",
     "lines": 5
   },
   {
@@ -27748,7 +27748,7 @@
     "title": "6. useDeferredValue — отложенное значение",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "e414389a9863646a0bd55468eeb9277b9f1e4a914207e4ab62edfa7aa62db3dc",
+    "sha256": "e8e6b2c454f48482cfe298a0bf1d53950bcad7d47f6fca5c21e5c1a2084559e5",
     "lines": 2
   },
   {
@@ -27756,7 +27756,7 @@
     "title": "7. useSyncExternalStore — защита от tearing",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "dc2597bb5a27c57cb203f86a9044f7985a6600096d4a8c6921d79985c6b42a84",
+    "sha256": "9f8714a4cfde9562890877714615a131cd2b48f407d49a0a0db9d02ef58af861",
     "lines": 2
   },
   {
@@ -27764,7 +27764,7 @@
     "title": "1. React.memo — поверхностное сравнение пропсов",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "25245d4c7ddf3d58f19302d9994b7e5c32a89f62a52f49cc2b3df0524de5e738",
+    "sha256": "8481f504f70191f03aa9c04778104f6161409cb016e79297ba121c0357684167",
     "lines": 7
   },
   {
@@ -27772,7 +27772,7 @@
     "title": "2. useMemo vs useCallback",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "74134a8c116c4b1f71f42083ddea9b0d9b11afb582f18e57d844997077cacef2",
+    "sha256": "89717b32938c10158d57d2863a103faf0dab52e4b8afce82edc5c3131b947818",
     "lines": 23
   },
   {
@@ -27780,7 +27780,7 @@
     "title": "1. use() — разворачивание промисов и контекстов",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "9f9b4d29d0bf8165d86fd58f24ac109b1a297bcf871aeea81a2ee724da4b03a7",
+    "sha256": "8e2b7c086f56c588e9be6ef5028af9feac588b4b1689e963019fd9904566e827",
     "lines": 8
   },
   {
@@ -27788,7 +27788,7 @@
     "title": "2. useOptimistic — optimistic UI",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "6839ec3f4bc9e65fdd0e3002ea961b7594878e2ae7b5e353b89fe4c849c5b6f0",
+    "sha256": "47bb7cb859b6986a96d88ffc5feea7f72839059def05a6531acea7b3ff898bb2",
     "lines": 5
   },
   {
@@ -27796,7 +27796,7 @@
     "title": "3. useActionState + useFormStatus",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "848bd21951c505b95b3a9a01bb23945426566dc833b4621d2e1d0887300d8791",
+    "sha256": "1ea474a3b7ce0f1901c11b8d69059c25c4b1d460431c367cb3cdd86e4e8fb3b6",
     "lines": 4
   },
   {
@@ -27804,7 +27804,7 @@
     "title": "4. Серверные компоненты (RSC) и React Server Actions",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "e6d7cb1c2620d41681a86382cc284c14f5fe6ed293b773b2790e732a9fb0f08e",
+    "sha256": "bfd9bb187251f266bd01f2779cd3b85f58d4a2c27dd0f351008094ce125f2d43",
     "lines": 7
   },
   {
@@ -27812,7 +27812,7 @@
     "title": "1. index как key — почему плохо",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "86911de083337844630e2eece3af49d3b40f95652b00da194ef556c00bbec4c6",
+    "sha256": "dea167a698be8c94c17eeb1ab47d62e82581f66305ef231e4620cd914051c554",
     "lines": 5
   },
   {
@@ -27820,7 +27820,7 @@
     "title": "2. Изменение объекта в состоянии без setState",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "443879fea9cacd3b5aaa06cda3456dd34d55c9c7da4222731e359e81ab29a944",
+    "sha256": "2baef40f4ac692441655110a0b2ae834188e52738457b75742b4798254b6ed84",
     "lines": 8
   },
   {
@@ -27828,7 +27828,7 @@
     "title": "3. Забытые зависимости в useEffect",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "a7d0d8d271892fbcd7fe5691328b1d29c4f617cb1769dcb2ff8be77d10162cca",
+    "sha256": "c17fdddfbed63a54f7fca11a62f1300af84c5a64a975b146869daaccee2e8af7",
     "lines": 11
   },
   {
@@ -27836,7 +27836,7 @@
     "title": "0. Технический SEO для фронтенда (SSR, SSG, SPA)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c7ce3534085df513a1afe14919ff915c6a1249f8eab18bcfa9947da69c16b4b8",
+    "sha256": "2b3a084ea19d8ced6e2f2a764e4171b71493f7ec424aa579c7b5f62a3346dca9",
     "lines": 10
   },
   {
@@ -27844,7 +27844,7 @@
     "title": "1. Core Web Vitals и производительность как фактор ранжирования",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "17969ad40cf4b5218e6b3b8a9f6b70ad4a1791272b84fa8e2d822f2e1215bfcd",
+    "sha256": "9588912fd3e48897d286d52bbc81c41be4123096d999560ab93550515ac8a1cd",
     "lines": 6
   },
   {
@@ -27852,7 +27852,7 @@
     "title": "2. Мета-теги, Open Graph и Структурированные данные (JSON-LD)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "d44a41fb2d5a2c2b85a86184ce35fd881484ee6059f91b9cbff5cdc4c734c339",
+    "sha256": "f46b86dd311756690713d02f099a5da1e8bc1f3ac342942a5c7bafe6e4c4ed33",
     "lines": 9
   },
   {
@@ -27860,7 +27860,7 @@
     "title": "3. Поисковые системы (Google (Алгоритмы и GSC))",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "d705f0894be1764ad5351a405c107cc14b4cba2a02423cc422abb6bfdbd8d239",
+    "sha256": "49b6147e40cea337775643ee3fabdb4c61d40b9fb1d68fcec5003b796d8b2bd8",
     "lines": 8
   },
   {
@@ -27868,7 +27868,7 @@
     "title": "4. Поисковые системы (Яндекс (Специфика и Вебмастер))",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "99e539c1538db1db101ec5569289be9e895e781181ca564c8a590b4639c37ad3",
+    "sha256": "6c986687db4cc11489e89ccbd265dcfbc565f9d5d17fb693fb59a0da9792d09c",
     "lines": 9
   },
   {
@@ -27876,7 +27876,7 @@
     "title": "5. GEO (Оптимизация под ИИ-поиск)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c8d9b8a89281d91b5d0eda2135fe404a36f4ca68d041f02c8d25af7a59aeece4",
+    "sha256": "3177158e8986db31ad629d5897e5ef1dc41c0cf96183aaa370cfaf7182f3439d",
     "lines": 11
   },
   {
@@ -27884,7 +27884,7 @@
     "title": "6. Мониторинг, Аналитика и Аудит",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "8fe094ec769c374c7f1f6867f4abe3e981234508df5d7818af5d9c9e0ebeb230",
+    "sha256": "460a67725d8356e15d47157361c62ad8b0c52277084f808509d9df48000d182e",
     "lines": 6
   },
   {
@@ -27916,7 +27916,7 @@
     "title": "0. Архитектура Strapi v5 и Структура проекта",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "4f444db793b98df79599729c195e2084d556bf9d9450f82e0c5f6221e00216b2",
+    "sha256": "902c5e946e1d3aa79222ad6969bd75a4a602d1b617610fdf51238de4e9e29617",
     "lines": 9
   },
   {
@@ -27924,7 +27924,7 @@
     "title": "1. Моделирование данных (Content Types, Components и Dynamic Zones)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "d017f5dbd506464b0918ba0da4d0280e9a14db6fe407a259d2fd674f65e5ce44",
+    "sha256": "6b7d4e0a67214c467cf57e5a1ef72a277bdd4ab5a43b355bc52f9323896f1d42",
     "lines": 6
   },
   {
@@ -27932,7 +27932,7 @@
     "title": "2. Расширение логики (Контроллеры, Сервисы и Lifecycle Hooks)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f259804ac43edaedcedbbc33a4710f1e8d3ff637161db2f33c176bb1e3a657df",
+    "sha256": "0d3cfadeb7c154b96b2b53e478a74880b356b15778226a66e4b0241b5a87b069",
     "lines": 8
   },
   {
@@ -27940,7 +27940,7 @@
     "title": "3. Безопасность (RBAC, Policies и Провайдеры аутентификации)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "99cce4a779645c1c8d27ebbcce5204e7554ccd47a0343e2eb3f0fb6c295b94a2",
+    "sha256": "d5fa560d7c49d576af4ae4a07842666f816a51fd026949f743ba653e8f27daef",
     "lines": 6
   },
   {
@@ -27948,7 +27948,7 @@
     "title": "4. Работа с API (REST и GraphQL)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "a3c6b7623dc4e82c71bbb4db47dfc5e9f80d495335254ac9677b7d022a5fd630",
+    "sha256": "3b729c91d0bf1591f64194eba0450e953fb12c149a3f5c11c2481cbf3a3ee0d9",
     "lines": 8
   },
   {
@@ -27956,7 +27956,7 @@
     "title": "5. Медиа и Загрузка файлов (Upload Providers)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "08359970115e2b6c07d9731f274c8c49ac12e5b589f5ff5ebcf73682660c0244",
+    "sha256": "5234dfa4444273dba4fea621cfc68a3abe6c8f46ea870d436b09125f5cd3d6a0",
     "lines": 6
   },
   {
@@ -27964,7 +27964,7 @@
     "title": "6. Кастомизация Админ-панели и Создание плагинов",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "e17494fdcdd1427f607ea3668d4352adfc86242f2c85e18249e4387c31eabe23",
+    "sha256": "a96e31972b39026d89f38163fbcffb5a84df8ffeb820d835b872f93ded053260",
     "lines": 5
   },
   {
@@ -27972,7 +27972,7 @@
     "title": "7. Интеграция с Фронтендом (Next.js, Кэширование и Webhooks)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "b550d2a6936e50259a3d650be61d4095b36b8cdb3f15d009febef207d8d85d9d",
+    "sha256": "1a975f1ece5e08b3ad2004cbe90cd9d4163566993b52e7ad378f80cee40bbdb4",
     "lines": 8
   },
   {
@@ -27980,7 +27980,7 @@
     "title": "8. Производительность, Деплой и DevOps",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "33d77fefb203e88f8339a3eb1c5f660baa92ee72948bdfbcd282cf2d7072951c",
+    "sha256": "187bf768ff60a5986059a5efead4f8970202a4d081b445000ad900e5d2c910be",
     "lines": 8
   },
   {
@@ -27988,7 +27988,7 @@
     "title": "0. Философия, Архитектура и QueryClient",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "36fbed2c61aacf4aaba90d48130fe81e3f4472ec7f72a75260cea32f2fa0f2c4",
+    "sha256": "57da06a73eb4a83a809276767f121625a55633ee6098dd2744d9da318d291ee3",
     "lines": 7
   },
   {
@@ -27996,7 +27996,7 @@
     "title": "1. Основы (useQuery, Query Keys и Статусы)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "01ad458f9558a6ae18782ed56255e990e5e5046b6841efba50cde6ad400e9cdb",
+    "sha256": "c56de30fe400498b08c6bf088d2b2a282e09f719f4bf7ff1abf13b474f6b8125",
     "lines": 6
   },
   {
@@ -28004,7 +28004,7 @@
     "title": "2. Мутации и Оптимистичные обновления (Optimistic UI)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "d18d892266a63141a9092d3dc0aaed6339f28d951f04f602bcce92b72d638e0f",
+    "sha256": "e8ca04dee5177fcc8609bf6d841b96cad9188a2c02d42122439483952043a406",
     "lines": 8
   },
   {
@@ -28012,7 +28012,7 @@
     "title": "3. Специфика GraphQL (Клиенты, Ключи и Дедупликация)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "59c9cf0cd2f2b0717ed73459ef68a023c9eea9aba69ae9c024d9adfbace00614",
+    "sha256": "008a03effbe99551b1e7fbc8dfbb3802d7a31e114cbbc75f82ec78bdb1dd72ad",
     "lines": 9
   },
   {
@@ -28020,7 +28020,7 @@
     "title": "4. Продвинутые паттерны (Infinite, Prefetch и Dependent Queries)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "268657987b98967d004aaf3818c8270dc50a2ed6768082ed9e5b94b4b185edc0",
+    "sha256": "0622eb8daf0882c195e901ae75c39c5f24c3534a79bc742355648a228490dd97",
     "lines": 6
   },
   {
@@ -28028,7 +28028,7 @@
     "title": "5. Управление кэшем (Инвалидация, Refetch и Синхронизация)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f3512f1071fe0551c3a0a6aa15a43b4b37e4e731c19bebf6c38a0f496bd54cf0",
+    "sha256": "4a7a2086d59b42225e919836813bdb7f10e2c99fe7053ef54fb869102f092506",
     "lines": 8
   },
   {
@@ -28036,7 +28036,7 @@
     "title": "6. SSR и Гидратация (Next.js App Router, Nuxt)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "7020a76c55e0839f8b7df91e65c0b3db783e8028185ae79b0a1df87242a5d09f",
+    "sha256": "bbbca45cb97e6e63cfbbcf0141deb4eef16d45a6cbb9f0799d470d2016c8b535",
     "lines": 9
   },
   {
@@ -28044,7 +28044,7 @@
     "title": "7. Производительность, Отладка и Best Practices",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "63c79b053fd020a948e4c0054e6f5966a481f802bc66307fd2272e460c376108",
+    "sha256": "705a56690cd492feeba3328c21980a540a6226e1beefeb38aa65eb884d43d5e5",
     "lines": 9
   },
   {
@@ -28076,7 +28076,7 @@
     "title": "0. Введение, Архитектура и Инструментарий",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "9f568fe609a78008ac9cdc86142f57c475ed0d46b844d6697948d6ca62747b85",
+    "sha256": "48c232fa1e0338cd301887d52ce20d470a5c4a3e010e887079821a5a0fc1339b",
     "lines": 9
   },
   {
@@ -28084,7 +28084,7 @@
     "title": "1. Основа (Сцена, Камера, Рендерер)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "69964131486a840069668919ff1e26f51b212db1ca88bc39f14a4f72ebc1d389",
+    "sha256": "f7683b9d32ed4d7e23af38b9930b443020c7e4409a8a21a622fc94190c328fc9",
     "lines": 9
   },
   {
@@ -28092,7 +28092,7 @@
     "title": "2. Геометрия, Материалы и Свет (PBR)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "9b7ea4cb584752388c06d6667a466f02676cf72be02a94cc6d3e562b9ae5476b",
+    "sha256": "eae0fb76f86dd2f1cc21f5459c0925352e371e62293acd32942b7e28ffd756ce",
     "lines": 9
   },
   {
@@ -28100,7 +28100,7 @@
     "title": "3. Работа с 3D-моделями и Ассетами (GLTF, GLB)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "e1f387fe39ac23eb41cc2e8cd806f60ab577476077dfd577e3b1e7e3d5d5d7bc",
+    "sha256": "720f266285476a6c8645782448d295a85438ea091bad7eb73dd0d3bff12490f7",
     "lines": 7
   },
   {
@@ -28108,7 +28108,7 @@
     "title": "4. Текстуринг, UV-развертка и Окружение (HDRI)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "296faf5eaf3153cbf4278c27bbb8bb9d224a9a59a939ef43082c4eafeb1654f8",
+    "sha256": "66bcaae5a27141661b8d7240fa5a4f45b1e02661c3807a3bda68ce777d50a283",
     "lines": 9
   },
   {
@@ -28116,7 +28116,7 @@
     "title": "5. Анимация и Интерактивность",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "38b4e860dd5ec078efb5d70ea45c67658da80f16a1e2aab3d8ae93a810a65144",
+    "sha256": "276f16052af8aaabcc9128ec036354907a9c18707eb0772c16f3ce4a687a5cf5",
     "lines": 6
   },
   {
@@ -28124,7 +28124,7 @@
     "title": "6. Шейдеры (Основы GLSL и ShaderMaterial)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "8663782ee9532995c80a75fb8b0fe4cc872a578c501c690624f4f5b6d53e6bc9",
+    "sha256": "b3740758c1798839043e94c68b44d62936f2a10560372995df2db0afca86c654",
     "lines": 7
   },
   {
@@ -28132,7 +28132,7 @@
     "title": "7. Пост-обработка (Post-processing)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f6cf9ce7adee6b1eefb97321a3ea535dcd5ba8d88d5f913db41d2d30711cc2ed",
+    "sha256": "a3cb2e52657fc02ee7e70d37564794356d883f4cd2167bee3c383060101a1959",
     "lines": 9
   },
   {
@@ -28140,7 +28140,7 @@
     "title": "8. Производительность и Оптимизация",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c12d39af6e504ac45715d0fd5e17bbae3738cb0c1d5d408fb1916353257bc18f",
+    "sha256": "572839b6f79c306c30b111134d1afd863367b02166d2f7f2f35b527c81ea6b3d",
     "lines": 8
   },
   {
@@ -28148,7 +28148,7 @@
     "title": "9. Интеграция с фреймворками (React Three Fiber, Vue)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "15696dc6da88faf2a39eef49587347133d3c884db4c136afda01c67ded0e488f",
+    "sha256": "961160e9fa3de7032445e296820996a9ce154f6e07902086d01eea0666ea6db2",
     "lines": 7
   },
   {
@@ -28156,7 +28156,7 @@
     "title": "10. Физика и Продвинутые сценарии",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "0c7c1829c53417a907f29c8da0e5bb5d3ed2c0aafa01cb56af9cb7e479ea7ee7",
+    "sha256": "f8e3f3c19643e120154b9ae44afb027995e0982028459c6bac0d51779325e6c7",
     "lines": 6
   },
   {
@@ -28196,7 +28196,7 @@
     "title": "0. Архитектура Vue 3 и Реактивная система",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f689a8000c7ef5016e657b8da8d9566244889c6d1aa9f81459fb24e28d7e2e69",
+    "sha256": "2bff9b5b6d5e88524767b6b6efd37d92edd72b1f7883cd493b4ba1f1809acc71",
     "lines": 6
   },
   {
@@ -28204,7 +28204,7 @@
     "title": "1. Компоненты и Composition API (script setup)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "69d862838db74f2bb3d92bf00da68f057d540c877f45924e4ca733386bae51cf",
+    "sha256": "3e43a6246c1c20fc1e370b2ecae9ca44691f89c1ebc3971bd797f81937170338",
     "lines": 7
   },
   {
@@ -28212,7 +28212,7 @@
     "title": "2. Продвинутая реактивность (Watch, Computed и Custom Refs)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c25bec1110ea7f4064bdafe3d57eae3193690300d5e52b404727c848376b9943",
+    "sha256": "14259f35dec6ea959f7340cd16d15ec18557e5c08971f98686b056e98b43af68",
     "lines": 8
   },
   {
@@ -28220,7 +28220,7 @@
     "title": "3. Управление состоянием (Pinia)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "eb10cf99bf43e6c60099e88badd9f42ed14fc8b396c82b43e51f447f2ab055db",
+    "sha256": "af36ef9581b7aa56dec2dd767a400f72909268043f563fe439fafd06fe04948d",
     "lines": 6
   },
   {
@@ -28228,7 +28228,7 @@
     "title": "4. Маршрутизация (Vue Router 4)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "173203cf5a438fe4ed8cda1d0e4da8b784a76d23f54b6dc373d85dec148ea4c0",
+    "sha256": "0d8eb8d41f669170861b535149ddb36221e206b75a10139b6d73cb8833bca8a0",
     "lines": 7
   },
   {
@@ -28236,7 +28236,7 @@
     "title": "5. Продвинутые возможности (Teleport, Suspense, Provide, Inject)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "c39cb2ec92d00597e4f00bca8a9febefd9b024e8a80966c1877b8924d5087afa",
+    "sha256": "8b1d52043bf6d4cd5ca1ca8518352ca22155926254643b5a6165dfaf49311d79",
     "lines": 5
   },
   {
@@ -28244,7 +28244,7 @@
     "title": "6. Vue + TypeScript (Best Practices)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "ca145929bc56c1d32f8856906944e4e8518d762a097cea5ebcb8fa3c1fcfb421",
+    "sha256": "fd457bdbc76764bb50cde321c2aa62a465779563280b17c05e3a2dc6dae96a24",
     "lines": 7
   },
   {
@@ -28252,7 +28252,7 @@
     "title": "7. Производительность и Оптимизация",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "55d355a0e9fe4caffee02358335fe475baf3b203cba61aeab4b296a33a5fcb32",
+    "sha256": "68dfe4c6c392114a3e79906a4a1ce3c55e75730eedaa2135232c27bb306eff74",
     "lines": 7
   },
   {
@@ -28260,7 +28260,7 @@
     "title": "8. Экосистема (VueUse, Vite и DevTools)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "0e4b57079a2f12ee86b71cb45da738bdef2280cd8a42663665a4063f70a94a38",
+    "sha256": "0f2ab79eaeb89416037dca458f878607d6376d0c4be88723865653aa99d5299a",
     "lines": 5
   },
   {
@@ -28268,7 +28268,7 @@
     "title": "9. Тестирование Vue-приложений",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "454cb40399d61685610ec90864f6a4c7741c60845f2caa9627805a50b948e969",
+    "sha256": "9a9e8b12833b691d63826e668e236e37f83adad597749e9bb4eefc5d6943efd8",
     "lines": 9
   },
   {
@@ -28276,7 +28276,7 @@
     "title": "10. SSR и Мета-фреймворки (Nuxt 3)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "56983ed33c0c46cd7e18f4a3ba4072230a4ab054c6265c007552db259025554e",
+    "sha256": "9cb1e2661ba4d7e64be35b374a5cfda5d9bd07f031f54712ba0ce1bf7d05841e",
     "lines": 6
   },
   {
@@ -28284,7 +28284,7 @@
     "title": "0. Архитектура XYFlow v12+ и Внутренний Zustand Store",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "5994193a0f0c328b54b177afd5fd1ea4978dc1dc7af84d11e32232686f3898da",
+    "sha256": "d71686120afefa2c8f02e09313fc257ea6a087b3f04a5c23054949c417050fe2",
     "lines": 6
   },
   {
@@ -28292,7 +28292,7 @@
     "title": "1. Основы (Nodes, Edges, Viewport и Базовые типы)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "fc21b21e997ed9ed6cefef747f6753dadd229a63ec646b00ecab228855ae6865",
+    "sha256": "cd7955eea4542d023a23ddf5414d38cb6f5e9062c53db33c0f7600888ccd89c2",
     "lines": 6
   },
   {
@@ -28300,7 +28300,7 @@
     "title": "2. Кастомизация (Custom Nodes, Handles и Стилизация)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "1c0f72c74cb919340b39f7b9d2e6fc157aed4f0510812ac933972910276d780b",
+    "sha256": "6430e3db06d5764659d95fce91c5cd6f0545d69d86ecb62762628028fc7d59b4",
     "lines": 6
   },
   {
@@ -28308,7 +28308,7 @@
     "title": "3. Продвинутые связи (Custom Edges и Connection Lines)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "e3204076b47420bbf3e3902bb5ca227dfc32becf438355bd1d502056a6261d95",
+    "sha256": "a658ca00e11cb221f12cf4fec352e80ca169c6d91662523d07d3dd754e4f615d",
     "lines": 5
   },
   {
@@ -28316,7 +28316,7 @@
     "title": "4. Управление состоянием (useReactFlow, useStore и Синхронизация)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "ea5828706b866e1cfc25d6346648414804e7fcde6f3c8dfa69afce2157062098",
+    "sha256": "e813601bf6a24bd5b532e7d97d7f3dbd61050ce38f7553ca156a25e240ffe2ad",
     "lines": 6
   },
   {
@@ -28324,7 +28324,7 @@
     "title": "5. Интерактивность (Drag & Drop, События и Панели)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "916a350afbb230cb15e0817f99e28d54a18b732658c28bdafd286dad225b5ba9",
+    "sha256": "c77a42254a16e080d374dd961de158439cb6d6f61b212ffe87d9ddc4e99fd8fb",
     "lines": 5
   },
   {
@@ -28332,7 +28332,7 @@
     "title": "6. Автоматическая компоновка (Dagre, ELK)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "fd406244953e81ec340d4feca60f9efc447111661b33e2b0d12ec687479fe992",
+    "sha256": "d1cfceceee26bb07ea2f5df8f7f990054d178e6cb2e571d8393bb54a7e14eefc",
     "lines": 6
   },
   {
@@ -28340,7 +28340,7 @@
     "title": "7. Производительность и Оптимизация",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "681b5e4120a05693d17b297a4a486c3f6df71708b04ed882e856d586ea5783dd",
+    "sha256": "d6ed9d22f57d1fb68230c19c8604da3a5360e0cda4b4d58a0da9d59c0daa2633",
     "lines": 7
   },
   {
@@ -28348,7 +28348,7 @@
     "title": "8. Встроенные компоненты (MiniMap, Controls, Background и a11y)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "a7534e863729fca8ecb6bea40b6b399b1299a2cfbf9e82a135220c4bb0c17e4e",
+    "sha256": "be4603e6c0362c78e2ac4bbfcbd7025d2032b6dfca96f44ef4e7857171c8e78a",
     "lines": 6
   },
   {
@@ -28356,7 +28356,7 @@
     "title": "9. Тестирование, Отладка и Экосистема",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "98373bf61611843d956cf43981695c41a5edea7746b456cc78924a5892b8dc4f",
+    "sha256": "4adc3985ec1785b1fac28cbae509e1b4ab9dc5e102173c1bfd11141dc8779231",
     "lines": 5
   },
   {
@@ -28364,7 +28364,7 @@
     "title": "0. Основы синтаксиса и Алфавит",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "03aa8eb120a67785acbf97d1baa196f810400aa2302f3c5f8ff56ed0ab88d34d",
+    "sha256": "73ead8c7a1bfea99d65d4eae81328e5a1d9c8b7f03a96cd61487013c8e8706dc",
     "lines": 7
   },
   {
@@ -28372,7 +28372,7 @@
     "title": "1. Продвинутые конструкции (Группы и Окружения (Lookarounds))",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "e48a15f957c214302b117cb8b67528a003af3994adb534a043eff720588af565",
+    "sha256": "5f8f2c077311c8694eee0e33895bb19ed9e215e5c3ee5f9783afc489542f1ee4",
     "lines": 9
   },
   {
@@ -28380,7 +28380,7 @@
     "title": "2. API Регулярных выражений в JavaScript",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "3d90af9ddd6511cd21852b432509d65f09ae11282ecd8e47efab98283b8d102b",
+    "sha256": "78fec9e65fcffc3f656f71004d24d839376dc85c6a7adf4588df7b3e2e4d6746",
     "lines": 11
   },
   {
@@ -28388,7 +28388,7 @@
     "title": "3. Практические паттерны для Фронтенда",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "42dae596f03d1f5430a8f677230d6f7ea0fd2019274ec675d5fddfc776ac9c12",
+    "sha256": "1257e2f0d821b70c4fa020af63490c39bb637c0cb5e4ce480570295fa3221f48",
     "lines": 13
   },
   {
@@ -28396,7 +28396,7 @@
     "title": "4. Производительность и безопасность (ReDoS)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "29b00a2846fa951999427ff85d82006693dc346cac99a46b2e5b4aba7524f209",
+    "sha256": "447b2a25bcc8a58879119d6c250d39b8ab4bb4b40b2f695845505afd06769ecb",
     "lines": 9
   },
   {
@@ -28404,7 +28404,7 @@
     "title": "5. Инструменты, Отладка и Best Practices",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "cb73b26d4e508be812d96b068b30152703d2007252d1aeb242beb32f3d8243da",
+    "sha256": "1956fb304c76e9aec93f76c6428df47b1e13a0dd45090d50cf2875630bd32724",
     "lines": 8
   },
   {
@@ -28412,7 +28412,7 @@
     "title": "0. Пирамида тестирования и методологии (TDD, BDD)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "e8a574c3655cb439ceea4cafa3bf4f81971baa5679d143c4e57ab42ed95b1bf2",
+    "sha256": "e76471249a4acfc5d4aa4734620a200affe1f6edd527101e1ef95b9e67012d85",
     "lines": 7
   },
   {
@@ -28420,7 +28420,7 @@
     "title": "1. Unit тесты (чистые функции и утилиты)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "3e9cab65529a39f13470f6b19474041f81fbd31629a534043a1053e80b2285c7",
+    "sha256": "16e8a2a0901e4eb9529e396f9817fd35bffe67358f47f24c81471a9e3ff2f0ef",
     "lines": 6
   },
   {
@@ -28428,7 +28428,7 @@
     "title": "2. Компонентное тестирование",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "7aa08777d4e861edede2a25251270b266c046a218d49de4f975e75b4f587a946",
+    "sha256": "16f47372b729764a750be3e46f029a962c2b22143ef1e025a59ac257e75403db",
     "lines": 7
   },
   {
@@ -28436,7 +28436,7 @@
     "title": "3. Мокинг и стаббинг (Jest, Vitest, MSW)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f42d44368cf6edd21645bc1c255dccca52a9ed0c59ec6df1390215534f68ad0e",
+    "sha256": "f16f8f0c2e6a7c45851fc4a3eb2f2b586585ac2f31a931009c8b24d1793d93d8",
     "lines": 6
   },
   {
@@ -28444,7 +28444,7 @@
     "title": "4. Интеграционные тесты",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "7d67ae66595c017794463693a2713579a005125a78deba7095277536027ac713",
+    "sha256": "7d75af968c08d46f1b0029cfc48be4049e1659e970df7edbf30df8ebbeae577d",
     "lines": 7
   },
   {
@@ -28452,7 +28452,7 @@
     "title": "5. Тестирование API-взаимодействий (Mock Service Worker)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "7402d55207e8040dabc26decd44d89c1c50eb4829de55a9ef81df41483e5a98d",
+    "sha256": "0ddcb1f0c60355f399a0b052637e862b4191fd18dad4fb2395f2f9093e8011fe",
     "lines": 9
   },
   {
@@ -28460,7 +28460,7 @@
     "title": "6. E2E тесты (Playwright, Cypress)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "6697cb300c221e52ddb5f94c4266a3c48e929dca51007eb27eeeecd423aeb0ac",
+    "sha256": "484cb1cde8035a7af132609e137f9035c94c64982718e6a6b888399cdc1d8d0e",
     "lines": 6
   },
   {
@@ -28468,7 +28468,7 @@
     "title": "7. Паттерны и лучшие практики E2E",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "90f73967747b117effa651df05f615f5b926758512e04d613df2da9af82fabb2",
+    "sha256": "a957856edbc263a145aa82c60263592d34d29b54067744c1fd7a961150990b77",
     "lines": 8
   },
   {
@@ -28476,7 +28476,7 @@
     "title": "8. Визуальное регрессионное тестирование",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "452de09d6b05cc46630d56cc1234b19f4c7481df3eea1362750327d8e4fe5af2",
+    "sha256": "7dd5728628093340dcfa043345fec6821ea47253fc237ad6a38fb4f46b710f57",
     "lines": 8
   },
   {
@@ -28484,7 +28484,7 @@
     "title": "9. Тестирование доступности (a11y, axe-core)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "f6e2a1cbb37c79ef932701dde59149132a90cb50d02508066b781d1679d0947c",
+    "sha256": "f6b67ae38aa1b42b57ef19213b6871d0cfd11cc0c21ce277d4a1794a7fd32800",
     "lines": 8
   },
   {
@@ -28492,7 +28492,7 @@
     "title": "10. Тестирование производительности (Lighthouse, Web Vitals)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "7ec1919c828555c8de37912305cb39ec9f9de0e9e65754891a52bfa0925998d2",
+    "sha256": "e52055f03252dc8a84fb566b20f077e9dabb8fdc994f6326f93bdb2f02462e70",
     "lines": 5
   },
   {
@@ -28500,7 +28500,7 @@
     "title": "11. Статический анализ как часть тестирования (TypeScript, ESLint)",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "8ac673daa744ccce11c3829eb0d1dee809c76f0cba0d59f6e0cd7df069b91de8",
+    "sha256": "7a67e3eadc27f2e3e3a557b55338c68b14767d0deb7e9a9a64cc964e948b2d4d",
     "lines": 7
   },
   {
@@ -28508,7 +28508,7 @@
     "title": "12. Настройка CI-CD пайплайнов для тестов",
     "area": "Frontend",
     "has_content": true,
-    "sha256": "130492e076d450b397436238972f92f24e8f9806bd17ae61a4e7fb903dd9bdcd",
+    "sha256": "b5f2f296db27962673541f23b9aaac5754101dae7b6992b1d579855794192682",
     "lines": 8
   },
   {
