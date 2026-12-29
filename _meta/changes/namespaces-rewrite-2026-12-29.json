@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-29",
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/3. Namespaces и изоляция процессов.md",
+  "bash_blocks_parsed": 6,
+  "bash_syntax_errors": 0,
+  "original_headings_preserved": true,
+  "container_commands_executed": false,
+  "mermaid_rendered": false,
+  "sources": [
+    "https://man7.org/linux/man-pages/man7/namespaces.7.html",
+    "https://man7.org/linux/man-pages/man7/pid_namespaces.7.html",
+    "https://man7.org/linux/man-pages/man7/mount_namespaces.7.html",
+    "https://man7.org/linux/man-pages/man7/user_namespaces.7.html",
+    "https://man7.org/linux/man-pages/man7/network_namespaces.7.html",
+    "https://man7.org/linux/man-pages/man7/time_namespaces.7.html",
+    "https://man7.org/linux/man-pages/man8/lsns.8.html",
+    "https://docs.docker.com/reference/cli/docker/container/run/",
+    "https://kubernetes.io/docs/concepts/workloads/pods/"
+  ]
+}

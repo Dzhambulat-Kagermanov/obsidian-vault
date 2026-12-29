@@ -8908,16 +8908,16 @@
     "title": "2. Архитектура контейнеров Linux",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5c0942e4cc311364a4c84ae03c1e60e52682d1ed9e776bce5bb69f5687442bb9",
-    "lines": 291
+    "sha256": "650d82b7f76498ee01142e2ba87da43eb161c3e853b18604afc6c8ff702408f5",
+    "lines": 290
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/3. Namespaces и изоляция процессов.md",
     "title": "3. Namespaces и изоляция процессов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f2ce1c602cb6952ae06e6df772eb95168885518d7363562cdc2b5beac54d79c8",
-    "lines": 147
+    "sha256": "cb22f53a53735dd3420cd5f1a92ec0f87bc97acfbc644a8824b1b6d821170f96",
+    "lines": 319
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/4. Cgroups и управление ресурсами.md",
