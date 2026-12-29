@@ -1,0 +1,22 @@
+{
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/4. Docker Images и управление образами.md",
+  "commands_replaced": {
+    "docker image inspect": 2,
+    "docker image history": 1,
+    "docker image ls": 3,
+    "docker image rm": 1,
+    "docker image tag": 2,
+    "docker image push": 1,
+    "docker image pull": 0,
+    "docker image save": 1,
+    "docker image load": 1
+  },
+  "sources": [
+    "https://docs.docker.com/reference/cli/docker/image/ls/",
+    "https://docs.docker.com/reference/cli/docker/image/rm/",
+    "https://docs.docker.com/reference/cli/docker/image/tag/",
+    "https://docs.docker.com/reference/cli/docker/image/save/",
+    "https://docs.docker.com/reference/cli/docker/image/load/"
+  ],
+  "docker_commands_executed": false
+}
