@@ -1,0 +1,45 @@
+{
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/5. Dockerfile и сборка образов.md",
+  "markdown_sections": 14,
+  "code_blocks": {
+    "dockerfile": 40,
+    "bash": 27,
+    "python": 1,
+    "text": 2,
+    "go": 1,
+    "html": 1
+  },
+  "dockerfile_instruction_coverage": {
+    "FROM": 16,
+    "RUN": 18,
+    "CMD": 14,
+    "LABEL": 2,
+    "WORKDIR": 7,
+    "COPY": 19,
+    "USER": 3,
+    "EXPOSE": 4,
+    "ENTRYPOINT": 4,
+    "SHELL": 1,
+    "ADD": 3,
+    "ARG": 5,
+    "ENV": 1,
+    "VOLUME": 1,
+    "HEALTHCHECK": 2,
+    "STOPSIGNAL": 1,
+    "ONBUILD": 1
+  },
+  "json_arrays_checked": 23,
+  "run_shell_fragments_checked": 17,
+  "app_py_preserved": true,
+  "errors": [],
+  "diagram_files": [
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/_Изображения/05-run-cmd-entrypoint.png"
+  ],
+  "diagram_visually_inspected": true,
+  "validation_scope": "Bash and RUN shell syntax; Python and Go syntax; Dockerfile instruction/JSON lexical checks, not a Docker Engine build",
+  "docker_cli_available": false,
+  "builds_executed": false,
+  "containers_started": false,
+  "link_check_exit_code": 0,
+  "index_stale": false
+}

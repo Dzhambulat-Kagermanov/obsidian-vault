@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/5. Dockerfile и сборка образов.md",
+  "old_sha256": "7b5167ddfc2a33cc21fd284e6a54757c66f14b3894d03534b19bede207d6c913",
+  "new_sections": 14,
+  "app_py_preserved": true,
+  "updated_incoming_links": [],
+  "renamed_headings": {
+    "3. ENTRYPOINT, CMD и сигналы": "3. RUN, CMD и ENTRYPOINT: сборка и запуск",
+    "4. Кэш и порядок инструкций": "9. Кэш и порядок инструкций",
+    "5. Multi-stage и уменьшение runtime-образа": "5. FROM и многостадийная сборка",
+    "6. Проверка результата": "14. Проверка результата и диагностика"
+  },
+  "sources": [
+    "https://docs.docker.com/reference/dockerfile/",
+    "https://docs.docker.com/build/building/multi-stage/",
+    "https://docs.docker.com/build/building/best-practices/",
+    "https://docs.docker.com/build/concepts/context/",
+    "https://docs.docker.com/reference/build-checks/json-args-recommended/",
+    "https://docs.docker.com/build/buildkit/frontend/",
+    "https://hub.docker.com/_/golang/tags?name=alpine",
+    "https://docs.docker.com/build/checks/",
+    "https://docs.docker.com/engine/containers/run/"
+  ],
+  "builds_executed": false,
+  "containers_started": false,
+  "diagram": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/_Изображения/05-run-cmd-entrypoint.png",
+  "diagram_source": "Synced/.tools/draw-dockerfile-phases.py",
+  "verification": "Synced/_meta/changes/dockerfile-deep-2026-12-29-verification.json"
+}

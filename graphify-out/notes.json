@@ -9012,16 +9012,16 @@
     "title": "5. Dockerfile и сборка образов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "da42a8fcd1eb1607147becaad009aad9282a42888f6922a63bfe5565133e82f7",
-    "lines": 225
+    "sha256": "9d13b4773e22b76d90db522b58acf9d1db5f5a65ca0e51cdd9e2e494bf67c888",
+    "lines": 1225
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/6. Docker BuildKit и Buildx.md",
     "title": "6. Docker BuildKit и Buildx",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "468b3dc4503ec6086ecd77150116c66692dbaac663e62f7d55c8ad39e2d5f288",
-    "lines": 195
+    "sha256": "02744f024edb78d7a51704b16ecdea4c5257ce18608d13e70220d38f091056bf",
+    "lines": 194
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/7. Docker Volumes и Bind Mounts.md",
