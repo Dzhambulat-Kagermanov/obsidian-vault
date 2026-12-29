@@ -8996,8 +8996,8 @@
     "title": "3. Docker CLI и управление контейнерами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3dd937c7e6d3d1ccf9d309a5b27f83d8ac8c950e55567fe100c70ac025beb8bd",
-    "lines": 190
+    "sha256": "0d53e9f623363b26b02993410524acf76b9f0b35b17d27c95b2f297c25e08572",
+    "lines": 869
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/4. Docker Images и управление образами.md",
