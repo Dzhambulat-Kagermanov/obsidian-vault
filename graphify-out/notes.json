@@ -8988,7 +8988,7 @@
     "title": "2. Установка и настройка Docker Engine",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "50499689ae8cceda1fc7ea94a57d695dbaf37b5e165b283d0ffba5ebd35a6b19",
+    "sha256": "392bdb9ce9e938dc5c7f6feda2662a46cd0cedda114b05de03c7d97384114c95",
     "lines": 214
   },
   {
@@ -8996,7 +8996,7 @@
     "title": "3. Docker CLI и управление контейнерами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0d53e9f623363b26b02993410524acf76b9f0b35b17d27c95b2f297c25e08572",
+    "sha256": "00c3e6ee07eb4cec3dfbdcae984f208a8290d03ac1d22731b75f5f0d564d2746",
     "lines": 869
   },
   {
@@ -9012,8 +9012,8 @@
     "title": "5. Dockerfile и сборка образов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9d13b4773e22b76d90db522b58acf9d1db5f5a65ca0e51cdd9e2e494bf67c888",
-    "lines": 1225
+    "sha256": "5cfc592642baec14e1b71390f984c486c6119bfe88d98035a36479cd878cadf2",
+    "lines": 1224
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/6. Docker BuildKit и Buildx.md",
@@ -9028,8 +9028,8 @@
     "title": "7. Docker Volumes и Bind Mounts",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "fcbdd201c4c9948854e9b6e72d0a8dab483ff68f3bc92c4d9b0022a959246dd8",
-    "lines": 187
+    "sha256": "dc4b76009dff90aa17da6c993b95aa8052d590c64eea53f8d999cdb8559604c0",
+    "lines": 498
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/8. Ресурсы, ограничения и политики перезапуска.md",

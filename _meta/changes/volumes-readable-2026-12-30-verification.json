@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-30",
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/7. Docker Volumes и Bind Mounts.md",
+  "previous_headings_preserved": true,
+  "bash_blocks": 19,
+  "bash_syntax_errors": [],
+  "style_matches": [],
+  "diagrams": "Одна встроенная Mermaid-схема; отдельные изображения не создавались",
+  "containers_executed": false,
+  "execution_limitation": "Docker CLI отсутствует в окружении",
+  "sha256": "ba905eb088b1eb7b79d3285679760f5e9955f1ab24d9f73bdadcf72e6abfa91d",
+  "sources": [
+    "https://docs.docker.com/engine/storage/volumes/",
+    "https://docs.docker.com/engine/storage/bind-mounts/",
+    "https://docs.docker.com/engine/storage/tmpfs/",
+    "https://docs.docker.com/reference/cli/docker/volume/prune/",
+    "https://docs.docker.com/reference/cli/docker/volume/rm/"
+  ],
+  "link_check_exit_code": 0,
+  "index_stale": false
+}
