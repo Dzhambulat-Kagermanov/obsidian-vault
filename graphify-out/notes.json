@@ -8980,63 +8980,63 @@
     "title": "1. Архитектура и компоненты Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c2a65968dde55fcc643b9046258da88490bfcb567aa4e54e894a050dc7289868",
-    "lines": 141
+    "sha256": "c6bf9b8c7cd328c8a8dbb07ce7fe75d3ad3a2401ca09a0ec0351d3c5db0cfc6d",
+    "lines": 140
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/2. Установка и настройка Docker Engine.md",
     "title": "2. Установка и настройка Docker Engine",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4b8a3dd722c463de49618792bc50f28ba52ec242e891b293e4980c18fcbfea4d",
-    "lines": 200
+    "sha256": "b26ffbdfd51f8c4692af73cee209d6c33cf9cd1faf3f1db493c665766ab6aca0",
+    "lines": 199
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/3. Docker CLI и управление контейнерами.md",
     "title": "3. Docker CLI и управление контейнерами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ab255fac7a76126997d07252e96ea889c7718908b3baa871212ebc03f047333e",
-    "lines": 847
+    "sha256": "cd26626f259bc1966f9cb32269391e77a2af784a9b5d6f602843970bfc4ab77a",
+    "lines": 846
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/4. Docker Images и управление образами.md",
     "title": "4. Docker Images и управление образами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a228aec661f6d3dfc10f0692939e3550a24ea2d883fe47f4177324cd94304599",
-    "lines": 171
+    "sha256": "464b5af6c5293d4f9085ee723b344541db095974133c104b76c2b0bea5da8e23",
+    "lines": 170
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/5. Dockerfile и сборка образов.md",
     "title": "5. Dockerfile и сборка образов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dbeca92c6e13e4874199ae95da2fba42c39e0077f43923b780ecb1f622d09d07",
-    "lines": 1193
+    "sha256": "d35c6e16570e891b0f840306c1ad30e2c73de9d1efc3a5f70b616d79c06df525",
+    "lines": 1192
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/6. Docker BuildKit и Buildx.md",
     "title": "6. Docker BuildKit и Buildx",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1454e35d5409d11a9299aba3c910f1e77f87a8a842b70397f4835d5b79b98231",
-    "lines": 181
+    "sha256": "7303775dc377cb5a061bf1361deaeebc454ed3bd1c1bfd9a9bbcde803f2dad31",
+    "lines": 180
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/7. Docker Volumes и Bind Mounts.md",
     "title": "7. Docker Volumes и Bind Mounts",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d0318596d072c248d58f1c99504d296b9e853ace7d16dc7f93aa2754aa9340be",
-    "lines": 569
+    "sha256": "d135fd6578e095a85aa74137c87c9cbf3e9a76dfc29398b078c49d3afc180973",
+    "lines": 568
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/8. Ресурсы, ограничения и политики перезапуска.md",
     "title": "8. Ресурсы, ограничения и политики перезапуска",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a4be8a05556e63a4b881025d6ab58a58149e385a14065690af7ba39744bc7c0a",
+    "sha256": "5329bf4ae5d1ce4bad9f70f06f7c2974106383ab351db87ac1ef6aed5db2aeeb",
     "lines": 169
   },
   {
@@ -9044,8 +9044,8 @@
     "title": "9. Rootless Docker и безопасность",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4bff138a216ad9558e3543fbc7228332bafa6198e829d0eb356919606da42656",
-    "lines": 157
+    "sha256": "0e4ac612b4dd40a223c31f5c5839f951a6c7cd666f7c2029d819243be833cf47",
+    "lines": 255
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md",

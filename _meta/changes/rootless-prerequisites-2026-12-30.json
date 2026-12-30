@@ -1,0 +1,16 @@
+{
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/9. Rootless Docker и безопасность.md",
+  "section": "2. Предпосылки rootless",
+  "other_sections_preserved": true,
+  "bash_blocks": 6,
+  "syntax_errors": [],
+  "link_check_exit_code": 0,
+  "index_stale": false,
+  "commands_executed": false,
+  "sources": [
+    "https://docs.docker.com/engine/security/rootless/",
+    "https://docs.docker.com/engine/security/rootless/uid-gid-mapping/",
+    "https://docs.docker.com/engine/security/rootless/tips/",
+    "https://docs.docker.com/engine/security/rootless/troubleshoot/"
+  ]
+}
