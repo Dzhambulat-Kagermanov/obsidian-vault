@@ -9,15 +9,15 @@
 | notes | 3571 |
 | with_content | 1027 |
 | empty | 2544 |
-| headings | 4761 |
-| text_blocks | 19303 |
+| headings | 4910 |
+| text_blocks | 19798 |
 | anchored_blocks | 2 |
 | folders | 549 |
-| nodes | 8883 |
-| edges | 13572 |
-| communities | 580 |
-| wikilinks | 1686 |
-| link_issues | 84 |
+| nodes | 9032 |
+| edges | 14838 |
+| communities | 564 |
+| wikilinks | 2802 |
+| link_issues | 83 |
 | duplicate_block_ids | 0 |
 | duplicate_numbers | 2 |
 
@@ -40,10 +40,10 @@ graph.html содержит все заметки и папки, без тыся
 
 ## Существующие проблемы
 
-Неподтверждённых/неоднозначных wikilinks: 84. Полный список с исходными строками: link-issues.json. Исходные заметки автоматически не исправлялись.
+Неподтверждённых/неоднозначных wikilinks: 83. Полный список с исходными строками: link-issues.json. Исходные заметки автоматически не исправлялись.
 
 - `missing_file`: 77
-- `missing_anchor`: 6
+- `missing_anchor`: 5
 - `ambiguous_file`: 1
 
 Отчёт диагностирует Markdown wikilinks. Внешние URL, Markdown-style links и ссылки на вложения не являются полной областью этой проверки.
