@@ -10,7 +10,7 @@
 | with_content | 1027 |
 | empty | 2544 |
 | headings | 4761 |
-| text_blocks | 19287 |
+| text_blocks | 19303 |
 | anchored_blocks | 2 |
 | folders | 549 |
 | nodes | 8883 |
