@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-30",
+  "rules": [
+    "Synced/AGENTS.md",
+    "Synced/_meta/NOTES_RULES.md"
+  ],
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/7. Docker Volumes и Bind Mounts.md",
+  "callouts": [
+    [
+      "note",
+      "Имя тома — не путь хоста"
+    ],
+    [
+      "tip",
+      "Подключение и копирование решают разные задачи"
+    ],
+    [
+      "warning",
+      "Новый образ не обновляет файлы в непустом томе"
+    ],
+    [
+      "warning",
+      "Readonly не замораживает данные для резервной копии"
+    ],
+    [
+      "danger",
+      "Удаление тома удаляет его данные"
+    ]
+  ],
+  "link_check_exit_code": 0,
+  "index_stale": false,
+  "source": "https://help.obsidian.md/callouts",
+  "obsidian_visual_check": false
+}
