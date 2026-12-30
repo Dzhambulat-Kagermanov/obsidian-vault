@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-30",
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/11. Docker API и автоматизация.md",
+  "lines": 599,
+  "code_blocks": {
+    "mermaid": 2,
+    "bash": 17,
+    "json": 1,
+    "python": 3
+  },
+  "syntax_errors": [],
+  "style_findings": [],
+  "incoming_link_files_updated": [],
+  "link_check_exit_code": 0,
+  "glossary_check_exit_code": 0,
+  "index_stale": false,
+  "engine_requests_executed": false,
+  "containers_started": false,
+  "sources": [
+    "https://docs.docker.com/reference/api/engine/",
+    "https://docs.docker.com/reference/api/engine/sdk/examples/",
+    "https://docs.docker.com/reference/api/engine/version/v1.45.yaml",
+    "https://docs.docker.com/engine/security/protect-access/",
+    "https://docker-py.readthedocs.io/en/stable/client.html",
+    "https://docker-py.readthedocs.io/en/stable/containers.html"
+  ]
+}

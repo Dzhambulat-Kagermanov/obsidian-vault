@@ -8892,8 +8892,8 @@
     "title": "Глоссарий",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1fee7cb3f878836815f74ce3f6032ccb80395e48b92a15b6d25b977fcef95303",
-    "lines": 2724
+    "sha256": "d85f6c9c3e9f782577d740f2f6e65969a5079a920df2c75c01ffaaf820978191",
+    "lines": 2732
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/1. Виртуализация VM и контейнеризация.md",
@@ -9036,32 +9036,32 @@
     "title": "8. Ресурсы, ограничения и политики перезапуска",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5329bf4ae5d1ce4bad9f70f06f7c2974106383ab351db87ac1ef6aed5db2aeeb",
-    "lines": 169
+    "sha256": "ed63c3d14109741ac823ed8992abe8b8e8de61f42d8753bb6e2dd9b0e442b8f5",
+    "lines": 168
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/9. Rootless Docker и безопасность.md",
     "title": "9. Rootless Docker и безопасность",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "cd13d6da3864d71abdd996a948f277abd680aa6d56baa3b55c19dd2e09bd144f",
-    "lines": 304
+    "sha256": "e25371d08ae777a5be164188334b57403844458b849ac373bfe63eafb87441a6",
+    "lines": 303
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md",
     "title": "10. Логирование и мониторинг Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "af7b47c9e746d16507063b95362a7d2ecb7f7aad01250b7376b2c6f5db96f60e",
-    "lines": 136
+    "sha256": "7b1158ddf79c168762b23e342be766c3a144fad59cf29ef1b4e687e3f26a0e8a",
+    "lines": 135
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/11. Docker API и автоматизация.md",
     "title": "11. Docker API и автоматизация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "726242bf1b9b73e89f20915d17f90e500f962952d0be268792852b7adce0c9b1",
-    "lines": 115
+    "sha256": "0e09053abf6b4b710b0840b6f3cacb86eebbc89026b19947a7c38703710bebc9",
+    "lines": 599
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/12. Обновление и обслуживание Docker Engine.md",
