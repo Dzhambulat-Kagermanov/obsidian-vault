@@ -8980,8 +8980,8 @@
     "title": "1. Архитектура и компоненты Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c6bf9b8c7cd328c8a8dbb07ce7fe75d3ad3a2401ca09a0ec0351d3c5db0cfc6d",
-    "lines": 140
+    "sha256": "e53fc709a26e6773acd012323e82e3e2c1c30c20951d5c9cf9bc1a5064f0b01f",
+    "lines": 344
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/2. Установка и настройка Docker Engine.md",
@@ -9060,8 +9060,8 @@
     "title": "11. Docker API и автоматизация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0e09053abf6b4b710b0840b6f3cacb86eebbc89026b19947a7c38703710bebc9",
-    "lines": 599
+    "sha256": "98d3c00ce20a5c4beffee671b47ac98d7875abd227462916ce9def749e98ea60",
+    "lines": 598
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/12. Обновление и обслуживание Docker Engine.md",

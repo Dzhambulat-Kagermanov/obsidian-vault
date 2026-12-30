@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-30",
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура и компоненты Docker.md",
+  "old_h2_preserved": true,
+  "bash_blocks": 6,
+  "bash_errors": [],
+  "style_findings": [],
+  "mermaid_diagrams": 3,
+  "link_check_exit_code": 0,
+  "index_stale": false,
+  "commands_executed": false,
+  "sources": [
+    "https://docs.docker.com/engine/",
+    "https://docs.docker.com/reference/api/engine/",
+    "https://docs.docker.com/engine/daemon/",
+    "https://docs.docker.com/engine/storage/containerd/",
+    "https://docs.docker.com/build/buildkit/",
+    "https://docs.docker.com/engine/daemon/live-restore/"
+  ]
+}
