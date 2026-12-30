@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-30",
+  "notes": [
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура и компоненты Docker.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": true,
+      "intro_paragraphs": 2,
+      "body_sha256": "7fa4020283bf3f5f4bb658720dd5536b823c4c4f5d4b92c4859758c27182c243"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/2. Установка и настройка Docker Engine.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "0b58848f932b37eb802cf71106a039ca86b9821a437178804b0e59692d37d2fd"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/3. Docker CLI и управление контейнерами.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 3,
+      "body_sha256": "42b72e33d8371b95d232b80ab182fa03d9a8bdf89b012c344e16f49acb0e1fcf"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/4. Docker Images и управление образами.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": true,
+      "intro_paragraphs": 2,
+      "body_sha256": "f16b8a1f96589666cedef46a1740500fd041850e75a1da8ef3f2854abfe8d811"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/5. Dockerfile и сборка образов.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": true,
+      "intro_paragraphs": 2,
+      "body_sha256": "4035525ed2fc3930752fd1b99b981f3ff161039f9e52d11d6f358613d78e17ad"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/6. Docker BuildKit и Buildx.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": true,
+      "intro_paragraphs": 2,
+      "body_sha256": "6b26f5292e3bf4b38299961db59630fbba6842f542c5719287fa8e54bfceb3a7"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/7. Docker Volumes и Bind Mounts.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": true,
+      "intro_paragraphs": 2,
+      "body_sha256": "56466727c45e5e2776197a2efb51860f0e5076412e4665fac9d86267c447391c"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/8. Ресурсы, ограничения и политики перезапуска.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": true,
+      "intro_paragraphs": 2,
+      "body_sha256": "a081f51d66d4c857ac969f7fb1ad7d53a4cd5c2cdaa41072746732e6509a8068"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/9. Rootless Docker и безопасность.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": true,
+      "intro_paragraphs": 2,
+      "body_sha256": "de63ba60c54b1a51ecd4b6473e367be5a7603d9d8bfe58d9fffe3d4c1a4c1119"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "258e10b5a14cf96a11d39bf32dd989d564f10fcb9564319f076aa7926a567de5"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/11. Docker API и автоматизация.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "37b29dbbb0c68e8bf3552b1c92cd6acfbaf1daa8b71a4aa7b8135ce8e7701d89"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/12. Обновление и обслуживание Docker Engine.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "a7b2101e7120d7265dda07e79d663650e07e978944e0218fd1a76449ab43f6b9"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/13. Troubleshooting Docker.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "72135807c602f4b187ae037dc71911e61e5a737225691ef006d32a56070a5591"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/1. Архитектура и принципы работы.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "c8466329fbbc03c85f2380cd1d4cfc8bc64d5a1f1e7779257ee6f92d898be59e"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/2. Структура compose.yaml.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "793e498a736ea6fdf1ccd5ba8cfe81c1159082d3b927db9203458bc871d694b1"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/3. Services, Networks и Volumes.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "47e0bae6c1b81c9c83237f41b8676c5b29c99e8ac08c3784397627cacf4d5f85"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/4. Переменные окружения и Secrets.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "9a50cdb3e08fd544cfc4fee5f3809bd9249d7f35b469a6c060d27e7b14a961d6"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/5. Healthchecks, Dependencies и Restart Policies.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "69475daeb4a748a609bdb9d54fc00167495a79ac97d96cd970e164f7dd6aa83f"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/6. Profiles, Overrides и несколько Compose-файлов.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "9d7212d5762eed9f552dfbdd405ffc05a1f02887bc2a9f0fe9ec4a07a5547f1d"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/7. CLI и управление жизненным циклом.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "b377cddbf9536c04a15f6fc364c2a11380d66f27b3644b8c19ce181d09518c72"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/8. Безопасность и эксплуатация.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "2febaa9557923173efa80c128144aa819c632af85d0402f4cd919b46cf3af76f"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/9. Production-практики Docker Compose.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "c58938aa874ee64c124fdaec750ca8b2adc2b74b5b71d7d1163d9862e4731dad"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/1. Сетевая архитектура Docker.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "f2921c142aa376dd33ed2321b0193d3139e0747d8f052adc9ee8fca5eea5148a"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/2. Bridge, Host и None.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "def01ad43891a91d01cd9a7c39dd5bc5a6b5d3f9c210bf9b219d77840dc761e9"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/3. User-Defined Networks и DNS.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "e91c9f874ea8d4187a5394ac9cd9b163be59ac46c1bb02999e202d250676635d"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/4. Публикация портов, NAT и маршрутизация.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "449b0e57fce9adb3964322449e3ec817e2c14ba4e1a7e5209e105e8bfa7e2147"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/5. Overlay, Macvlan и IPvlan.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "88900e144f4574d59fc9082871da08308f20708e5ccd1e09ff962a1840a2df48"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/6. IPv6 и сетевые ограничения.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "ae898fdb823048f82465a3c0f300597516ff5bef618139888f5e4a1669a2a7e8"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/7. Безопасность и Troubleshooting.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "2a7aaf2272e7b3ac97ad085a08c69d538adae2a2845f345855cb1a0b66da0b5b"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/1. Архитектура containerd.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "b41e9de920f17016c50265f42a3b9aab5960554747861da883b4e8bf534ba64a"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/2. Container Runtime Interface.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "45735de0aa8ec89640e85cecdce6df395764e528ae8879558ac60ffc7af78808"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/3. Установка и конфигурация containerd.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "b2b6c3cec0f4ca705f2b0f3e591d789f7ad9e4181e14420cfd822b85d6fb1396"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/4. runc, containerd-shim и OCI Runtime.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "8f65c9921b313b4126f0f4a3eb666d7191d528c9b8278af4499250f8f0d14f2c"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/5. ctr, nerdctl и crictl.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "b5fb66356b74159b93159252ad804848d993d2748426caa4a8dea890687d7bee"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/6. Интеграция containerd с Kubernetes.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "1db862789b46898dae43d4dc4a98457c6d04d2e2bb6d660b273972ae8193ecf1"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/7. Безопасность и управление ресурсами.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "1d90a6597c7f4cf57f83a063f38b0f86b004f261b5913454f6c54e73d750eb5d"
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/8. Диагностика и Troubleshooting.md",
+      "body_preserved": true,
+      "existing_headings_preserved": true,
+      "h1_added": false,
+      "intro_paragraphs": 2,
+      "body_sha256": "f12e822bc0ac289d45c4ecbc33a8e2527b97181a8402a6839b93fa4165b33b59"
+    }
+  ],
+  "changed_files": [
+    "Synced/AGENTS.md",
+    "Synced/_meta/NOTES_RULES.md",
+    "Synced/_meta/Шаблон заметки.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура и компоненты Docker.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/2. Установка и настройка Docker Engine.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/3. Docker CLI и управление контейнерами.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/4. Docker Images и управление образами.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/5. Dockerfile и сборка образов.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/6. Docker BuildKit и Buildx.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/7. Docker Volumes и Bind Mounts.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/8. Ресурсы, ограничения и политики перезапуска.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/9. Rootless Docker и безопасность.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/11. Docker API и автоматизация.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/12. Обновление и обслуживание Docker Engine.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/13. Troubleshooting Docker.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/1. Архитектура и принципы работы.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/2. Структура compose.yaml.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/3. Services, Networks и Volumes.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/4. Переменные окружения и Secrets.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/5. Healthchecks, Dependencies и Restart Policies.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/6. Profiles, Overrides и несколько Compose-файлов.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/7. CLI и управление жизненным циклом.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/8. Безопасность и эксплуатация.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/9. Production-практики Docker Compose.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/1. Сетевая архитектура Docker.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/2. Bridge, Host и None.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/3. User-Defined Networks и DNS.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/4. Публикация портов, NAT и маршрутизация.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/5. Overlay, Macvlan и IPvlan.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/6. IPv6 и сетевые ограничения.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/7. Безопасность и Troubleshooting.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/1. Архитектура containerd.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/2. Container Runtime Interface.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/3. Установка и конфигурация containerd.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/4. runc, containerd-shim и OCI Runtime.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/5. ctr, nerdctl и crictl.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/6. Интеграция containerd с Kubernetes.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/7. Безопасность и управление ресурсами.md",
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/8. Диагностика и Troubleshooting.md",
+    "Synced/_meta/Состояние работы.md"
+  ],
+  "new_link_issues": [],
+  "link_check_codes": {
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура и компоненты Docker.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/2. Установка и настройка Docker Engine.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/3. Docker CLI и управление контейнерами.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/4. Docker Images и управление образами.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/5. Dockerfile и сборка образов.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/6. Docker BuildKit и Buildx.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/7. Docker Volumes и Bind Mounts.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/8. Ресурсы, ограничения и политики перезапуска.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/9. Rootless Docker и безопасность.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/11. Docker API и автоматизация.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/12. Обновление и обслуживание Docker Engine.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/13. Troubleshooting Docker.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/1. Архитектура и принципы работы.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/2. Структура compose.yaml.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/3. Services, Networks и Volumes.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/4. Переменные окружения и Secrets.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/5. Healthchecks, Dependencies и Restart Policies.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/6. Profiles, Overrides и несколько Compose-файлов.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/7. CLI и управление жизненным циклом.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/8. Безопасность и эксплуатация.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/9. Production-практики Docker Compose.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/1. Сетевая архитектура Docker.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/2. Bridge, Host и None.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/3. User-Defined Networks и DNS.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/4. Публикация портов, NAT и маршрутизация.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/5. Overlay, Macvlan и IPvlan.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/6. IPv6 и сетевые ограничения.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/7. Безопасность и Troubleshooting.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/1. Архитектура containerd.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/2. Container Runtime Interface.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/3. Установка и конфигурация containerd.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/4. runc, containerd-shim и OCI Runtime.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/5. ctr, nerdctl и crictl.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/6. Интеграция containerd с Kubernetes.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/7. Безопасность и управление ресурсами.md": 0,
+    "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/8. Диагностика и Troubleshooting.md": 0
+  },
+  "index_stale": false,
+  "backup_directory": "Synced/.tools/backups/introductions-2026-12-30"
+}
