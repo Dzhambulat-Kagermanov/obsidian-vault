@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-30",
+  "notes": [
+    {
+      "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/12. Обновление и обслуживание Docker Engine.md",
+      "lines": 322,
+      "old_h2_preserved": true,
+      "code_blocks": {
+        "bash": 11,
+        "json": 1
+      },
+      "bash_errors": [],
+      "style_findings": [],
+      "commands_executed": false,
+      "link_check_exit_code": 0
+    },
+    {
+      "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/13. Troubleshooting Docker.md",
+      "lines": 378,
+      "old_h2_preserved": true,
+      "code_blocks": {
+        "mermaid": 1,
+        "bash": 17
+      },
+      "bash_errors": [],
+      "style_findings": [],
+      "commands_executed": false,
+      "link_check_exit_code": 0
+    }
+  ],
+  "new_link_issues": [],
+  "index_stale": false,
+  "sources": [
+    "https://docs.docker.com/engine/install/ubuntu/",
+    "https://docs.docker.com/engine/daemon/live-restore/",
+    "https://docs.docker.com/engine/daemon/troubleshoot/",
+    "https://docs.docker.com/engine/daemon/logs/",
+    "https://docs.docker.com/reference/cli/dockerd/",
+    "https://docs.docker.com/engine/manage-resources/pruning/",
+    "https://docs.docker.com/engine/logging/configure/"
+  ]
+}

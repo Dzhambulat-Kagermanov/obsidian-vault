@@ -8980,8 +8980,8 @@
     "title": "1. Архитектура и компоненты Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e53fc709a26e6773acd012323e82e3e2c1c30c20951d5c9cf9bc1a5064f0b01f",
-    "lines": 344
+    "sha256": "436681c650234c056924aa8ed22556bb952e11def40e9011c7c0d3db7709f454",
+    "lines": 343
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/2. Установка и настройка Docker Engine.md",
@@ -9068,16 +9068,16 @@
     "title": "12. Обновление и обслуживание Docker Engine",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "bf10b65287137da6d450b4977f4932227a6e1d89b7802c064fec133a798e44bd",
-    "lines": 135
+    "sha256": "f53f2f5db2b46e09ab289d7b82bb6ee931180356b4a143ed0ebe44f24a990a64",
+    "lines": 322
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/13. Troubleshooting Docker.md",
     "title": "13. Troubleshooting Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "7f93e2c3a7f1fc7eb1d720620fe99b02941b984f5f684fb2f074e11ffa032419",
-    "lines": 146
+    "sha256": "0840bf4260ddc36353a2a34b169ee88493fa1a4b5c0b7f66472e824c020e7aea",
+    "lines": 378
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/1. Архитектура и принципы работы.md",
