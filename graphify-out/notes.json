@@ -9028,8 +9028,8 @@
     "title": "7. Docker Volumes и Bind Mounts",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dc4b76009dff90aa17da6c993b95aa8052d590c64eea53f8d999cdb8559604c0",
-    "lines": 498
+    "sha256": "c62658a15833a5e6378d4ae76569c9ba9d91f559e68097a3f5862c6c23ad4270",
+    "lines": 529
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/8. Ресурсы, ограничения и политики перезапуска.md",
