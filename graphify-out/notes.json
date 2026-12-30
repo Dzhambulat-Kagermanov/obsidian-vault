@@ -8892,7 +8892,7 @@
     "title": "Глоссарий",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3b7d35de8fac73f0a2ed45f8bff9ecd894fee8d0693c92065a5b4aaf4c14f6c7",
+    "sha256": "1fee7cb3f878836815f74ce3f6032ccb80395e48b92a15b6d25b977fcef95303",
     "lines": 2724
   },
   {
@@ -9044,15 +9044,15 @@
     "title": "9. Rootless Docker и безопасность",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0e4ac612b4dd40a223c31f5c5839f951a6c7cd666f7c2029d819243be833cf47",
-    "lines": 255
+    "sha256": "cd13d6da3864d71abdd996a948f277abd680aa6d56baa3b55c19dd2e09bd144f",
+    "lines": 304
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md",
     "title": "10. Логирование и мониторинг Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d4340539cd95d47ac21a3a41ee11b2ec052215ba17c0f3dc1e857000d7b96d57",
+    "sha256": "af7b47c9e746d16507063b95362a7d2ecb7f7aad01250b7376b2c6f5db96f60e",
     "lines": 136
   },
   {
