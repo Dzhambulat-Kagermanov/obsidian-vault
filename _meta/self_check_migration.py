@@ -110,7 +110,7 @@ def main():
             else:
                 pos=max(z['end'] for z in qs)
                 # Keep footer tags after the answer section for files with no following heading.
-                tail=re.search(r'(?m)^#[\wа-яА-Я][^\n]*$',s[max(z['content_start'] for z in qs):pos])
+                tail=re.search(r'(?m)^(?:#[\wа-яА-Я][^\n]*|\*\*Теги:?\*\*[^\n]*|Термины:[^\n]*)$',s[max(z['content_start'] for z in qs):pos])
                 if tail:
                     pos=max(z['content_start'] for z in qs)+tail.start()
                     prefix=s[:pos].rstrip()
