@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "note": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/2. Установка, инициализация и управление кластером.md",
+  "scenario": "Ubuntu Server 24.04 LTS amd64, Bash, systemd, PostgreSQL 18 from PGDG",
+  "characters": 34093,
+  "blocks": {"bash": 26, "sql": 2, "mermaid": 1, "text": 3},
+  "glossary_entries_added": ["initdb", "Локаль (locale)", "Контрольные суммы страниц PostgreSQL", "systemd", "Peer authentication (PostgreSQL)"],
+  "verification": {
+    "bash_syntax": "26 of 26 passed Git Bash bash -n; commands were not executed",
+    "note_links": "0 issues; 0 duplicate block IDs",
+    "glossary_links": "0 issues; 0 duplicate block IDs",
+    "new_glossary_headings": "each occurs once; pre-existing Peer refers to a failover protocol partner",
+    "minimum_characters": "passed",
+    "fences": "64 fence lines; balanced",
+    "replacement_characters": 0,
+    "impersonal_style": "reviewed; automated scan found no first/second-person forms searched",
+    "self_check": "14 questions mapped to explanations in the note",
+    "graph_build": "completed; 83 global link issues remain outside the checked files"
+  },
+  "self_check_sections": {
+    "1": [1, 4], "2": [3, 7], "3": [2, 4], "4": [1, 4],
+    "5": [4], "6": [4], "7": [6], "8": [6], "9": [7],
+    "10": [7], "11": [8], "12": [9], "13": [4, 10], "14": [8, 11]
+  },
+  "not_performed": ["Linux package installation", "PostgreSQL server execution", "SQL execution", "Linux reboot and autostart validation", "Mermaid rendering"],
+  "sources": [
+    "https://www.postgresql.org/download/linux/ubuntu/",
+    "https://www.postgresql.org/docs/18/app-initdb.html",
+    "https://www.postgresql.org/docs/18/creating-cluster.html",
+    "https://www.postgresql.org/docs/18/manage-ag-templatedbs.html",
+    "https://www.postgresql.org/docs/18/locale.html",
+    "https://www.postgresql.org/docs/18/checksums.html",
+    "https://www.postgresql.org/docs/18/server-start.html",
+    "https://www.postgresql.org/docs/18/server-shutdown.html",
+    "https://www.postgresql.org/docs/18/app-pg-ctl.html",
+    "https://www.postgresql.org/docs/18/app-pg-isready.html",
+    "https://www.postgresql.org/docs/18/auth-peer.html",
+    "https://manpages.debian.org/trixie/postgresql-common/pg_createcluster.1.en.html",
+    "https://manpages.debian.org/trixie/postgresql-common/pg_ctlcluster.1.en.html",
+    "https://manpages.debian.org/trixie/postgresql-common/pg_lsclusters.1.en.html",
+    "https://manpages.debian.org/trixie/postgresql-common/pg_dropcluster.1.en.html"
+  ]
+}
