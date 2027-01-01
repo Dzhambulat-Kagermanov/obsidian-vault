@@ -9084,7 +9084,7 @@
     "title": "1. Архитектура и принципы работы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "74b81526dbf2e4461552feace859bbf9b0ae8855959761681baa20b08b37333d",
+    "sha256": "720b1141f2c18dc836c7968e5c6a419bff3f9bcc714faa450b3a4bbe62499879",
     "lines": 150
   },
   {
@@ -9092,15 +9092,15 @@
     "title": "2. Структура compose.yaml",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "eb7fdf4c44c5e7395fa34fe64d94701b2959a3b1cc9a0e13db3cacc61e902041",
-    "lines": 232
+    "sha256": "c516e884423c4f6e1a27613d4b7a74a6b489ed07c612b73c5b541e50e1393e55",
+    "lines": 286
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/3. Services, Networks и Volumes.md",
     "title": "3. Services, Networks и Volumes",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b76257661089eae6711c720535e3875aa72b4339f7b954dab40bfac9ec218a64",
+    "sha256": "e8f33e51eac8696bc018422c9983cef67906a884f77a9c97cc063d7dccccaeb3",
     "lines": 181
   },
   {
@@ -9108,7 +9108,7 @@
     "title": "4. Переменные окружения и Secrets",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1dc72045b55b6751b5d55ecdee256650b5cf13db6c0a1e7b312d6abd48a1b44f",
+    "sha256": "850b62d248288ee75de19a46c2fbadaaaad0e49047bc0ac370b51e240b204038",
     "lines": 168
   },
   {
