@@ -4116,7 +4116,7 @@
     "title": "4. Управление жизненным циклом",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a893e13bb1331774beeb074f5ee3b1e4d767137f0aa2553c747b7e3f1c152330",
+    "sha256": "84f74cedb427e1fdfe6c6488e05ef0202859a372f97f80572e678a0ca83932c1",
     "lines": 348
   },
   {
@@ -4156,7 +4156,7 @@
     "title": "5. Certbot и acme.sh — ACME-клиенты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f39cdcf377a2f61d2f0cff1e53168a8523c29a7ecb5bd1c059a4a2096b420b20",
+    "sha256": "2bd4050cf85bfb24dc1134b749b43409ac39d55cdc0d963eb877f2c03d2bcb04",
     "lines": 810
   },
   {
@@ -4352,20 +4352,12 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "4d1c4e5254a7a5ea1977b865b69a9a5b4179e0a25ad2601ca5af1cf685f139e3",
-    "lines": 41
-  },
-  {
     "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/1. Назначение и архитектура PostgreSQL.md",
     "title": "1. Назначение и архитектура PostgreSQL",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b5c07fec468fcd961f2b35578f651346355821336e11f4d8aa715d5c0d87f681",
-    "lines": 1
+    "sha256": "5e3bf633271e3b6d655c747d60ae9b0cc63ea0603bdeebe0b396101930fe1294",
+    "lines": 364
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/2. Установка, инициализация и управление кластером.md",
@@ -4560,14 +4552,6 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "20c6a3103d1a977164981190d5013c8358b735c911456f0b36a11603e66ab76c",
-    "lines": 31
-  },
-  {
     "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/2. MySQL и MariaDB/1. Архитектура и движки хранения.md",
     "title": "1. Архитектура и движки хранения",
     "area": "DevOps",
@@ -4694,14 +4678,6 @@
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "5a1314df2d17b7944aa1b23faa56b2ea3d601ba5aff8a165960c50206a816946",
-    "lines": 34
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/2. Key-Value и кэширование/1. Redis/1. Архитектура, сценарии и границы применения.md",
@@ -4872,14 +4848,6 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "2f3ec37e60b4e15feb3aedc0c6b7bb7f6ff4f66c6cdeab50ece80fe85c367122",
-    "lines": 33
-  },
-  {
     "path": "Synced/DevOps/Базы данных и хранилища/3. Документные СУБД/1. MongoDB/1. Архитектура и компоненты.md",
     "title": "1. Архитектура и компоненты",
     "area": "DevOps",
@@ -5040,14 +5008,6 @@
     "lines": 1
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "bcc8728b6cf6dc0d9ed87b09b30b93b2963c7a747e1d54ec9c4cb96ed769c34a",
-    "lines": 32
-  },
-  {
     "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/1. InfluxDB/1. Архитектура, поколения и редакции InfluxDB.md",
     "title": "1. Архитектура, поколения и редакции InfluxDB",
     "area": "DevOps",
@@ -5192,14 +5152,6 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "8a37e3185fa73eae42d4e71425eeda983bf21f816f9251b4372177b8ce5726b1",
-    "lines": 20
-  },
-  {
     "path": "Synced/DevOps/Базы данных и хранилища/4. СУБД временных рядов/2. TimescaleDB/1. Назначение и архитектура расширения.md",
     "title": "1. Назначение и архитектура расширения",
     "area": "DevOps",
@@ -5262,14 +5214,6 @@
     "has_content": true,
     "sha256": "4de0dddbcaf5487fae94e61731b0101781bbf5c735c7e3bc695c5eb315edd986",
     "lines": 1
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "46c1c3a88db322f79ef70142ef4cd9bd2b31fff5bcff1513d6fa7894223dbbb0",
-    "lines": 36
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/5. Аналитические СУБД/1. ClickHouse/1. Назначение, архитектура и сценарии OLAP.md",
@@ -5448,14 +5392,6 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "de49595f7c4a72485006f9adc1ae0e0406ab947712d89a8973f19105583781a7",
-    "lines": 13
-  },
-  {
     "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/0. Основы хранения/1. Блочное, файловое и объектное хранение.md",
     "title": "1. Блочное, файловое и объектное хранение",
     "area": "DevOps",
@@ -5510,14 +5446,6 @@
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "40e75db6c85895489f65c3bda7e31e6322121b7a3d2da58c3410fba110176132",
-    "lines": 32
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/1. MinIO/1. Архитектура, редакции и совместимость.md",
@@ -5678,14 +5606,6 @@
     "has_content": true,
     "sha256": "e96fd47ad6de6dfa2fdfef8f7f976f9ba268064b8c859bfae2cfe9d2d1359af9",
     "lines": 1
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "ba33ef714a802034ca548147450914c410b6613f7d8e33d853ad397d42ec9878",
-    "lines": 34
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/2. Ceph/1. Архитектура RADOS и интерфейсы хранения.md",
@@ -5864,14 +5784,6 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "ddce1cd62e5103d24afad7201d5e0560e43afdff4ee0c54cdc113ab196e38b0c",
-    "lines": 19
-  },
-  {
     "path": "Synced/DevOps/Базы данных и хранилища/6. Системы хранения данных/3. GlusterFS/1. Архитектура, сценарии и ограничения.md",
     "title": "1. Архитектура, сценарии и ограничения",
     "area": "DevOps",
@@ -5976,14 +5888,6 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/0. Принципы миграций/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "3d9541e0e0ca71d9c1cc649ab5662e6591b7dfc2e2b225587ff457cf372025d3",
-    "lines": 11
-  },
-  {
     "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/0. Принципы миграций/1. Версионирование схем и проблемы ручных изменений.md",
     "title": "1. Версионирование схем и проблемы ручных изменений",
     "area": "DevOps",
@@ -6022,14 +5926,6 @@
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/1. Liquibase/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "a3830b5b9caead2040d0d35c52fecab24bb596df62608effd8c50469547d075b",
-    "lines": 11
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/1. Liquibase/1. Архитектура, установка и подключение к БД.md",
@@ -6072,14 +5968,6 @@
     "lines": 0
   },
   {
-    "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/2. Flyway/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "cd84a27b2076f69b5e8942ebb49b7c7a33824be732693f7a0a0c52acfe02dba8",
-    "lines": 11
-  },
-  {
     "path": "Synced/DevOps/Базы данных и хранилища/7. Схемы и миграции/2. Flyway/1. Назначение, установка и конфигурация.md",
     "title": "1. Назначение, установка и конфигурация",
     "area": "DevOps",
@@ -6118,14 +6006,6 @@
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "ef3eaf2b8d279273be3591ed74c203c62763dd7a896a55aae01703007f67f33a",
-    "lines": 14
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/0. Общие принципы/1. Доступность, RPO, RTO и выбор топологии.md",
@@ -6190,14 +6070,6 @@
     "has_content": false,
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "lines": 0
-  },
-  {
-    "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/0. План изучения.md",
-    "title": "0. План изучения",
-    "area": "DevOps",
-    "has_content": true,
-    "sha256": "fd797c8ba1317e4e8dd53fd0cc5f21851da309729251697b3c4fe852665c1c4c",
-    "lines": 14
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/8. Эксплуатация и высокая доступность/1. Patroni/1. Архитектура и взаимодействие с PostgreSQL.md",
@@ -8892,8 +8764,8 @@
     "title": "Глоссарий",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "59b773f20ed50c5e86f38ea73456ca45e03055581225ba5e60acc5de09d295eb",
-    "lines": 2752
+    "sha256": "ea8f6b9957b16640df92e97b05e429d80795b6a28792abd85b295f650f4ed595",
+    "lines": 2800
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/1. Виртуализация VM и контейнеризация.md",
@@ -9084,7 +8956,7 @@
     "title": "1. Архитектура и принципы работы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "af4559dbffca81ea2c8337c95c6d1c0dfa3fc1f18158f7dcfbcd828652cdfac1",
+    "sha256": "2937f48eebae9e46204903fd6fae6528e92d8df4286248e1213a9e1d915ef7e8",
     "lines": 166
   },
   {
@@ -9092,8 +8964,8 @@
     "title": "2. Структура compose.yaml",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "51ba4759d0ff29b5a5f901cfec011a0152759dd8aba8346dd62d54084d4f6f26",
-    "lines": 286
+    "sha256": "8bf67789dffd46937753244231cc929bfabdd1a8faa46489978929b26563f708",
+    "lines": 287
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/3. Services, Networks и Volumes.md",
@@ -24572,7 +24444,7 @@
     "title": "13. Репликация и дополнительные контроллеры домена",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "391ff5f05506156dff88598dabcb981a4b6f7f459529c9599d744b9f26c3c06b",
+    "sha256": "ba71d55ad53b6f1083a03e9153f4f4b1fc834e7feff86f59f7e13edf8882454b",
     "lines": 1544
   },
   {
@@ -26644,8 +26516,8 @@
     "title": "0. Обход Enterprise",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "441040cc081452fc0246bedf8cfbbb4f4b2becae9ea0969407f0641ccf57c969",
-    "lines": 240
+    "sha256": "c56c14e601dad62cec2bc24dc1ae77a00144ca87d1784e2925401fa52b4ad9fd",
+    "lines": 367
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/1. Назначение и архитектура Infisical.md",

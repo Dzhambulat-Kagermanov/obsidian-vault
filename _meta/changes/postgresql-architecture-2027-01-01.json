@@ -1,0 +1,52 @@
+{
+  "date": "2027-01-01",
+  "note": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/1. Назначение и архитектура PostgreSQL.md",
+  "example_version": "PostgreSQL 18",
+  "characters": 34191,
+  "mermaid_blocks": 3,
+  "sql_blocks": 5,
+  "cli_blocks": 1,
+  "glossary_entries_added": 12,
+  "review": {
+    "minimum_length": "passed",
+    "introduction_and_closing_sections": "passed",
+    "impersonal_style": "passed",
+    "note_links_and_block_ids": "passed: 0 issues",
+    "glossary_links_and_block_ids": "passed: 0 issues",
+    "encoding_and_fence_balance": "passed",
+    "sql": "manual review against PostgreSQL documentation; not executed",
+    "mermaid": "source review only; not rendered",
+    "global_graph_issues": "build reported 83 link issues elsewhere; changed note and glossary have none"
+  },
+  "self_check_sections": {
+    "1": [1, 2],
+    "2": [2],
+    "3": [3],
+    "4": [4],
+    "5": [5, 9],
+    "6": [6],
+    "7": [7],
+    "8": [8],
+    "9": [9],
+    "10": [9],
+    "11": [9, 10],
+    "12": [11]
+  },
+  "sources": [
+    "https://www.postgresql.org/docs/18/tutorial-arch.html",
+    "https://www.postgresql.org/docs/18/tutorial-transactions.html",
+    "https://www.postgresql.org/docs/18/managing-databases.html",
+    "https://www.postgresql.org/docs/18/role-attributes.html",
+    "https://www.postgresql.org/docs/18/runtime-config-resource.html",
+    "https://www.postgresql.org/docs/18/overview.html",
+    "https://www.postgresql.org/docs/18/mvcc-intro.html",
+    "https://www.postgresql.org/docs/18/routine-vacuuming.html",
+    "https://www.postgresql.org/docs/18/wal-intro.html",
+    "https://www.postgresql.org/docs/18/wal-configuration.html",
+    "https://www.postgresql.org/docs/18/runtime-config-wal.html",
+    "https://www.postgresql.org/docs/18/storage-file-layout.html",
+    "https://www.postgresql.org/docs/18/warm-standby.html",
+    "https://www.postgresql.org/docs/18/monitoring-stats.html",
+    "https://www.postgresql.org/docs/18/app-psql.html"
+  ]
+}
