@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-01",
+  "note": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md",
+  "scope": "Полная переработка лекции с объяснением основных команд и понятий; четыре новых определения и два уточнения в центральном глоссарии.",
+  "preserved": "Все шесть исходных нумерованных H2-заголовков; путь и название заметки.",
+  "official_sources": [
+    "https://docs.docker.com/engine/logging/",
+    "https://docs.docker.com/reference/cli/docker/container/logs/",
+    "https://docs.docker.com/engine/logging/configure/",
+    "https://docs.docker.com/engine/logging/drivers/local/",
+    "https://docs.docker.com/engine/logging/drivers/json-file/",
+    "https://docs.docker.com/engine/logging/dual-logging/",
+    "https://docs.docker.com/reference/cli/docker/container/stats/",
+    "https://docs.docker.com/reference/cli/docker/container/inspect/",
+    "https://docs.docker.com/reference/cli/docker/system/events/",
+    "https://docs.docker.com/reference/dockerfile/#healthcheck",
+    "https://docs.docker.com/engine/daemon/logs/",
+    "https://docs.docker.com/reference/cli/dockerd/",
+    "https://docs.docker.com/engine/daemon/prometheus/",
+    "https://prometheus.io/docs/guides/cadvisor/",
+    "https://grafana.com/docs/alloy/latest/reference/components/loki/loki.source.docker/"
+  ],
+  "verification": {
+    "navigation_build": "Passed",
+    "note_links_and_duplicate_ids": "Passed: 0 issues",
+    "glossary_links_and_duplicate_ids": "Passed: 0 issues",
+    "bash_syntax": "21 fenced blocks parsed with tree-sitter-bash; no parse errors",
+    "json": "Two JSON examples parsed successfully",
+    "healthcheck": "Shell arguments decoded with shlex; nested Python parsed with ast; ports and logging options checked",
+    "runtime": "Docker containers were not started; commands and daemon configuration were not applied",
+    "mermaid": "Reviewed as text; not rendered in Obsidian"
+  },
+  "navigation_environment": {
+    "dependencies": "Restored from existing _meta/requirements-graphify.txt inside Synced/.tools/graphify",
+    "vendor": "Restored LF line endings in local vis-network.min.js; normalized bytes match the existing pinned SHA-384 exactly"
+  }
+}
