@@ -9084,8 +9084,8 @@
     "title": "1. Архитектура и принципы работы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2e86630ea8a3f8781a669c312ed5dd4e449e33f3d552786578a76bcef2b8181f",
-    "lines": 146
+    "sha256": "af4559dbffca81ea2c8337c95c6d1c0dfa3fc1f18158f7dcfbcd828652cdfac1",
+    "lines": 166
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/2. Структура compose.yaml.md",
@@ -9100,7 +9100,7 @@
     "title": "3. Services, Networks и Volumes",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3b59c813430ab0f019316c0ee912a2d1cffc4c609fd4dbc46b814dc7f6a124a9",
+    "sha256": "8c38c2ce8fb53b31d4e89a52fc407642d7d19025b0db859e37b27715a49655ff",
     "lines": 188
   },
   {
@@ -9108,15 +9108,15 @@
     "title": "4. Переменные окружения и Secrets",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1d3e96535f5a45121f4a7b4176c2f2cd1970bb2056485cc812a640bb32108307",
-    "lines": 175
+    "sha256": "934667677f0f919d1030eef42df68a0b9210d25312f7f66cb4c96faa3036e9b5",
+    "lines": 179
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/5. Healthchecks, Dependencies и Restart Policies.md",
     "title": "5. Healthchecks, Dependencies и Restart Policies",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f774675b48669995f1843317909bd4b92e3966ab262bb88e4213d66c73d380dd",
+    "sha256": "6e3693d83625e8a13cf8a842a2577385721ec9d850fa51db999c7ac6aac5303b",
     "lines": 175
   },
   {
@@ -9124,32 +9124,32 @@
     "title": "6. Profiles, Overrides и несколько Compose-файлов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "68c963d0ac8f481bf1bc88c03fa2fedf34fbefeee9c40d4985c27bd16b1a9027",
-    "lines": 165
+    "sha256": "dce05623b8e12afd658f88159db352c52209134918a1336aca10ed54de177eb3",
+    "lines": 199
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/7. CLI и управление жизненным циклом.md",
     "title": "7. CLI и управление жизненным циклом",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ab5a04c93521c7b1d774075968f55faab24df6d1b0c3c03fa13e315575dbe044",
-    "lines": 172
+    "sha256": "1d2e2d20910866e5096bd262c9295b966877e161f2beaf7271d591e114d3abc4",
+    "lines": 186
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/8. Безопасность и эксплуатация.md",
     "title": "8. Безопасность и эксплуатация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "74ae877c0bba98e39789445cc6e02cd1102ba0f7f8893758243682b365074ceb",
-    "lines": 145
+    "sha256": "44d12676c903a81049d185cb0feb72be926af2b59d435e8ce13367c6775e8936",
+    "lines": 157
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/9. Production-практики Docker Compose.md",
     "title": "9. Production-практики Docker Compose",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ddc248fd9c7b3e65f5e56e4a4cad43e9134220ae204f74320b0dba22445eda77",
-    "lines": 159
+    "sha256": "ae4cdd073b843e0ef86b7c1cabb06551b7acad234fa4071969f7cc71cf21e9f7",
+    "lines": 183
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/1. Сетевая архитектура Docker.md",

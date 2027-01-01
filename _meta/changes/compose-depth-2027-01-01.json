@@ -1,0 +1,354 @@
+{
+  "date": "2027-01-01",
+  "minimum_characters": 14000,
+  "notes": [
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/1. Архитектура и принципы работы.md",
+      "characters_with_spaces": 15131,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Чем описание сервиса отличается от созданного по нему контейнера?",
+          "answer_section": "1. Compose как модель приложения"
+        },
+        {
+          "number": 2,
+          "question": "Что продолжает работать после завершения команды up -d и какой компонент этим управляет?",
+          "answer_section": "2. Путь от YAML к контейнерам"
+        },
+        {
+          "number": 3,
+          "question": "Почему restart не применяет изменение конфигурации из YAML?",
+          "answer_section": "2. Путь от YAML к контейнерам"
+        },
+        {
+          "number": 4,
+          "question": "Зачем задавать имя проекта явно и почему это не устраняет конфликт одинаковых портов хоста?",
+          "answer_section": "3. Имена и изоляция проектов"
+        },
+        {
+          "number": 5,
+          "question": "Почему порядок запуска зависимостей не заменяет повторное подключение приложения после сбоя Redis?",
+          "answer_section": "4. Модель зависимостей"
+        },
+        {
+          "number": 6,
+          "question": "Что проверяет config --quiet и какие проблемы запуска остаются за пределами этой проверки?",
+          "answer_section": "6. Проверяемая конфигурация"
+        }
+      ]
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/2. Структура compose.yaml.md",
+      "characters_with_spaces": 18361,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Чем верхний volumes отличается от volumes внутри сервиса?",
+          "answer_section": "1.2. Как читать отступы"
+        },
+        {
+          "number": 2,
+          "question": "Как соотносятся build.context, Dockerfile и image у API?",
+          "answer_section": "4.1. Откуда берутся образ и команда запуска"
+        },
+        {
+          "number": 3,
+          "question": "Почему API использует cache:6379, а не localhost:6379?",
+          "answer_section": "4.2. Переменные, адреса и порты"
+        },
+        {
+          "number": 4,
+          "question": "Какие три части содержит публикация порта и на каком этапе подставляется API_PORT?",
+          "answer_section": "4.2. Переменные, адреса и порты"
+        },
+        {
+          "number": 5,
+          "question": "Почему read_only: true не мешает Redis сохранять данные в том?",
+          "answer_section": "4.3. Данные и доступ к файловой системе"
+        },
+        {
+          "number": 6,
+          "question": "Что обеспечивает service_healthy и почему оно не восстанавливает связь после будущего сбоя?",
+          "answer_section": "4.4. Готовность и перезапуск"
+        },
+        {
+          "number": 7,
+          "question": "Чем отличаются stop, start и down? При каком параметре down удаляется именованный том?",
+          "answer_section": "5. Завершение и данные"
+        },
+        {
+          "number": 8,
+          "question": "Почему успешный config --quiet не доказывает работоспособность приложения?",
+          "answer_section": "3. Запуск и проверка"
+        }
+      ]
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/3. Services, Networks и Volumes.md",
+      "characters_with_spaces": 15895,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Почему после пересоздания контейнера следует обращаться по имени сервиса, а не по сохранённому IP?",
+          "answer_section": "1. Services — экземпляры одного шаблона"
+        },
+        {
+          "number": 2,
+          "question": "Чем различаются ports и expose и почему отсутствие expose не запрещает связь в общей сети?",
+          "answer_section": "2. Networks и DNS"
+        },
+        {
+          "number": 3,
+          "question": "Чем отличаются подключения cache-data:/data и ./config:/config:ro?",
+          "answer_section": "3. Volumes и bind mounts"
+        },
+        {
+          "number": 4,
+          "question": "Откуда вычисляется относительный путь bind mount при объединении нескольких файлов?",
+          "answer_section": "3. Volumes и bind mounts"
+        },
+        {
+          "number": 5,
+          "question": "Кто создаёт и удаляет ресурс с external: true и что произойдёт при его отсутствии?",
+          "answer_section": "4. External и явные имена"
+        },
+        {
+          "number": 6,
+          "question": "Почему увеличение числа контейнеров БД с одним каталогом данных не создаёт репликацию?",
+          "answer_section": "5. Масштабирование и конфликты"
+        }
+      ]
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/4. Переменные окружения и Secrets.md",
+      "characters_with_spaces": 15072,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Почему значение из .env не обязательно появляется в окружении контейнера?",
+          "answer_section": "1. Два разных пространства переменных"
+        },
+        {
+          "number": 2,
+          "question": "Как различается результат ${VAR:-default} и ${VAR-default} при пустом VAR?",
+          "answer_section": "2. Подстановка и обязательные значения"
+        },
+        {
+          "number": 3,
+          "question": "Какое значение получит контейнер, если REDIS_HOST задан и в env_file, и в environment?",
+          "answer_section": "3. Приоритет environment контейнера"
+        },
+        {
+          "number": 4,
+          "question": "Что должно сделать приложение для использования Compose secret и почему один суффикс _FILE этого не обеспечивает?",
+          "answer_section": "4. Secrets как файлы"
+        },
+        {
+          "number": 5,
+          "question": "Почему файловый secret обычного Compose не защищён от администратора хоста как отдельное защищённое хранилище?",
+          "answer_section": "4. Secrets как файлы"
+        },
+        {
+          "number": 6,
+          "question": "Почему замена файла секрета может потребовать перечитывания или пересоздания контейнера?",
+          "answer_section": "5. Lifecycle секрета"
+        }
+      ]
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/5. Healthchecks, Dependencies и Restart Policies.md",
+      "characters_with_spaces": 15931,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Почему running и даже успешный healthcheck не всегда доказывают готовность обслужить нужный запрос?",
+          "answer_section": "1. Running, healthy и ready"
+        },
+        {
+          "number": 2,
+          "question": "Что ожидают service_started, service_healthy и service_completed_successfully?",
+          "answer_section": "2. Порядок и depends_on"
+        },
+        {
+          "number": 3,
+          "question": "Чем restart внутри depends_on отличается от restart на уровне сервиса?",
+          "answer_section": "2. Порядок и depends_on"
+        },
+        {
+          "number": 4,
+          "question": "Чем start_period отличается от фиксированной задержки перед проверками?",
+          "answer_section": "3. Healthcheck: команда и бюджет времени"
+        },
+        {
+          "number": 5,
+          "question": "Будет ли контейнер автоматически перезапущен обычным Engine только из-за unhealthy, если процесс продолжает работать?",
+          "answer_section": "4. Restart policy и нездоровый сервис"
+        },
+        {
+          "number": 6,
+          "question": "Что происходит с HTTP-ответом и состоянием API после остановки cache в примере и почему health меняется не мгновенно?",
+          "answer_section": "5. Проверка и управляемый отказ"
+        }
+      ]
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/6. Profiles, Overrides и несколько Compose-файлов.md",
+      "characters_with_spaces": 14433,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Чем профиль отличается от override-файла по влиянию на конфигурацию и выбор сервисов?",
+          "answer_section": "1. Зачем разделять конфигурацию"
+        },
+        {
+          "number": 2,
+          "question": "Почему добавление нового порта в override не обязательно удаляет старую публикацию?",
+          "answer_section": "2. Правила merge"
+        },
+        {
+          "number": 3,
+          "question": "Какие параметры API меняет compose.resources.yaml и какие остаются от базового файла?",
+          "answer_section": "3. Согласованный override примера"
+        },
+        {
+          "number": 4,
+          "question": "Почему явно указанный сервис probe можно запустить без включения всего профиля tools?",
+          "answer_section": "4. Profiles и явный запуск"
+        },
+        {
+          "number": 5,
+          "question": "Почему YAML-якорь не является импортом из другого файла?",
+          "answer_section": "5. Include, extends и YAML anchors"
+        },
+        {
+          "number": 6,
+          "question": "Какие входные данные кроме содержимого одного YAML нужны для воспроизводимого запуска?",
+          "answer_section": "6. Воспроизводимость запуска"
+        }
+      ]
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/7. CLI и управление жизненным циклом.md",
+      "characters_with_spaces": 15104,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Почему одинаковая команда с другим context или project name может затронуть другое окружение?",
+          "answer_section": "1. Контекст команды"
+        },
+        {
+          "number": 2,
+          "question": "Чем start и restart отличаются от up после изменения environment в YAML?",
+          "answer_section": "2. Создание и обновление"
+        },
+        {
+          "number": 3,
+          "question": "Когда нужен exec, а когда run, и что происходит с контейнером в каждом случае?",
+          "answer_section": "3. Exec и run"
+        },
+        {
+          "number": 4,
+          "question": "Зачем в примере разовой команды API явно переопределяется entrypoint?",
+          "answer_section": "3. Exec и run"
+        },
+        {
+          "number": 5,
+          "question": "Что сохраняют stop и down и какой параметр down удаляет именованные тома?",
+          "answer_section": "5. Stop, down и удаление данных"
+        },
+        {
+          "number": 6,
+          "question": "Почему remove-orphans с неполным набором файлов может удалить нужный сервис?",
+          "answer_section": "5. Stop, down и удаление данных"
+        }
+      ]
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/8. Безопасность и эксплуатация.md",
+      "characters_with_spaces": 15908,
+      "questions": [
+        {
+          "number": 1,
+          "question": "Почему незнакомый compose.yaml нужно проверять до запуска?",
+          "answer_section": "1. Границы доверия проекта"
+        },
+        {
+          "number": 2,
+          "question": "Чем опасны подключение Docker socket и запись в корневой каталог хоста?",
+          "answer_section": "2. Минимальные полномочия"
+        },
+        {
+          "number": 3,
+          "question": "Почему internal-сеть не заменяет аутентификацию приложения?",
+          "answer_section": "3. Сеть и публикация"
+        },
+        {
+          "number": 4,
+          "question": "Какие команды показывают фактический UID процесса и заданные ограничения контейнера?",
+          "answer_section": "4. Проверка фактической конфигурации"
+        },
+        {
+          "number": 5,
+          "question": "Почему разные имена проектов одного Engine не обеспечивают изоляцию недоверенных операторов?",
+          "answer_section": "6. Операционный доступ и аудит"
+        },
+        {
+          "number": 6,
+          "question": "Какие материалы и доступы должны сохраниться при потере единственного Compose-хоста?",
+          "answer_section": "6. Операционный доступ и аудит"
+        }
+      ]
+    },
+    {
+      "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/9. Production-практики Docker Compose.md",
+      "characters_with_spaces": 16917,
+      "questions": [
+        {
+          "number": 1,
+          "question": "При каком требовании к отказу сервера одного Compose-хоста недостаточно?",
+          "answer_section": "1. Условия применимости"
+        },
+        {
+          "number": 2,
+          "question": "Зачем собирать и проверять образ до развёртывания и почему добавление image не удаляет унаследованный build?",
+          "answer_section": "2. Отделение сборки от развёртывания"
+        },
+        {
+          "number": 3,
+          "question": "Какие проверки нужны перед up и после успешного ожидания --wait?",
+          "answer_section": "3. Минимальная процедура релиза"
+        },
+        {
+          "number": 4,
+          "question": "Почему после удаления столбца БД возврат старого образа может не восстановить работу?",
+          "answer_section": "4. Миграции и совместимость"
+        },
+        {
+          "number": 5,
+          "question": "Что требуется для blue-green кроме двух имён проектов?",
+          "answer_section": "5. Простой, blue-green и rollback"
+        },
+        {
+          "number": 6,
+          "question": "Почему резервные копии и доступ к registry должны сохраняться вне единственного хоста?",
+          "answer_section": "6. Эксплуатационная готовность"
+        }
+      ]
+    }
+  ],
+  "static_syntax": {
+    "bash": 22,
+    "yaml": 12
+  },
+  "compose_config": "Passed main example and merge result; no containers started",
+  "question_review": "Questions checked against explanations in their own notes; references validated",
+  "sources": [
+    "https://docs.docker.com/reference/compose-file/merge/",
+    "https://docs.docker.com/compose/how-tos/environment-variables/variable-interpolation/",
+    "https://docs.docker.com/compose/how-tos/startup-order/",
+    "https://docs.docker.com/compose/intro/compose-application-model/",
+    "https://docs.docker.com/compose/how-tos/multiple-compose-files/merge/",
+    "https://docs.docker.com/compose/how-tos/networking/"
+  ]
+}
