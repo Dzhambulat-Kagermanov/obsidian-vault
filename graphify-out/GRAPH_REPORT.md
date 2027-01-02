@@ -10,13 +10,13 @@
 | with_content | 1012 |
 | empty | 2543 |
 | headings | 5283 |
-| text_blocks | 21361 |
+| text_blocks | 21383 |
 | anchored_blocks | 2 |
 | folders | 549 |
 | nodes | 9389 |
-| edges | 15062 |
-| communities | 592 |
-| wikilinks | 2685 |
+| edges | 15102 |
+| communities | 589 |
+| wikilinks | 2725 |
 | link_issues | 83 |
 | duplicate_block_ids | 0 |
 | duplicate_numbers | 2 |
