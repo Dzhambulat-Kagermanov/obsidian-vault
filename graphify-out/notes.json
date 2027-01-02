@@ -8764,15 +8764,15 @@
     "title": "Глоссарий",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ad1e8a38d8956b6bf537ad33654636eb4224d9d4c91d30a1d83c7dc176856d6d",
-    "lines": 2820
+    "sha256": "3b1e73db9cc21540e6ad71cc2d8aa6c4b4c627fd4753272032c7788375aa66ac",
+    "lines": 2866
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/1. Виртуализация VM и контейнеризация.md",
     "title": "1. Виртуализация VM и контейнеризация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2fe5cd93400fc2ba33729ea5590e838d981da5ee93fd2adaf14c83e58d39541e",
+    "sha256": "400cdb226a030c15f32305d0e7d989352075c5264211ee765df4ad7ca7f7affc",
     "lines": 203
   },
   {
