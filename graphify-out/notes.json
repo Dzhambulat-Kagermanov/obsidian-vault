@@ -8772,80 +8772,80 @@
     "title": "1. Виртуализация VM и контейнеризация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "400cdb226a030c15f32305d0e7d989352075c5264211ee765df4ad7ca7f7affc",
-    "lines": 203
+    "sha256": "37d84a42015f1c2b9187bc678818baf5ef5c05852956ad2640fcbb9e88d19037",
+    "lines": 222
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/2. Архитектура контейнеров Linux.md",
     "title": "2. Архитектура контейнеров Linux",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f802cfd2b32112793efec799be809309b6b51f740929b9ac31c93f7d5f45ca7f",
-    "lines": 269
+    "sha256": "937b1061efe8678c3471baca29c7f51b81b87b3cfddd2f5458d316aab7524fa3",
+    "lines": 285
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/3. Namespaces и изоляция процессов.md",
     "title": "3. Namespaces и изоляция процессов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "75125165f0c28f5fcf8f58d26634702591285158bbca30af1bfd37ccbab16fca",
-    "lines": 328
+    "sha256": "0e3c7234f53542096cc371df4bc1025567059a3450b2b4b7045c3629359133ab",
+    "lines": 347
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/4. Cgroups и управление ресурсами.md",
     "title": "4. Cgroups и управление ресурсами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "641a5026f065a6bebf940b1ba475167be858e8bcab0434b489ddbc3ab46cb611",
-    "lines": 204
+    "sha256": "cf977e5fbe024a592d519dd49a7856c2010aab413bc185fd00b68ddfd40c3a23",
+    "lines": 220
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/5. Union Filesystems и OverlayFS.md",
     "title": "5. Union Filesystems и OverlayFS",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "442689aee077037ca8e8ed420a9e0f51dd6e257a32ed70a7a10a0534c999ae57",
-    "lines": 176
+    "sha256": "38491e1cbdf6113a1b827ec26328498225fd23fe00d82fb259095f2f2472b67b",
+    "lines": 203
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/6. Контейнерные образы и слои.md",
     "title": "6. Контейнерные образы и слои",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b8a12274b5f56832f50db57de00a4ca32dab0cdf3f4d12b890716ceb032f486f",
-    "lines": 186
+    "sha256": "1992a8b8520278550a45a2eff0a51af9fcccfba6fe97532dbb2fcaeb6766417a",
+    "lines": 210
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/7. Стандарты OCI.md",
     "title": "7. Стандарты OCI",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a45947604ed78e72db2687e214918ed359c2e3ade13ccacbb8cfb48a8fbe4883",
-    "lines": 154
+    "sha256": "37842df99b2e1d8f07889ee9537742080a4ac5e3bd5e3c60309b571b458ce7b3",
+    "lines": 197
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/8. Container Runtime, CRI и эволюция рантаймов.md",
     "title": "8. Container Runtime, CRI и эволюция рантаймов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5244b1cb2898a94ec03f03bd62d41224ecebff788e8e30d3ff5f9928e47c64f3",
-    "lines": 179
+    "sha256": "704a198e236e58025e36f57822c411029b037d199b9df59458b4f3050840393d",
+    "lines": 214
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/9. Rootless Containers и модели безопасности.md",
     "title": "9. Rootless Containers и модели безопасности",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "acd3efa3269f24ecc8710f6eae7dc02597b03aef54b3550caa5657491454a28e",
-    "lines": 196
+    "sha256": "3fe580c6213c7c267d4d61d120b06b25f126c1741fb371c3e826e01a1c025085",
+    "lines": 215
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/10. Контейнеризация и оркестрация — назначение и различия.md",
     "title": "10. Контейнеризация и оркестрация — назначение и различия",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8fe387090bd21c200c8eb4d72a1884cd40c622ae8b42a5129a1e1af36ebebb6c",
-    "lines": 236
+    "sha256": "1645b94af6091468063a944818e2433546fdc5c9fe0613d472c18cfda2d1241d",
+    "lines": 252
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура и компоненты Docker.md",
