@@ -4036,128 +4036,128 @@
     "title": "1. Основы криптографии",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "eface0d7d1a5055237c88905aaab3252bf7f02632363f97cb713baa34c167426",
-    "lines": 907
+    "sha256": "7e22e6f727b846fc50da1c699abb6ed5adf9f1236de6eecc4537e55c0971d369",
+    "lines": 967
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей/1. Архитектура PKI и цепочка доверия.md",
     "title": "1. Архитектура PKI и цепочка доверия",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1a8e2b26e338768adfc0cd7c022e500eb7a113995c3773fe8c3e6fed090b7da1",
-    "lines": 119
+    "sha256": "0f403fb042036b55b3b4d21f6185859e20fcdd3a8465a707fb2ee19330278514",
+    "lines": 133
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей/2. Root CA и Intermediate CA.md",
     "title": "2. Root CA и Intermediate CA",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e4ed5fc1c78e2c5c683344c30557e1790b7ae228e8ee83ea4f8ba154f973060b",
-    "lines": 273
+    "sha256": "efc88883b09f4196f2019aa018fdccc152d63c7a18937f48f8efb41f34569a6d",
+    "lines": 289
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей/3. Создание и подписание сертификатов.md",
     "title": "3. Создание и подписание сертификатов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "37e4008c5377858d0825ca4572585d7a25ff00efc990f94274f6248079e1fb4b",
-    "lines": 230
+    "sha256": "44d29dcc7f487875a1aa10a743cabeb67ae994c507d81cad0adca6dd8af44c87",
+    "lines": 244
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей/4. X.509, Extensions и Certificate Policies.md",
     "title": "4. X.509, Extensions и Certificate Policies",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b7e2200426eb4b1ff105799287ac2f8c60b0f5286c4c8f0ee13c4a0e323f543c",
-    "lines": 166
+    "sha256": "ef3b78cfd1ab96d17bcd05bd995adc7fff6e4bc1906084759964f451cb0e72d3",
+    "lines": 180
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей/5. CRL и OCSP.md",
     "title": "5. CRL и OCSP",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e383d10270c31c13dca5b39e316ad62659472fb0ccd16e2bd390be61895f7ba6",
-    "lines": 333
+    "sha256": "53198868dd3d60574091533e83b5ccb6a5bc6b4eeccbfaee2b9a68d52509afdc",
+    "lines": 355
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей/6. Защита ключей CA и HSM.md",
     "title": "6. Защита ключей CA и HSM",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8162c3dd4f6abbb5b74a89d24606a77e461164ccc6b2b5ae24d7d6209513d9a3",
-    "lines": 122
+    "sha256": "05b76bcf95e38899b4bd5159299f2df1b6bed51d0e112b7b561a37308d1599ec",
+    "lines": 136
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей/7. Резервное копирование и восстановление CA.md",
     "title": "7. Резервное копирование и восстановление CA",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "489f82fd5859aefb2f055ec99a7e1418a8a503c8fe3adf028426dba1e2c9d3e7",
-    "lines": 216
+    "sha256": "2804244a381393d671634d68bea5f0a9b9b4732abe0fa04428f5188200bc8b0b",
+    "lines": 232
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/2. Инфраструктура открытых ключей/8. Проектирование корпоративной PKI.md",
     "title": "8. Проектирование корпоративной PKI",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1091b55fb98fa92d6e1f600719ec80d8da508afdad6f06e674120b873dbc41a5",
-    "lines": 176
+    "sha256": "fd23db6b45d1636cad5c4411c430ccf636181aac3b49580c8695567b72979c23",
+    "lines": 192
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/3. Форматы сертификатов и ключей.md",
     "title": "3. Форматы сертификатов и ключей",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "cfaa2682f2703a1de6a6e696f569755b3bfd656cd557d0aedcf1e607846769dd",
-    "lines": 355
+    "sha256": "1f72ec68f299acc8f1caf997d412893617c70ff5bce79bc4b0876c1017bf05bc",
+    "lines": 379
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/4. Управление жизненным циклом.md",
     "title": "4. Управление жизненным циклом",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "84f74cedb427e1fdfe6c6488e05ef0202859a372f97f80572e678a0ca83932c1",
-    "lines": 348
+    "sha256": "aad51a34bd55cf232cf162f6c42a76670874618f8090f73463a45601cb0986aa",
+    "lines": 370
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/5. Автоматизация PKI/1. ACME — архитектура и принципы работы.md",
     "title": "1. ACME — архитектура и принципы работы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c90080d7e534e42316f903779c0f976b4c415c8567e45109adb3ad138f75c666",
-    "lines": 324
+    "sha256": "6eeaa3499eca724812f9496deab0982cac337cdf9288d887fdff539abfc8cd94",
+    "lines": 348
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/5. Автоматизация PKI/2. Smallstep step-ca — архитектура и установка.md",
     "title": "2. Smallstep step-ca — архитектура и установка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "73cff7b6f88168fea2b1550854cccaa2066b013625e4939a3cc7090c17eb40a8",
-    "lines": 968
+    "sha256": "1d1531d43d76227e339b38cf85ebf4314973b3e6dfd2882686fe9eb11fddd024",
+    "lines": 994
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/5. Автоматизация PKI/3. Smallstep step CLI — управление сертификатами.md",
     "title": "3. Smallstep step CLI — управление сертификатами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "74dd4254c585a26f4f375fd2a3d2f29d179aa0b4cb4c5d5103313a2d720daf4b",
-    "lines": 395
+    "sha256": "40873e74148d97d3206d45dd1eb064f2e01bdb582c9082f171a1565915f1df1a",
+    "lines": 415
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/5. Автоматизация PKI/4. ACME — автоматическая выдача сертификатов.md",
     "title": "4. ACME — автоматическая выдача сертификатов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2f5830e1d067af9ced689b7cb338742bea34d259a8c826c0af8d5d8c6be47304",
-    "lines": 445
+    "sha256": "f812a036109e1b4bd47984fa094d94ff53a305431e54fc93d1fb307f066f1281",
+    "lines": 467
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/5. Автоматизация PKI/5. Certbot и acme.sh — ACME-клиенты.md",
     "title": "5. Certbot и acme.sh — ACME-клиенты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2bd4050cf85bfb24dc1134b749b43409ac39d55cdc0d963eb877f2c03d2bcb04",
-    "lines": 810
+    "sha256": "24ea0ce27f8122336663345c95677e0dc09ad4cf07437a1e8409314689032576",
+    "lines": 854
   },
   {
     "path": "Synced/DevOps/PKI и криптография в инфраструктуре/5. Автоматизация PKI/6. Автоматическое обновление и ротация сертификатов.md",
@@ -4356,16 +4356,16 @@
     "title": "1. Назначение и архитектура PostgreSQL",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5e3bf633271e3b6d655c747d60ae9b0cc63ea0603bdeebe0b396101930fe1294",
-    "lines": 364
+    "sha256": "c069e74b084546a9bf212b824e17b37ef151969691dc055e9b1980b78ebf9393",
+    "lines": 489
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/2. Установка, инициализация и управление кластером.md",
     "title": "2. Установка, инициализация и управление кластером",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "57d2461534f5c8206a4876866b1e4bb7a8944fba5bb32ba280b9bb011736c251",
-    "lines": 525
+    "sha256": "7b4c4fdbe3aa50ae22fb346aed2ca713d4ffd7cde393ac5aaedd06c3adfcf696",
+    "lines": 557
   },
   {
     "path": "Synced/DevOps/Базы данных и хранилища/1. Реляционные СУБД/1. PostgreSQL/3. Конфигурация и применение параметров.md",
@@ -6620,104 +6620,104 @@
     "title": "1. Назначение и архитектура Nginx",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "98ca6fba56152d61dac3ff2c3f93b576b00ebb94cb6e965a4c1470e5392f4da7",
-    "lines": 311
+    "sha256": "749078197b293e37d1d3d80b1a5620ab222ff57bbc34ed83077ad438efbc4716",
+    "lines": 339
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/2. Установка и базовая настройка.md",
     "title": "2. Установка и базовая настройка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c0b3e2a36221df12d685eefe6b7372f350e7b75ff0736b6d7474eb57e68f73ed",
-    "lines": 392
+    "sha256": "048fc9d8640a6661ea032050048be58c93bb3ee77e6e06a2bfe5d4f0b6d7b7b9",
+    "lines": 418
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/3. Структура конфигурации и контексты.md",
     "title": "3. Структура конфигурации и контексты",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c683d3352c59a787ac082d02c4005434b3500f74c1a960d9a5263e5fcdab85f6",
-    "lines": 328
+    "sha256": "d471cc6e3a303df8967931f8fd6f62aaba4a885f93c3a09c3c384a9f5b11941b",
+    "lines": 356
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/4. Виртуальные серверы и выбор server block.md",
     "title": "4. Виртуальные серверы и выбор server block",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2587621521fc79cd2748c54a65818ad3f9c70d3f1bb548a2d9a18fd106314eee",
-    "lines": 434
+    "sha256": "cbd254356d39d686de7c70425f76b6c5a8082b5e3eeb42a0d1313544e4f60f4a",
+    "lines": 462
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/5. Маршрутизация запросов и location.md",
     "title": "5. Маршрутизация запросов и location",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2a5f2197304712230a64db98d250c26be484bd540f0380c81cd2398de9a8bd80",
-    "lines": 438
+    "sha256": "e513001fc30a8140c62d85981b16bf07403dfd31f7f2a5986b0d9b3a0db931da",
+    "lines": 470
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/6. Переменные, map и условная обработка.md",
     "title": "6. Переменные, map и условная обработка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9f1aa6a8069c6883fc287204e4eb72758a780eea792293eff7899f43f1a6d684",
-    "lines": 461
+    "sha256": "e424f185fb3060b962196e307aa83ce6e38b6e418f4118eda6158d0f54e87701",
+    "lines": 493
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/7. Rewrite, перенаправления и внутренние редиректы.md",
     "title": "7. Rewrite, перенаправления и внутренние редиректы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4e4f48ecbf99a5f76be1238460b1edfb8114e948b73e142c525cfc6e3a7a3ec8",
-    "lines": 399
+    "sha256": "85a2f6cb5ea95fd41e9cdf2c3ab10e69cbec71291af1d52186fdb52a525ec8b1",
+    "lines": 427
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/8. Обслуживание статического контента.md",
     "title": "8. Обслуживание статического контента",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9b9aaf89c5ce8c52a374e2be67ad9ecf185c6351579b9d6297d6b1b7c86c15ce",
-    "lines": 380
+    "sha256": "9745b0fc75f89139002a37f99a782a56e5fc896ec793589c9100e66bef54b9e6",
+    "lines": 410
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/9. Reverse Proxy и HTTP-проксирование.md",
     "title": "9. Reverse Proxy и HTTP-проксирование",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c378d43e30e034df3f5f0d65ff1dce07f8ad3e40bd06f87947678b6e1d571506",
-    "lines": 347
+    "sha256": "d2c9b78509d3babdf9f5f3a1d3c02d7762605a14cc597d93f8e867841b303e42",
+    "lines": 377
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/10. Upstream и балансировка нагрузки.md",
     "title": "10. Upstream и балансировка нагрузки",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3bba7bacbae6b567fde240ed77b3799f10d3610710d342e1f91be1bd25388c3f",
-    "lines": 372
+    "sha256": "8e2b20f4500e2c61412f5ea54263a17f34face612a871eb6435a3275b972066c",
+    "lines": 404
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/11. Управление соединениями и таймаутами.md",
     "title": "11. Управление соединениями и таймаутами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e08469855892d01af3ffdbbfdee3d5bb1d89673c30c2683a4467883d31f78bed",
-    "lines": 360
+    "sha256": "d8e88a0db53a5c72005d40ff37f3dac0bfa11ba00556b4206e88a1164dc20bac",
+    "lines": 388
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/12. Буферизация запросов и ответов.md",
     "title": "12. Буферизация запросов и ответов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "68bb76d1462f8789fad0f035f50f8cc024ea826e40032cde385e9eeffa2989bf",
-    "lines": 485
+    "sha256": "fc10b4b0e244857517ee127f4a0e5d59c0dabb7a7daba35a4f4f497bbff6953c",
+    "lines": 521
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/13. Кеширование.md",
     "title": "13. Кеширование",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b5b743956db39f6f61d059be025c10fda57e22d6a6bc9f594f22c4d60f8ef7f5",
-    "lines": 565
+    "sha256": "72813ac0a69b644431778ee3b4dc8cc2cf778788cf7a5a15e68c7f882a1b122d",
+    "lines": 599
   },
   {
     "path": "Synced/DevOps/Балансировка, проксирование и веб-сервера/1. Классические веб-серверы и обратные прокси/1. Nginx/14. Сжатие трафика.md",
@@ -8772,312 +8772,312 @@
     "title": "1. Виртуализация VM и контейнеризация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0afd5310e200486176696be546f6e7b1c6c2625682c0d4c14588170cffd630fb",
-    "lines": 175
+    "sha256": "2fe5cd93400fc2ba33729ea5590e838d981da5ee93fd2adaf14c83e58d39541e",
+    "lines": 203
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/2. Архитектура контейнеров Linux.md",
     "title": "2. Архитектура контейнеров Linux",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "37e1c4202e75c4ffa562501d9ce1f07e06ef5ddb1e2d7541724b09a2e05500a3",
-    "lines": 249
+    "sha256": "f802cfd2b32112793efec799be809309b6b51f740929b9ac31c93f7d5f45ca7f",
+    "lines": 269
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/3. Namespaces и изоляция процессов.md",
     "title": "3. Namespaces и изоляция процессов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "55e26062238ecf67b60f76c9f3f6a49b3cdbdf61c16608609c48276d8c96efd0",
-    "lines": 304
+    "sha256": "75125165f0c28f5fcf8f58d26634702591285158bbca30af1bfd37ccbab16fca",
+    "lines": 328
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/4. Cgroups и управление ресурсами.md",
     "title": "4. Cgroups и управление ресурсами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "01d42b7deb70e0ba59b926efe31dc2d90803680c1c08c1a65c75bd13c76e0b62",
-    "lines": 184
+    "sha256": "641a5026f065a6bebf940b1ba475167be858e8bcab0434b489ddbc3ab46cb611",
+    "lines": 204
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/5. Union Filesystems и OverlayFS.md",
     "title": "5. Union Filesystems и OverlayFS",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2f3d3d9a3b1cb89127a3fb31c5b606d8fa995572d394adffbb510762abad02c1",
-    "lines": 158
+    "sha256": "442689aee077037ca8e8ed420a9e0f51dd6e257a32ed70a7a10a0534c999ae57",
+    "lines": 176
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/6. Контейнерные образы и слои.md",
     "title": "6. Контейнерные образы и слои",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "314991460f3e2e33c8b0098353cf593f2deb0ca7645caa711c8dbacbc4fbbad8",
-    "lines": 166
+    "sha256": "b8a12274b5f56832f50db57de00a4ca32dab0cdf3f4d12b890716ceb032f486f",
+    "lines": 186
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/7. Стандарты OCI.md",
     "title": "7. Стандарты OCI",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0a5de358ffc16762cbb278752c87d1ff2c847a5ddf454b60b0ef5d1202c708e8",
-    "lines": 138
+    "sha256": "a45947604ed78e72db2687e214918ed359c2e3ade13ccacbb8cfb48a8fbe4883",
+    "lines": 154
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/8. Container Runtime, CRI и эволюция рантаймов.md",
     "title": "8. Container Runtime, CRI и эволюция рантаймов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3dc59de0cd86e4874d8ca8f1e92147f7c20802e42a61e9a16f6e3e4aecd25c4e",
-    "lines": 159
+    "sha256": "5244b1cb2898a94ec03f03bd62d41224ecebff788e8e30d3ff5f9928e47c64f3",
+    "lines": 179
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/9. Rootless Containers и модели безопасности.md",
     "title": "9. Rootless Containers и модели безопасности",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "35050591642c964d31600817681e1e924012cb19b505fbff1a1537e3ee13dca4",
-    "lines": 176
+    "sha256": "acd3efa3269f24ecc8710f6eae7dc02597b03aef54b3550caa5657491454a28e",
+    "lines": 196
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/0. Фундаментальные концепции контейнеризации/10. Контейнеризация и оркестрация — назначение и различия.md",
     "title": "10. Контейнеризация и оркестрация — назначение и различия",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a315f84af7635f98830d1932159c983991d51e02198e6ce3e95068d53a0c7aa4",
-    "lines": 216
+    "sha256": "8fe387090bd21c200c8eb4d72a1884cd40c622ae8b42a5129a1e1af36ebebb6c",
+    "lines": 236
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/1. Архитектура и компоненты Docker.md",
     "title": "1. Архитектура и компоненты Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "436681c650234c056924aa8ed22556bb952e11def40e9011c7c0d3db7709f454",
-    "lines": 343
+    "sha256": "0b65f5dd8bf7ed5a24f382aa13fa8e4ce20dc7ce41d89cbb9f30d56ad4c7077b",
+    "lines": 373
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/2. Установка и настройка Docker Engine.md",
     "title": "2. Установка и настройка Docker Engine",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b26ffbdfd51f8c4692af73cee209d6c33cf9cd1faf3f1db493c665766ab6aca0",
-    "lines": 199
+    "sha256": "c9f0b47b673a65cb22b07941f2f6d29e1fd7a942712ea3d026521c5b91964f7c",
+    "lines": 213
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/3. Docker CLI и управление контейнерами.md",
     "title": "3. Docker CLI и управление контейнерами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8efb18ee196b86ec55a5c72ef590327983c6896fb719a4eb4222f5d386df22b2",
-    "lines": 846
+    "sha256": "6fda765de38475a17ef7e4163ddd8de92638e9f58a60594f5f89ec48a70eb6fb",
+    "lines": 874
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/4. Docker Images и управление образами.md",
     "title": "4. Docker Images и управление образами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "464b5af6c5293d4f9085ee723b344541db095974133c104b76c2b0bea5da8e23",
-    "lines": 170
+    "sha256": "0da140d3ff4d4938844cf3523b7edd2f9cb13d9fb10f2afe6fdc845bd8eb4b50",
+    "lines": 184
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/5. Dockerfile и сборка образов.md",
     "title": "5. Dockerfile и сборка образов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "55b7ffad88c9963955f44c69496b66a39fda93a6cb390533f71557904116f2fb",
-    "lines": 1192
+    "sha256": "8705d271086314edb9e9d9343779f47b4fc590d8b21f6969e7641b1d5e59f5f1",
+    "lines": 1232
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/6. Docker BuildKit и Buildx.md",
     "title": "6. Docker BuildKit и Buildx",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1df276ca0de38e99951333c2ad31d06ee51d67ba92359ac38bd75fadb1ef4112",
-    "lines": 180
+    "sha256": "863a952aa069b57aa1809cbde6f379e6d1da4a6f60100279510960169e77fc8b",
+    "lines": 194
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/7. Docker Volumes и Bind Mounts.md",
     "title": "7. Docker Volumes и Bind Mounts",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "79caaa0125e97cf6b28e5830331212371914f2669408548e77929ffc2b54d702",
-    "lines": 568
+    "sha256": "8a368f96b5af3220fd5a80a2130b27aa5e20cdfd84ff949434f4af6f026894c3",
+    "lines": 596
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/8. Ресурсы, ограничения и политики перезапуска.md",
     "title": "8. Ресурсы, ограничения и политики перезапуска",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "fce487948f19fb0d06af20961dcb99c7e3f91c2660c53d4c7bd5e0ec0eb0021f",
-    "lines": 168
+    "sha256": "9e2fece7dbc24ca92931af23c9e2dcd00199c7e95e26e2ad5bc122f6f4780668",
+    "lines": 182
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/9. Rootless Docker и безопасность.md",
     "title": "9. Rootless Docker и безопасность",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d225a8165b340abe6b6c4719cf99136828785bb97dd631c758a4560625917588",
-    "lines": 303
+    "sha256": "0402e16d4e3280e28f9ad50ae9b09eaf0188ac83778e97e36120eae52e1e9078",
+    "lines": 317
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/10. Логирование и мониторинг Docker.md",
     "title": "10. Логирование и мониторинг Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8a53ca6f19e74f41ed27d0d3d374146861c51e5ca0387f5ae4b6d1d8f4030f48",
-    "lines": 521
+    "sha256": "79fd68bc7653d1f511bfc4021f545f5e8b8c0acd2d9f9ce1121e486b45b1c69a",
+    "lines": 551
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/11. Docker API и автоматизация.md",
     "title": "11. Docker API и автоматизация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "98d3c00ce20a5c4beffee671b47ac98d7875abd227462916ce9def749e98ea60",
-    "lines": 598
+    "sha256": "da422944c64a90129e9044ce18b1d71f8abd451012b72b5d0892df9d72bed841",
+    "lines": 626
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/12. Обновление и обслуживание Docker Engine.md",
     "title": "12. Обновление и обслуживание Docker Engine",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3d50cd06eecf1c0ee28a9607ec5f11645cdfcdc4ceddd9f873898c5a4b013f3a",
-    "lines": 321
+    "sha256": "9d4a7596554dafc8bf0e4ce7472b81522ec94df1f1b40e4ae712da040714f8d2",
+    "lines": 345
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/1. Docker/13. Troubleshooting Docker.md",
     "title": "13. Troubleshooting Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0dc3bc6d5ddbaa08c89a2f8ab1163a8e1aa7d81fad0b5faa5fc883397d909b55",
-    "lines": 377
+    "sha256": "7ee041e789f015c836475dc855d34284c21bac331471b30ae02d0a738e1d6084",
+    "lines": 405
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/1. Архитектура и принципы работы.md",
     "title": "1. Архитектура и принципы работы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2937f48eebae9e46204903fd6fae6528e92d8df4286248e1213a9e1d915ef7e8",
-    "lines": 166
+    "sha256": "b1e249a69b3f69b584f9122477929b132262890530dd3a758b1b0c2b2fe20e64",
+    "lines": 182
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/2. Структура compose.yaml.md",
     "title": "2. Структура compose.yaml",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8bf67789dffd46937753244231cc929bfabdd1a8faa46489978929b26563f708",
-    "lines": 287
+    "sha256": "c7fff748e0a74c2a24fec4661dc75d8e8cf05f23a20dbf4c91be0cfe6c802f0e",
+    "lines": 307
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/3. Services, Networks и Volumes.md",
     "title": "3. Services, Networks и Volumes",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8c38c2ce8fb53b31d4e89a52fc407642d7d19025b0db859e37b27715a49655ff",
-    "lines": 188
+    "sha256": "a65df7a2e157a16279351461942b8f15901cd5a3717f0c5401592342c0bebd95",
+    "lines": 204
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/4. Переменные окружения и Secrets.md",
     "title": "4. Переменные окружения и Secrets",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "934667677f0f919d1030eef42df68a0b9210d25312f7f66cb4c96faa3036e9b5",
-    "lines": 179
+    "sha256": "e43abd784cfa4cfd00e3d7db3e8966709421ec86cbb20b0477ab033b09dfcac3",
+    "lines": 195
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/5. Healthchecks, Dependencies и Restart Policies.md",
     "title": "5. Healthchecks, Dependencies и Restart Policies",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6e3693d83625e8a13cf8a842a2577385721ec9d850fa51db999c7ac6aac5303b",
-    "lines": 175
+    "sha256": "6b4269cc7043e2c16d6ff8292071bf73acfc0edc0c94a0e10fdb93404567a8f9",
+    "lines": 191
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/6. Profiles, Overrides и несколько Compose-файлов.md",
     "title": "6. Profiles, Overrides и несколько Compose-файлов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dce05623b8e12afd658f88159db352c52209134918a1336aca10ed54de177eb3",
-    "lines": 199
+    "sha256": "6c61e42bb43b92f3e9f81defa9bb395132e07f542a8c898a2faece6984d4b44f",
+    "lines": 215
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/7. CLI и управление жизненным циклом.md",
     "title": "7. CLI и управление жизненным циклом",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1d2e2d20910866e5096bd262c9295b966877e161f2beaf7271d591e114d3abc4",
-    "lines": 186
+    "sha256": "434f7aafe5133c3de72e8d9f8dd545393ebda094830131c743e133a504a61ba6",
+    "lines": 202
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/8. Безопасность и эксплуатация.md",
     "title": "8. Безопасность и эксплуатация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "44d12676c903a81049d185cb0feb72be926af2b59d435e8ce13367c6775e8936",
-    "lines": 157
+    "sha256": "bff9b04261ca1fe301d308f48ea581994ede593b7c1f842bdd06a221ef201887",
+    "lines": 173
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/2. Docker Compose/9. Production-практики Docker Compose.md",
     "title": "9. Production-практики Docker Compose",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ae4cdd073b843e0ef86b7c1cabb06551b7acad234fa4071969f7cc71cf21e9f7",
-    "lines": 183
+    "sha256": "2eb11abd522b0f3269b452b89ed696b6c1f5ae66b7b43048a44c81ab19403ef8",
+    "lines": 199
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/1. Сетевая архитектура Docker.md",
     "title": "1. Сетевая архитектура Docker",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "41b1e0bb38af56bf731587ed3584fc8bd268e856e491896ab7fd3d0a6d749d66",
-    "lines": 91
+    "sha256": "5b3fec9b8297f53d844ba504b82e9959824e900ce4d46eb2297ef3e7016890f4",
+    "lines": 105
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/2. Bridge, Host и None.md",
     "title": "2. Bridge, Host и None",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "083a000ae277bd7b859eaf37f3fc61c935c1869893d6d6c6d0eb64fd3b79f503",
-    "lines": 103
+    "sha256": "4920323183213118afcd620530920e69674eafc22f2e9a1458d2ce2ca91a78c2",
+    "lines": 117
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/3. User-Defined Networks и DNS.md",
     "title": "3. User-Defined Networks и DNS",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "09946e14c171797f7501a37b57bf290d554fa16169b9ad0430100e5a70c84be6",
-    "lines": 95
+    "sha256": "c8c1b37790e9837a75a0ce4f8109352d9d0f5f56406a5e544e62b5054dea866a",
+    "lines": 109
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/4. Публикация портов, NAT и маршрутизация.md",
     "title": "4. Публикация портов, NAT и маршрутизация",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "cc02db6083781835faa46c98a72db7e766782ac3ec4bf8108cd43c0fc11b3881",
-    "lines": 92
+    "sha256": "d2befae889645429d96df7861aba5a01e4edcfed10dded76dc70bcf59aabc418",
+    "lines": 106
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/5. Overlay, Macvlan и IPvlan.md",
     "title": "5. Overlay, Macvlan и IPvlan",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "993da2fbe5f6ba0a6c2da5dbd8b222f2175978d88f456958c4e99d3bf4340325",
-    "lines": 113
+    "sha256": "114ca888c8b4cd22033c6fbc2d1dac96a270d44f2ff8d8f9fccb2540f320fde6",
+    "lines": 127
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/6. IPv6 и сетевые ограничения.md",
     "title": "6. IPv6 и сетевые ограничения",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2d95e19ed16ef55f251ad15dde1ae775ccf51881bd99592f7e640f09b6c29e54",
-    "lines": 91
+    "sha256": "0dbaf57517421dbd6593273aaf2a12c7c4da3ca6822e962956308fb0da4ce831",
+    "lines": 105
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/3. Docker Networks/7. Безопасность и Troubleshooting.md",
     "title": "7. Безопасность и Troubleshooting",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0f1d2eb4615a92bd92fb524f14106c699d8ca4d3612e863f7e086c569b13cc58",
-    "lines": 103
+    "sha256": "1bbe71eb4eb8713ad0b10419c986fe49130e6c64412204a42d1d7d94734e3131",
+    "lines": 117
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/4. Podman/1. Архитектура и компоненты Podman.md",
@@ -9156,64 +9156,64 @@
     "title": "1. Архитектура containerd",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2213dcaf0ea7d39a459c33084d01df11c53382ca9d37203b8412fb44884fef2b",
-    "lines": 93
+    "sha256": "39b9c92cbd8bf8b68502f23a2446f89698614906cf3e654f192ff7851191aa1a",
+    "lines": 107
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/2. Container Runtime Interface.md",
     "title": "2. Container Runtime Interface",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "18eb24538038c745e3ee94465d8bc2c17b494f30bdd0e699f0c8f675bd8f2343",
-    "lines": 96
+    "sha256": "9416f2d465ee0c4f518d74943bec399aeaa0df06323d2e2ed0f9ebe3a1759386",
+    "lines": 110
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/3. Установка и конфигурация containerd.md",
     "title": "3. Установка и конфигурация containerd",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d3c610b494f507ef5b24830916e44b738b2dfcd40b44a7837e5cdf49bd232066",
-    "lines": 126
+    "sha256": "d45a49c05a806044b6e15322dfec6015095b29fbd30e080b14c06d7fa398bac2",
+    "lines": 140
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/4. runc, containerd-shim и OCI Runtime.md",
     "title": "4. runc, containerd-shim и OCI Runtime",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f2e484da114e415dfaa09fad792a356fd8a83a0c62aa6df43c2ba55d21722cee",
-    "lines": 109
+    "sha256": "f7f0b858c73e0268a79ace96d0cf2cb1eb547f11d49f1f8b422fa106c4a09d85",
+    "lines": 123
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/5. ctr, nerdctl и crictl.md",
     "title": "5. ctr, nerdctl и crictl",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3edb8bae4f02c5f46dbef1ff6c951cc9ed9ae29b6eb9ec8ef2ee1e6e4a0471a7",
-    "lines": 122
+    "sha256": "ddf55962b561147a1f267e909656e341367b0e61a964cddb6933ec72656457fe",
+    "lines": 136
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/6. Интеграция containerd с Kubernetes.md",
     "title": "6. Интеграция containerd с Kubernetes",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c6c1afa18e34fe30f0f843a4022796926b1ff4bf5be74970f5a723e1f7993eb8",
-    "lines": 88
+    "sha256": "133e317d452b5369aa99e7d813ccc7699604b6f1138df7f10091f9d47b0e7a46",
+    "lines": 102
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/7. Безопасность и управление ресурсами.md",
     "title": "7. Безопасность и управление ресурсами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2b0ee5eaac6bd07d0002c31ce6a9bfe00ff7943acb4cac9a9f26b035bbe063c0",
-    "lines": 88
+    "sha256": "9a3886abafed0ca411eff9115359cbe9469cfaf6993518865d38643bcf664f80",
+    "lines": 102
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/1. Инструменты контейнеризации/5. containerd и CRI/8. Диагностика и Troubleshooting.md",
     "title": "8. Диагностика и Troubleshooting",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "292dcce675abf3b38098dbaa09e8e68b0f5073d389cfb0f3add5aaaeb1bd4bd0",
-    "lines": 110
+    "sha256": "486591ab0c97d047a34f3b8fa7361f9c45976d1e55f7391b8fbcf9353ac42518",
+    "lines": 124
   },
   {
     "path": "Synced/DevOps/Контейнеризация и оркестрация/2. Сборка и оптимизация контейнерных образов/1. Архитектура сборки контейнерных образов.md",
@@ -11180,16 +11180,16 @@
     "title": "1. Концепции логирования",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "63074dd9befc104b4e8522e86e7efca415f42ada02830f1f26b38111b7ed1882",
-    "lines": 354
+    "sha256": "d84a79824f58ff5046a24f5d3b124f3e4127b05da920f38c8470d68e7ffb41fe",
+    "lines": 388
   },
   {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/0. Основы и архитектура логирования/2. Архитектура централизованного логирования.md",
     "title": "2. Архитектура централизованного логирования",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3225883eff1fbbe23920caa53e478a6b006db4c52e86b9d7413bedaccdc8c5e6",
-    "lines": 399
+    "sha256": "68d20f7cbb8d65b94fa873dedd0d9e75722043fb655fe80cd8e47227465359b0",
+    "lines": 433
   },
   {
     "path": "Synced/DevOps/Мониторинг, логирование и трассировка (Observability)/3. Сбор, хранение и анализ логов/0. Основы и архитектура логирования/3. Форматы и структурирование логов.md",
@@ -16996,64 +16996,64 @@
     "title": "1. Принцип работы ОС",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dff0454a749f98424341898a7e801ba672ea222f9801613b4092e036d9c503b7",
-    "lines": 470
+    "sha256": "d14e6016b9dbbee52d5d7f2bc066a697b9a1303ab10cc520349b76b31353a8cf",
+    "lines": 484
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/2. Методология Troubleshooting.md",
     "title": "2. Методология Troubleshooting",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6b026c32e448da8c859c1e027e043a3f6a7b90734b31ca66b5187c3379b6abdd",
-    "lines": 341
+    "sha256": "86fb021631189406b41b9c5d8dbf1897e6b44e40f156f67a7fe6f303447a6ed8",
+    "lines": 357
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/3. Документирование.md",
     "title": "3. Документирование",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "211f6c85163722bba0e921565e1624c961b7d2f3cf6b1389785b10ebeae4560d",
-    "lines": 547
+    "sha256": "28de0ba90ec42140b4509e1b86ace3494b8d7f8afd7ace376843cb5339cfe6ae",
+    "lines": 563
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/4. Основы проектирования отказоустойчивой инфраструктуры.md",
     "title": "4. Основы проектирования отказоустойчивой инфраструктуры",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "7ccdd24951c7fe8d0f3119245c5791de2a014c650d228fbe61ebb06ad5281807",
-    "lines": 845
+    "sha256": "b1915b9309f390440c413df2252727bd21303e9fc2e375a43de45e4085f9a367",
+    "lines": 863
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/0. Введение и методология/5. Карьера и сертификации.md",
     "title": "5. Карьера и сертификации",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "19851689506f4161bbdc74102aec89e9a6b70b4bbd97b158f4ec5f96a5cb4b2b",
-    "lines": 265
+    "sha256": "10e5aa4106de492829ffc76e196ec32535636c4dbd7ea73ea69fd15577638a6f",
+    "lines": 283
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/1. Основы работы в терминале и навигация по ФС.md",
     "title": "1. Основы работы в терминале и навигация по ФС",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9cfd028e94f74adb5b47d15dde6cc7b7934cd24ce492af8560ff69de7eba3cf2",
-    "lines": 763
+    "sha256": "f57a05c4bebbbd87f3f19daa8a90046c364eb408afd0501822293289da0875f8",
+    "lines": 783
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/2. Stdin, Stdout, Stderr, пайплайны, перенаправления.md",
     "title": "2. Stdin, Stdout, Stderr, пайплайны, перенаправления",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e11c66af83fdf18c0a151273afd6568a8ed8a1d4a3f768d19042e25b788e1780",
-    "lines": 345
+    "sha256": "eac85bd885274ebf573419538ab06eefe48edcd43ae64c829f7b50fd31cc26eb",
+    "lines": 365
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/3. Ссылочные файлы (hard, soft links).md",
     "title": "3. Ссылочные файлы (hard, soft links)",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d3758faf04ab0351caced1b8b5dd9935ab3d86c0f64d115c8aa8e7b72c3aac25",
-    "lines": 473
+    "sha256": "49b08094c997464f9eece96b883f80ca54f427e740b25d8160470ac7a6b67e6a",
+    "lines": 493
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/4. Bash скрипты/1. Bash — архитектура и принципы работы.md",
@@ -17228,112 +17228,112 @@
     "title": "5. Разница между дистрибутивами Linux",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "32a3b2f2044f6e946a6c83d4190ac00ed312a24dc0313e9a1309d0402a412cde",
-    "lines": 522
+    "sha256": "c37f02e217155f827d7db7ff94f59ca3c18ec7811238703e71bcc90f1610446b",
+    "lines": 542
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/6. Редакторы и среда/1. VIM.md",
     "title": "1. VIM",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8d0d71e896e7182d1002e61d22c6444ddcaaf10e240a543f41943ca72619ce7a",
-    "lines": 836
+    "sha256": "bd47b295fd5329518d9123fc42c4296ed20f8e3aa8ae980648bc2ec06c36f8eb",
+    "lines": 856
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/6. Редакторы и среда/2. Nano, MC Edit, Neovim.md",
     "title": "2. Nano, MC Edit, Neovim",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e5c7c019db442bbe0ca67e317319e11a5f50e67d93d2ab98bc0e7f71de1d7e54",
-    "lines": 998
+    "sha256": "f6554ca6f396e91149ece908c6f0ff6c8df961378b293122afd9eecf4c2f114c",
+    "lines": 1018
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/6. Редакторы и среда/3. Shell окружение.md",
     "title": "3. Shell окружение",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "07ac421b401237a23c9026f1ba6c53a279bae43e6a777228b76e261d56043a05",
-    "lines": 1209
+    "sha256": "5eae0ebce7edf01e95c62e66f592c279afcdb06190715952c2d6a99f712cb016",
+    "lines": 1229
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/1. apt.md",
     "title": "1. apt",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6cd2553f45a69a4ecce3998558a531d5eb9034528fcf5882ee37890bc0161c62",
-    "lines": 680
+    "sha256": "04145b26aaadd78052ace8f58d242e3e581d68eb21b9d498a0113073aa230087",
+    "lines": 700
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/2. dpkg.md",
     "title": "2. dpkg",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e6c6dbf044375dbf27cd7b91090571e33981afde833c0b61a6e55fc1d866e012",
-    "lines": 660
+    "sha256": "54f3313f409dda9d2c88ebb442e597ca307fe96841475de6abcbacd1baca5f1b",
+    "lines": 680
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/3. Репозитории.md",
     "title": "3. Репозитории",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1ac62812860dbfc473e53a3a55340519c2be26b3f3586aa9281a48237397b4c8",
-    "lines": 669
+    "sha256": "a934157122ef4c5721c37944707f528b5ddbdd5b5f039ec0527fdb89a5589951",
+    "lines": 689
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/4. pinning.md",
     "title": "4. pinning",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3d5ee9ab8aed61169b54c77c8c070260f23379b4ad8d228592cf5061bc96a240",
-    "lines": 266
+    "sha256": "74e5633a416f2dd35e5e52e87ff456c058f935675c25db16ae993784eb8a4f4a",
+    "lines": 282
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/1. Debian, Ubuntu/5. unattended-upgrades.md",
     "title": "5. unattended-upgrades",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1c630f810e73c0e5996de607237a76ad1b02a39b64d6231b5c9f70072e298924",
-    "lines": 316
+    "sha256": "e8dc29fd11d62d17d26726458291cad26b22f25142bcfa0a17d936db5f3688aa",
+    "lines": 332
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/1. dnf.md",
     "title": "1. dnf",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "62870ccdd4bb1f02ac5278704e5e60570c1c376af10ff4a49657c358311374c7",
-    "lines": 355
+    "sha256": "7d735afb4d4d71bc6b74084c721a12f8563d8ebea93b01a276c4bac4dafcc34c",
+    "lines": 373
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/2. yum.md",
     "title": "2. yum",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4a06e0865788eac0dfdd8721a5001e12d9123ca90907a6422196f96d8e81a739",
-    "lines": 358
+    "sha256": "62f70977426d87ff8c25248c69e9cc4deab5b97f5196e7da22b0744dfebf960e",
+    "lines": 376
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/3. rpm.md",
     "title": "3. rpm",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3bb6776e0b45775065f4f687520175fde2e4b710c3cbc91c1905ee1b468dc930",
-    "lines": 308
+    "sha256": "1bcd85545e93cbba8f8c7e50a784cad1cf089de8828e2e1ddef639628b176fba",
+    "lines": 326
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/4. Модули.md",
     "title": "4. Модули",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6873698f03d20b4a322b833c23cc0bae45c834c950002df1491f480d7d395fed",
-    "lines": 260
+    "sha256": "d8fffc8dd013314902c1dd83199687eba68502064f936e95df3f510b4a57aba8",
+    "lines": 276
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/2. RHEL, CentOS, Rocky, AlmaLinux/5. Patch management.md",
     "title": "5. Patch management",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "393b69caf58c84de0a0a52950347758c37e1cfa3d9edbc6b1e852fe3e4a8c11e",
-    "lines": 305
+    "sha256": "09af5e7f08d54123ac1ea54d68a7faa7497e22e9a5e96963f966f0fb20913967",
+    "lines": 323
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/7. Управление пакетами/3. Arch Linux/1. Pacman.md",
@@ -17404,56 +17404,56 @@
     "title": "1. etc структуры",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a40526bfc71d2ddfc2c3162275b1755c96e3f7e08505425c600591a47d7318e8",
-    "lines": 204
+    "sha256": "47637173ca89700db117757f36b28d8274a1064fa422d41e57669ea2b1d89cc8",
+    "lines": 220
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/2. Управление учетными записями.md",
     "title": "2. Управление учетными записями",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ca627e9335ee5c475ebee6a9399815237757b2d4c576af4cf08a52bf327a8ed8",
-    "lines": 579
+    "sha256": "1d5b0f385a1ac7501b7a9dca6dc603b866745143cd5d9e0effc29a7bc4d20efa",
+    "lines": 599
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/3. Управление правами для файлов и директорий.md",
     "title": "3. Управление правами для файлов и директорий",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5470742485e5517aa8e6e96c0230f23f1bcb11052e7a886cb5750ccbe2a4698d",
-    "lines": 278
+    "sha256": "8a7d1296b159c9b730ec61e41be7264f9fb50e83058bb163146f64a7e3ef6bd0",
+    "lines": 296
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/4. Sudo.md",
     "title": "4. Sudo",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "4ee044f827266c9693cf890ef44eff9e3f2995c6823808ee144127e6cbdad044",
-    "lines": 246
+    "sha256": "67b7401d7b42c86fb39603e21375b7e106a9c6969b0ba17cae797a65b845403a",
+    "lines": 264
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/5. ACL.md",
     "title": "5. ACL",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "752a1d5cba259000275f771ee29db2cf50963962240728a392509c722710bb04",
-    "lines": 238
+    "sha256": "bbc716a36dd6ac280caf5919b9a8151636333665c5bc5b264f8779d28f4b3651",
+    "lines": 256
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/6. PAM.md",
     "title": "6. PAM",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "43875199979bf2b0d4fee910a0ade820e6ea420456f6239e65c79868f0473392",
-    "lines": 946
+    "sha256": "d83054cfdedeb6ee7ba4e883aacd2064aab768577fa85cfd698d5c8ec20860ee",
+    "lines": 964
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/8. Пользователи, группы, аутентификация/7. SSH на уровне ОС.md",
     "title": "7. SSH на уровне ОС",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "69979e8cf6ad3a5b3aed1a4ff8510246ad46131e83ea9c21dbf5691d3e5df092",
-    "lines": 1545
+    "sha256": "3061af92611506fff033b99d5349fe161e12e4a99657421510fc36ec5b7b42ef",
+    "lines": 1569
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/1. Linux/9. Файловые системы и диски/0. Основы дисковой подсистемы/1. Архитектура хранения данных в Linux.md",
@@ -21892,144 +21892,144 @@
     "title": "1. Архитектура и назначение DHCP",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "14cf29df046f1c563b220da84ae0a77493c13ecfdc0cc56188cac1c65e4e6ce6",
-    "lines": 248
+    "sha256": "52860ae2e9fcf3126dd0b8b7cee11c9b255eebed9374aa1d6cb3b569e815af5f",
+    "lines": 272
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/0. Теория и принципы работы/2. Протокол DHCPv4 и процесс DORA.md",
     "title": "2. Протокол DHCPv4 и процесс DORA",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b0705103eb8c7fa742ec23ef8524d43a25637db99f37ebe4d7b42e69dd10f8d6",
-    "lines": 341
+    "sha256": "7c3206a8cd22f725487f5ae52eec933ddf90688fcdc5554470b48e809fed645e",
+    "lines": 361
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/0. Теория и принципы работы/3. DHCP-адресация, аренда и параметры.md",
     "title": "3. DHCP-адресация, аренда и параметры",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "75c0c6b405060dfeb2ca17dacf85239dda009df83bb9c476ce74253e9aa69c59",
-    "lines": 296
+    "sha256": "4c58669ea10f3b84e9b4a008f430c7583d97e87a86f991113fb4f76bfe0d9b60",
+    "lines": 321
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/0. Теория и принципы работы/4. DHCP Relay и работа между подсетями.md",
     "title": "4. DHCP Relay и работа между подсетями",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "29042609ee9e08912048521bb405726561aaf62fa4cd1061774bad34df5fce4a",
-    "lines": 301
+    "sha256": "56455880e28d6448c61f301e87046463b75f54e8233a841ee759ddb803cfabff",
+    "lines": 326
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/0. Теория и принципы работы/5. DHCPv6 и взаимодействие с IPv6.md",
     "title": "5. DHCPv6 и взаимодействие с IPv6",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2ff125fdf3707be3d52aa2bd3fd8f5241781a01b84cfb2dfce473c54c5f3f806",
-    "lines": 368
+    "sha256": "7c41f6f1af8631ff88049584f03ade9618428942cd461cd7c7607da3e944deb7",
+    "lines": 392
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/0. Теория и принципы работы/6. Безопасность DHCP и типовые угрозы.md",
     "title": "6. Безопасность DHCP и типовые угрозы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5136d83fa2cd5c87e1f749d0cabf24f274e31446559ad148ab0b0ce42b098ced",
-    "lines": 219
+    "sha256": "4f4c69c4604e48eba0cbd13a677038cff839483caf97189261da84d065085b81",
+    "lines": 244
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/1. Архитектура и особенности ISC DHCP.md",
     "title": "1. Архитектура и особенности ISC DHCP",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "5091d633b5c8b0ab3caf51044009ed6a21d9dfab0917c0276b7c8e6fbb596c48",
-    "lines": 260
+    "sha256": "06aa57e6a2f0ba73304805acf58d048d26518731e574f79e110a7ae676a1d9c6",
+    "lines": 280
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/2. Установка и базовая настройка.md",
     "title": "2. Установка и базовая настройка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d22ecc1ac6d012948066f55daacc5c5961b552451019532e62d3cedbcfeb181c",
-    "lines": 257
+    "sha256": "21ab1d2cf436cb643ce55203b9ea86d484fac405398afe20ed57ff951b089e2e",
+    "lines": 281
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/3. Структура dhcpd.conf, области действия и наследование.md",
     "title": "3. Структура dhcpd.conf, области действия и наследование",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b138c608fd7dcc62015dd37fc73770602e75ffb1a36bd60f60e763a36ab022a5",
-    "lines": 339
+    "sha256": "970355bd3c97c41c5348441f15a80d8fec56dc50885868108783f5a2c8e5bd99",
+    "lines": 361
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/4. Подсети, пулы, резервации и DHCP Options.md",
     "title": "4. Подсети, пулы, резервации и DHCP Options",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f56ae4e18cf100ccc55e1bbd0dd798423a785c766d8fe5f4b0e648aac789ee03",
-    "lines": 199
+    "sha256": "04b8b5adaab6cd5a8f989499fec7adf273b3ede8244affea859c3aae1fb08dae",
+    "lines": 217
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/5. Расширенные параметры DHCP и пользовательские Options.md",
     "title": "5. Расширенные параметры DHCP и пользовательские Options",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "7f85c74df214fe0cb33341b2d2355ccf27d5b2e6878ea22ef128cb12f69cd280",
-    "lines": 316
+    "sha256": "7acaa132985b527ac5fac275ffcd80d3d69318b1c56f2428462e161c44be2973",
+    "lines": 340
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/6. Классы клиентов и условная выдача параметров.md",
     "title": "6. Классы клиентов и условная выдача параметров",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "bbdb57ee1d6d981965c100c87e9886e58457d8bacd96177984e387e87431a340",
-    "lines": 280
+    "sha256": "b1be1e5e4c91afe8a2bdcd149174d07379e633d46cef6122bcd2b9a7dc8f3947",
+    "lines": 300
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/7. Выражения, функции и переменные dhcpd.conf.md",
     "title": "7. Выражения, функции и переменные dhcpd.conf",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "bf2d938f516c3f51f8c02057985a0884915c94d0661dc8175ce979f49876a473",
-    "lines": 395
+    "sha256": "5f6be1d2a334eeb642f214acb4ab3ec6eda9ee58d61f40542231ea54911e6876",
+    "lines": 419
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/8. Обработчики событий и выполнение скриптов.md",
     "title": "8. Обработчики событий и выполнение скриптов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "26b2c002b108a9825fab382dc6e05c6ecc63fa1f72e297066a4aadb3a489bb56",
-    "lines": 372
+    "sha256": "c6925207ac124628ab96eb895eb7a7b7cd29881ecb8262d215e22dc0d055d7a2",
+    "lines": 396
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/9. Dynamic DNS и интеграция с DNS.md",
     "title": "9. Dynamic DNS и интеграция с DNS",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f3690688e025a7af6a6545f236f8ec63c8cda3a298369927b7c0823a2ec19f80",
-    "lines": 338
+    "sha256": "742ac427f24219d2f646a56c5385a8182cd35b80d9dbf7d82e4d8015b21c53d3",
+    "lines": 362
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/10. PXE, BOOTP и сетевая загрузка.md",
     "title": "10. PXE, BOOTP и сетевая загрузка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c8d65043df1c917b2f4d38ec90ec55e93d85804f95738db771aad93fbf2beb20",
-    "lines": 290
+    "sha256": "f6b253be1241735ad7c4ae49032e8dbefa32e10b380bd040ce337cc95ec5ec21",
+    "lines": 314
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/11. DHCP Relay, shared-network и сложные топологии.md",
     "title": "11. DHCP Relay, shared-network и сложные топологии",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "3d45c32f8f7c9cea40ef5752a3c4c994c7db065fbcd0d9015238b52b48cbf842",
-    "lines": 382
+    "sha256": "2e4ec05262ae85fb1c01fbae6d79bb3351e24aff50fa107699a3cfee108d458c",
+    "lines": 406
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/12. DHCP Failover и отказоустойчивость.md",
     "title": "12. DHCP Failover и отказоустойчивость",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "55272dc1b53b6e64ce7f5af29b0431b7d2eec88af5a725846f976bf9924e6b08",
-    "lines": 372
+    "sha256": "6a5850bd8efc3b958ac1917fd85d8f36674cdc992c5832ac33bf946c5a3c6214",
+    "lines": 396
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/13. DHCPv6 в ISC DHCP Server.md",
@@ -22044,24 +22044,24 @@
     "title": "14. Безопасность и контроль выдачи адресов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "015a2b0b6063b5b60a1520d815c04d8abcd163cc2716cff93eef81664389da71",
-    "lines": 341
+    "sha256": "907316a1550a932ccc72a15c5190329376b7f5c1b83369d06fea6d0e20062767",
+    "lines": 369
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/15. Логирование, диагностика и Troubleshooting.md",
     "title": "15. Логирование, диагностика и Troubleshooting",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c9b50f1a321d6548b0967774109de461a7c417f15d8b3342fe0d0babda6276d0",
-    "lines": 448
+    "sha256": "3839b75f780622004b10fa14a3cbfa851697b4bcb76467b00b86f60edfba1855",
+    "lines": 476
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/1. ISC DHCP Server/16. Полная конфигурация production DHCP-сервера.md",
     "title": "16. Полная конфигурация production DHCP-сервера",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "246e5da40ed1d231797077e9a43cc0d173547e700d18eeffe7ecd652bf0921d1",
-    "lines": 474
+    "sha256": "1fd1d31e207c34f638ad133491daef44b81200ffe502c6b9e143e61afa9e23c6",
+    "lines": 502
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/2. Сети/5. Сетевые сервисы (L7)/2. DHCP/2. Kea DHCP Server/1. Архитектура и компоненты Kea.md",
@@ -24164,56 +24164,56 @@
     "title": "1. Назначение и архитектура домена",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "bdf67f9ade7c1aee72cba7af58ebd9539b4ba45d1408a946d60ca285b11b7784",
-    "lines": 298
+    "sha256": "d9acc9ce3f2354b3da91b4f1b358121d16d8e7d7d6f123be429b1a92424e5c94",
+    "lines": 328
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/0. Основы доменной инфраструктуры/2. Active Directory — объекты, структура и службы.md",
     "title": "2. Active Directory — объекты, структура и службы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f07d08fcbbbd356be55c3e81f9fe0cc61f68da29e955174a80186f0b1e79f79d",
-    "lines": 634
+    "sha256": "8ef03b8e9f8e254fad907751e22d6db24dee1cd19b1966de24de91438b6f211c",
+    "lines": 676
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/0. Основы доменной инфраструктуры/3. LDAP — каталоги, DN, атрибуты и запросы.md",
     "title": "3. LDAP — каталоги, DN, атрибуты и запросы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "e410fa7eb93e7602451dd3329ba2d2001912162640a81152540ec678e83d2afb",
-    "lines": 497
+    "sha256": "da800000f62af44f0c18f5a7f8e169d37eee2ed6314a31255c1f90e801aa0646",
+    "lines": 523
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/0. Основы доменной инфраструктуры/4. Kerberos — архитектура и процесс аутентификации.md",
     "title": "4. Kerberos — архитектура и процесс аутентификации",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ceed4a94a91cff0a682d6e003aa5bba39dc93f32612a46de8746a53baba5e8c2",
-    "lines": 661
+    "sha256": "7cb53e728655edf571c65cc563f583adff96604618ea416c57e33cbe5b0cbfd2",
+    "lines": 687
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/0. Основы доменной инфраструктуры/5. DNS, SRV-записи и обнаружение контроллеров.md",
     "title": "5. DNS, SRV-записи и обнаружение контроллеров",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d4f1da588f2bcb08b3616495f231207e5b67d5cfaa4cb7ac710d1b7e488bf3bb",
-    "lines": 353
+    "sha256": "09baf0dcc5b955a96276276c4e7d41a6791abd6e23c5ec1c79368d6a74fdea44",
+    "lines": 375
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/0. Основы доменной инфраструктуры/6. Домены, леса, доверительные отношения и FSMO.md",
     "title": "6. Домены, леса, доверительные отношения и FSMO",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d1a75fc5e5d3bb10aca16af8c8010a7e2891efdfc31fc1ef7ced067c841dac8d",
-    "lines": 882
+    "sha256": "b8fd0a690a00fc45df8b24304cd81bf56017e9e9d01966d4638a94bfee25bada",
+    "lines": 926
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/0. Основы доменной инфраструктуры/7. Протоколы и взаимодействие компонентов AD.md",
     "title": "7. Протоколы и взаимодействие компонентов AD",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "b2a529b7e5b792437fb92812bcc7356c65465782465b3738872d97d8ee21bc41",
-    "lines": 409
+    "sha256": "f75e796a3736af181e09e7498a0215a553d24195108f6acc28903c2317d0030c",
+    "lines": 435
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/1. Microsoft Active Directory DS/1. Архитектура и компоненты AD DS.md",
@@ -24348,104 +24348,104 @@
     "title": "1. Архитектура и компоненты Samba AD DC",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "2db89a25a702722f7330adf25b707479f2464964550b284c00afdef45a3c4fea",
-    "lines": 354
+    "sha256": "cb80e75c7f35f058e73656bd0a56f8d480a24c4551af35bd7673249f5b826880",
+    "lines": 376
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/2. Установка и создание домена.md",
     "title": "2. Установка и создание домена",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "603ec146aac935ce7a9b7675afc2dd21e4b3d8b7f35cdc3887767d5ce78b6380",
-    "lines": 769
+    "sha256": "7f2870ba9963c89a88e53c13b2bab9b7c825f561dee2b28a57506cfe3ee7aa4c",
+    "lines": 795
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/3. Структура конфигурации и параметры Samba AD DC.md",
     "title": "3. Структура конфигурации и параметры Samba AD DC",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "fd166301889ba6d0630769b558b65519bc58c16282812d3feaa0dcc087f0b90f",
-    "lines": 672
+    "sha256": "cea2c5cfeb38c5b6fc79dec250aba9b14bff80ecb1ae7d1a2de3e7204221ae65",
+    "lines": 698
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/4. DNS и интеграция с Samba AD.md",
     "title": "4. DNS и интеграция с Samba AD",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "86b969bdda6dd57be45b1e34ddf17b1c2feab63ae3e15c8d6abae52adc6eebd6",
-    "lines": 593
+    "sha256": "c7915c36b04e2a9057a4b101127078e9c51004afee1c5467e4263aa8c742e39b",
+    "lines": 619
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/5. BIND9 DLZ — архитектура, установка и настройка.md",
     "title": "5. BIND9 DLZ — архитектура, установка и настройка",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "90d4cefc5be9e103ab82babaec03230533426cf082c7916f1541aac4bd04d70a",
-    "lines": 738
+    "sha256": "55de2f8d775da35afcaa85614c4b1fab854420b39d7a42c062b51972bcde0d57",
+    "lines": 764
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/6. Dynamic DNS и защищенные обновления GSS-TSIG.md",
     "title": "6. Dynamic DNS и защищенные обновления GSS-TSIG",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "0605b4756a13c4ceeccf038ecde3a2971435ff5a91d198523a522e3e6ff29396",
-    "lines": 1576
+    "sha256": "a160dca47ff590f126a23a2847ae44dcb0570fec2da98277029a587f962dbf42",
+    "lines": 1624
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/7. Kerberos, KDC, билеты и keytab.md",
     "title": "7. Kerberos, KDC, билеты и keytab",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dd0fcd56bc4173b2a119337d1931aff801b3dc923dc68b21d26196336a459412",
-    "lines": 736
+    "sha256": "e544aa8b5d0ebfa29d60c0b13bd22094daad53fde503c6d252a39550144f9711",
+    "lines": 766
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/8. Сервисные учетные записи, SPN и делегирование полномочий.md",
     "title": "8. Сервисные учетные записи, SPN и делегирование полномочий",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "93f88df9cec84d6ccd968ce9c7a05dad1c357ebf3de0756e6f2bc38f0420a38d",
-    "lines": 1232
+    "sha256": "1aa0b63c176ed77b83c49e29824f2c0a2645b3ea6240842b59b98ddb33319c18",
+    "lines": 1262
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. LDAP-каталог, схема и управление объектами.md",
     "title": "9. LDAP-каталог, схема и управление объектами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "1d389be2ebb5f6746ec7667d22f7799372762d5ce7f58b99698ae4fe419a0a3b",
-    "lines": 942
+    "sha256": "74336637941725113e02e57e50551e4a6daad2c280f091544c8654a16d9bed82",
+    "lines": 972
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/10. Пользователи, группы и организационные единицы.md",
     "title": "10. Пользователи, группы и организационные единицы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "cbd615b5f291873ee39f06c8f59437edbd4e57f6234735db4875d09cb1482241",
-    "lines": 871
+    "sha256": "58247ab68399fd16de12b4db9a772c9441a9ec43fcbfa6fa12657a52f9ea3781",
+    "lines": 901
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/11. Компьютерные учетные записи и присоединение к домену.md",
     "title": "11. Компьютерные учетные записи и присоединение к домену",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "8e776193f98076ec85bd8b971f148d9236a0fce1b0f5be7f0ed9ecf3d72dcd37",
-    "lines": 789
+    "sha256": "5facb72989d20370883cd725004e8bc8b64ee7c42b3975adbe75c04cb641376a",
+    "lines": 815
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/12. Group Policy и централизованное управление.md",
     "title": "12. Group Policy и централизованное управление",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "efe874bf2739c0fde8c749b6e909e88573a98e630e965008d2870e5572d8d799",
-    "lines": 739
+    "sha256": "34255b78305c8bc5d46b7ce86fbc51980a7ce27ebe29b19c5060f30e374d9b98",
+    "lines": 765
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/13. Репликация и дополнительные контроллеры домена.md",
     "title": "13. Репликация и дополнительные контроллеры домена",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ba71d55ad53b6f1083a03e9153f4f4b1fc834e7feff86f59f7e13edf8882454b",
-    "lines": 1544
+    "sha256": "943255ef02f0b560c3fbe888e94cfa1f8bb069a23e31a0d5e73e58b39527ad45",
+    "lines": 1586
   },
   {
     "path": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/14. FSMO-роли и операции обслуживания домена.md",
@@ -26524,80 +26524,80 @@
     "title": "1. Назначение и архитектура Infisical",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c8dfa53ed1e67e12235e1304e8433948d7bcd0ea7227537234edb67107127c54",
-    "lines": 425
+    "sha256": "952fb31f4a55dfc3ab1d94ba576c937e0871a50df1cdaa146f774b4965bbd530",
+    "lines": 467
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/2. Установка и развертывание Infisical.md",
     "title": "2. Установка и развертывание Infisical",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c014c62cfe0640518b33d32816d09585eb36aef0b5fc4d83b4d8a893aa78065a",
-    "lines": 430
+    "sha256": "e442dc9d00c1be09253e74bce8f553d785f6bc1f3f4be32de8dae0ddc3c7f54c",
+    "lines": 468
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/3. Организации, проекты и окружения.md",
     "title": "3. Организации, проекты и окружения",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "9470fa940890958cd70c61424528898c5d27ee6c8e152edcbd04676f2aba6142",
-    "lines": 212
+    "sha256": "bef133d28bd8e3e8f02bc7179d47ab05307d34a79b9235794c38b54c993a946e",
+    "lines": 236
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/4. Аутентификация и управление доступом в Infisical.md",
     "title": "4. Аутентификация и управление доступом в Infisical",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "c079828e0837c4291725ec1aba9a44a6113366a5952c2faf169328ecb8d5ea28",
-    "lines": 310
+    "sha256": "94e5f5d4f751b71226e4311e4a6e5eb9984f233c773e8d64176e5cfe2dd5b2c5",
+    "lines": 342
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/5. Управление секретами.md",
     "title": "5. Управление секретами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "dba213a8a1bbcd50a7eccf6c69bddbf8290f34aeb3c9d3c2706f499c2e6e7bfa",
-    "lines": 258
+    "sha256": "dd329507854d607e8865da47d4503bb7f3bfdb43ebb2471b2e64d5401cda4b41",
+    "lines": 286
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/6. Версионирование и восстановление секретов.md",
     "title": "6. Версионирование и восстановление секретов",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "6049f997cb3e5c747515e337111fe73bc943b88c698d86b51cbdbbf327fcc9c0",
-    "lines": 332
+    "sha256": "cbbe8edee559b96af926692c09ed427ed9404360528ead3e69194f7360562740",
+    "lines": 366
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/7. Пользователи, группы и RBAC.md",
     "title": "7. Пользователи, группы и RBAC",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "cbc2583ea9ed687b6286c90832073db07a6a684e08ec5f5cf89c75a851dd41c5",
-    "lines": 462
+    "sha256": "df927171fceb06a167039b61aa82e8eee25bfedb7ae6f2ce2850b436aa7b110e",
+    "lines": 496
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/8. Аутентификация пользователей и SSO.md",
     "title": "8. Аутентификация пользователей и SSO",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "62bb5ed8c2e83fd523ccda0d0866310708d5d2de3c873dd3b4c718372d7a1f59",
-    "lines": 471
+    "sha256": "318988528c6ff1f34635e15ef50abc500ed81485e514cf948cc13c209c3e91fd",
+    "lines": 509
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/9. Machine Identities.md",
     "title": "9. Machine Identities",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "a124d13a08d15004018bfe7a2b2248d8f5b06c7d42171f30f551964245881fa6",
-    "lines": 361
+    "sha256": "7e8f94a9efe38f48e3e41678a2039ee9949bb6b8ed6b8759d2002273c24f36b1",
+    "lines": 399
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/10. Методы аутентификации Machine Identities.md",
     "title": "10. Методы аутентификации Machine Identities",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "ced54c6380fbdda31613947764e3b64e04cdf8bf6a06d3336320fa7fa08085d2",
-    "lines": 491
+    "sha256": "881c97ba15e00fa136941afb5ae8beeacd94f510ccbfcf83751c1283257b1f9b",
+    "lines": 525
   },
   {
     "path": "Synced/DevOps/Управление секретами/1. Infisical/11. Управление токенами и жизненным циклом доступа.md",
@@ -26756,24 +26756,24 @@
     "title": "1. Архитектура и принципы работы",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "baa4cdd2f602d4d77a7f843f3958723f0a831a12f054a04045b335974de15626",
-    "lines": 1442
+    "sha256": "f2f7f24173268ed6bbe6a91a93e11a99a3843d742450263d2f475d6be34411c9",
+    "lines": 1491
   },
   {
     "path": "Synced/DevOps/Управление секретами/2. HashiCorp Vault/2. Установка и настройка Vault на Linux.md",
     "title": "2. Установка и настройка Vault на Linux",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "d2d0db4f998c3a72fd22643ac743d61614de9b1be0dfa9a28195c75afae416f8",
-    "lines": 1446
+    "sha256": "1f03d123b1d69a9cf2c59ce9799d7db7f96bfe25d376c255991f06aea30d2a4f",
+    "lines": 1495
   },
   {
     "path": "Synced/DevOps/Управление секретами/2. HashiCorp Vault/3. Аутентификация, авторизация и управление секретами.md",
     "title": "3. Аутентификация, авторизация и управление секретами",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "56bbffe1cb862dbbce564af5b83d54e3e47089a48e4a979c5e5d4d3ce28c4c1a",
-    "lines": 666
+    "sha256": "d5af37a052981a031533b35c182bcaceb6d6393bee95dcfea7c9b8c7bd196b95",
+    "lines": 710
   },
   {
     "path": "Synced/DevOps/Управление секретами/2. HashiCorp Vault/4. Управление секретами и KV Secrets Engine.md",
@@ -26788,8 +26788,8 @@
     "title": "5. Vault PKI — собственный центр сертификации",
     "area": "DevOps",
     "has_content": true,
-    "sha256": "f83b796a299f607c81cb3c889bd814afbfabae1bf9fd9869d1a65d8ea294cc05",
-    "lines": 468
+    "sha256": "62a2bacf51fa8f9ca3ceaf36272eeee5f79b0d30ae68cd58da8ea0b9658ea73f",
+    "lines": 492
   },
   {
     "path": "Synced/DevOps/Управление секретами/2. HashiCorp Vault/6. Динамические секреты.md",

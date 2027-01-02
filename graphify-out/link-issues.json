@@ -570,7 +570,7 @@
     },
     {
       "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/2. Установка и создание домена.md",
-      "line": 757,
+      "line": 783,
       "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/7. Пользователи, группы и организационные единицы.md|Пользователи и группы",
       "target": "",
       "anchor": "",
@@ -586,7 +586,7 @@
     },
     {
       "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/3. Структура конфигурации и параметры Samba AD DC.md",
-      "line": 652,
+      "line": 678,
       "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|9. Интеграция DHCP и Samba AD через GSS-TSIG",
       "target": "",
       "anchor": "",
@@ -602,7 +602,7 @@
     },
     {
       "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/4. DNS и интеграция с Samba AD.md",
-      "line": 580,
+      "line": 606,
       "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|Интеграция DHCP",
       "target": "",
       "anchor": "",
@@ -618,7 +618,7 @@
     },
     {
       "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/5. BIND9 DLZ — архитектура, установка и настройка.md",
-      "line": 731,
+      "line": 757,
       "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP DDNS",
       "target": "",
       "anchor": "",
@@ -634,7 +634,7 @@
     },
     {
       "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/6. Dynamic DNS и защищенные обновления GSS-TSIG.md",
-      "line": 1567,
+      "line": 1615,
       "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|DHCP и GSS-TSIG",
       "target": "",
       "anchor": "",
@@ -642,7 +642,7 @@
     },
     {
       "source": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/8. Сервисные учетные записи, SPN и делегирование полномочий.md",
-      "line": 1224,
+      "line": 1254,
       "raw": "Synced/DevOps/Сетевое и системное администрирование/3. Доменная инфраструктура/2. Samba Active Directory DC/9. Интеграция DHCP и Samba AD через GSS-TSIG.md|9. Интеграция DHCP и Samba AD через GSS-TSIG",
       "target": "",
       "anchor": "",
@@ -650,7 +650,7 @@
     },
     {
       "source": "Synced/DevOps/Управление секретами/1. Infisical/8. Аутентификация пользователей и SSO.md",
-      "line": 462,
+      "line": 500,
       "raw": "Synced/DevOps/Доменная инфраструктура/1. Keycloak|Keycloak",
       "target": "",
       "anchor": "",
@@ -658,7 +658,7 @@
     },
     {
       "source": "Synced/DevOps/Управление секретами/1. Infisical/8. Аутентификация пользователей и SSO.md",
-      "line": 463,
+      "line": 501,
       "raw": "Synced/DevOps/Доменная инфраструктура/2. Samba Active Directory DC|Samba Active Directory DC",
       "target": "",
       "anchor": "",
